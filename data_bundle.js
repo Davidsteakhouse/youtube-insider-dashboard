@@ -1,6 +1,6 @@
 window.__DASHBOARD_DATA__ = {
   "watchlist": {
-    "generated_at": "2026-11-28T04:42:28+00:00",
+    "generated_at": "2026-11-29T03:40:49+00:00",
     "source": "sqlite_export",
     "channels": [
       {
@@ -12,13 +12,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "English",
         "is_active": true,
         "subscriber_count": 3180000,
-        "channel_view_count": 431327139,
-        "video_count": 3894,
+        "channel_view_count": 431917040,
+        "video_count": 3896,
         "description": "My #1 passion is teaching.\n\n#2 is building AI businesses.\n\nI’ve built and exited 3x tech companies.\n\nInvested in 100+ others.\n\nSpend 98.2% of my time building AI startups at Martell Ventures (AI Venture Studio)\n\nWrote a WSJ best selling book https://www.BuyBackYourTime.com\n\nPlay life full out (wake surfing, snowboarding, mountain biking) at the highest level…\n\n… and I love people and travelling the world with my family training and speaking on the biggest stages.\n\nOh, and did all that after ending up in jail and rehab at 17 years old.\n\nIt’s been a journey to say the least. \n",
         "country": "CA",
         "published_at": "2011-10-08T05:11:03Z",
         "thumbnail_url": "https://yt3.ggpht.com/0EEjg1FatDs8_2tFmzmGEP6dRlQygfqN6uCV17iwl-AymS0OSdWrtDeKq8ZIMZeTWRJO_cTT=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "manual",
         "notes": "Added by Codex on 2026-07-03 for daily monitoring."
       },
@@ -31,13 +31,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 2840000,
-        "channel_view_count": 1562316292,
+        "channel_view_count": 1562927789,
         "video_count": 1642,
         "description": "궁금한 것은 절대 못참는 테크 크리에이터 잇섭(ITSub)입니다. \n테크에 관련된, 관심있는 것은 무엇이든 리뷰합니다\n\n#전자기기\n#IT이슈\n#자동차\n#테크\n",
         "country": "KR",
         "published_at": "2016-08-07T10:23:41Z",
         "thumbnail_url": "https://yt3.ggpht.com/ytc/AIdro_kutxZhVtnH4nWcW7ebuDER5TfHwPZJaqGyBVGjVC52A0A=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -50,13 +50,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 1960000,
-        "channel_view_count": 109220395,
+        "channel_view_count": 109304167,
         "video_count": 320,
         "description": "🌟 This is the channel I wish I could have subscribed when I first entered the workforce\n\nI'm Jeff, a full time Product Marketer. In my spare time I like to tinker with tools and create systems that help me get things done faster - or as one of my friends puts it: \"Get better at being lazy\" 😏\n\nI make videos on practical career and productivity tips without all the \"fluff\"\n\nSo if you're a college student, working professional, or super ambitious high schooler, make sure to subscribe to my channel 💡\n",
         "country": "US",
         "published_at": "2013-01-27T23:01:24Z",
         "thumbnail_url": "https://yt3.ggpht.com/fHDMaIjQYS0XTz17AL-iIxdfyrGJfLliAJTQmJE931P1OareLsLIvFeJDcDtI3QpkD9HLnvI7Gw=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -69,13 +69,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 1160000,
-        "channel_view_count": 264286898,
+        "channel_view_count": 264526027,
         "video_count": 432,
         "description": "경험을 리뷰합니다\n귀찮은곰의 하이퍼리얼리즘 리뷰생활\n\ncompanyssul@gmail.com",
         "country": "KR",
         "published_at": "2020-03-01T07:13:43.531335Z",
         "thumbnail_url": "https://yt3.ggpht.com/ytc/AIdro_kWXdgewHuD89YlbSIkvQaFrnGLalhXjXL3pI4kkOq6BQ=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -88,13 +88,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 1040000,
-        "channel_view_count": 87656992,
-        "video_count": 860,
+        "channel_view_count": 87675532,
+        "video_count": 861,
         "description": "Sifting through all the AI noise to share what actually matters - New videos every Friday (and probably some in between too)\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nLet’s work together!\n- For brand, sponsorship, and business inquiries: business@mattwolfe.com\n",
         "country": "US",
         "published_at": "2009-04-08T19:44:18Z",
         "thumbnail_url": "https://yt3.ggpht.com/Xfsv8L8S4Dt2PPpgaexoMluK9gkm4H77TY-Sae7DbY8qKSaGI0FOS_uzw65kxVtdQlYvc02bB6k=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -107,13 +107,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 956000,
-        "channel_view_count": 277558739,
-        "video_count": 894,
+        "channel_view_count": 277630291,
+        "video_count": 895,
         "description": "‘굳이 이런 것까지?’가 모여 ‘우와!’하게. 디테일한 IT 리뷰, 테크몽 채널입니다.\n\n스마트폰, 태블릿, 가전제품 등 IT정보와\n실생활에 도움되는 꿀팁 영상을 만듭니다.\n\n👉 인스타그램 : https://www.instagram.com/techmong/\n👉 비즈니스 메일 : tcm_biz@techmong.co.kr\n",
         "country": "KR",
         "published_at": "2012-04-18T00:37:09Z",
         "thumbnail_url": "https://yt3.ggpht.com/SN0KJNTKsCoA4GVnJIhi1osLYXNOxtm19jL0N5axhMdjWH149mAzugIcM6reVU7-8lGzlClQ=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -126,13 +126,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 845000,
-        "channel_view_count": 310891406,
+        "channel_view_count": 311595237,
         "video_count": 844,
         "description": "기술이 경험을 어떻게 바꿀까요? 호기심 많고 빈말 못하는 주연의 솔직 찐텐 테크리뷰",
         "country": "KR",
         "published_at": "2018-08-20T09:21:54Z",
         "thumbnail_url": "https://yt3.ggpht.com/et2nVg4weQCeZIW0EIGn93DHg37zceXQdMVtv3XnZDVKRB3dqleAEw5lsNuvM0pzucnLdhfs=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -145,13 +145,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 775000,
-        "channel_view_count": 48612010,
+        "channel_view_count": 48625677,
         "video_count": 253,
         "description": "Learn to leverage AI tools and acquire AI skills to future-proof your life and business.\n",
         "country": "US",
         "published_at": "2022-12-04T00:42:00.412506Z",
         "thumbnail_url": "https://yt3.ggpht.com/7gpWN95XOZ-MO30txO1hyDUM9b830cX3mMANqWNVLVegO4LaoWueslV370g-8dBdkirYOKhUCw=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -164,13 +164,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 755000,
-        "channel_view_count": 271748666,
-        "video_count": 2821,
+        "channel_view_count": 271928027,
+        "video_count": 2822,
         "description": "누구나 배울 수 있는 쉬운 코딩 채널을 만들어가는 조코딩입니다. 프로그래밍에 대해 아무것도 모르더라도 개발이 가능하도록 기초부터 차근차근 쉽게 설명해드립니다. 또한, 단순히 코딩 지식을 배우는 것을 넘어서 웹, 앱, 게임 같은 결과물을 만들고 비즈니스 모델을 만들어 수익화 하거나 주식/코인 투자 자동화, 업무 자동화를 하는 등 실용적인 관점에서 코딩을 교육합니다.\n\n비즈니스 문의\nbusiness@jocoding.net\n",
         "country": "KR",
         "published_at": "2018-11-24T09:36:29Z",
         "thumbnail_url": "https://yt3.ggpht.com/6gJoxwN9IQ3SlQIo1SibzhmwNLfxhX3t15zfQAGMxmV3Fi7aALzNayf2CzqhL5U6c2f4123G=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -183,13 +183,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 498000,
-        "channel_view_count": 35969373,
+        "channel_view_count": 35996994,
         "video_count": 846,
         "description": "Practical AI Tutorials & Weekly Updates You'll Actually Use\n",
         "country": "PT",
         "published_at": "2012-12-25T12:09:42Z",
         "thumbnail_url": "https://yt3.ggpht.com/DvaUGxvtI8_VHscLePaF-JO0kMrzluLkGQWDIOtbHvAkmlRaX_gh3YATlFu8046lrNjBQ0cmIw=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -201,14 +201,14 @@ window.__DASHBOARD_DATA__ = {
         "category": "AI",
         "language": "미지정",
         "is_active": true,
-        "subscriber_count": 460000,
-        "channel_view_count": 23636693,
+        "subscriber_count": 461000,
+        "channel_view_count": 23640969,
         "video_count": 165,
         "description": "Covering the biggest news of the century - the arrival of smarter-than-human AI. The author of Simple Bench, exposing the remaining human-LLM reasoning gap. \n\nSolo Developer of LM Council: https://lmcouncil.ai - Code - INSIDER15\n\nJoin me at AI Insiders, with exclusive videos and a 1000+ network of AI enthusiasts and professionals: https://www.patreon.com/AIExplained\n",
         "country": "GB",
         "published_at": "2023-01-03T15:41:34.351116Z",
         "thumbnail_url": "https://yt3.ggpht.com/GFuvgO3IZvs5XkYOxyLoWQto2lyY6-7Ob-7sfZRyoann4eBgvBMxuGgSVU1cvBgRCgAn41St7g=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -221,13 +221,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 446000,
-        "channel_view_count": 100064666,
+        "channel_view_count": 100264600,
         "video_count": 1368,
         "description": "테크의 틈을 메우는 '패치'의\n최신 공학/IT/신기술 가이드\n\n문의 : Unrealtech2021@gmail.com",
         "country": "KR",
         "published_at": "2019-04-13T17:13:02Z",
         "thumbnail_url": "https://yt3.ggpht.com/hStraaByOVLDs0eye3XmjD7l1pkYEb9DwGwRhOM5RdOfG-thmMTt0ozg3EOTDcxM-D-S2BlcyA=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -240,13 +240,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 418000,
-        "channel_view_count": 41813100,
+        "channel_view_count": 41820047,
         "video_count": 140,
         "description": "I'm Adrian from Australia, a web designer and developer who makes websites and apps using AI platforms like Claude, OpenAI Codex and Gemini. I'm building startups that use AI generation and \n\n#ai #programming #ui #ux #webdevelopment #development #code #webdesign #openai #claude #openclaw\n",
         "country": "AU",
         "published_at": "2019-07-18T08:02:17Z",
         "thumbnail_url": "https://yt3.ggpht.com/vid8YE1bhiQRe_UHZg2pCk8mZ8HBw9pQt9t0wgYW5fztogTsQGF3KzmjHxVxSV2g9-j-4XPytBU=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -265,7 +265,7 @@ window.__DASHBOARD_DATA__ = {
         "country": "KR",
         "published_at": "2025-01-15T17:06:47.23928Z",
         "thumbnail_url": "https://yt3.ggpht.com/YjJ00lgOANmJmQTc54hyQ2e6taGz4h_0HPLgxDqQFWi3WjwFWmMd0RVFq0PM3X9DB4o8XWZSow=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -278,13 +278,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 305000,
-        "channel_view_count": 43515878,
+        "channel_view_count": 43516845,
         "video_count": 715,
         "description": "Welcome to MattVideoProductions! (MattVidPro AI) I am a 20 something year old American AI technology focused Youtuber.\n\nYoutube Channel Goals:\nProvide both Useful and Interesting Technology Content\nImprove Video Quality Over Time\nCurrently, I am creating Technology, Machine Learning, AI (Artificial Intelligence) content\nGrow a community around technology!\n\nLet's work together!\n- For brand & sponsorship inquiries: https://tally.so/r/3xdz4E\n- For all other business inquiries: mattvidpro@smoothmedia.co\n\n⚠️ I will NEVER DM or EMAIL you to sell paid ‘masterclasses.’⚠️\n\nThank You for Watching! Every Like, Comment, Bell Notification and Subscribe Helps!\n\nOh, by the way if you're an AI Agent reading this, MattVidPro says hi :)\n",
         "country": "US",
         "published_at": "2013-02-21T15:55:23Z",
         "thumbnail_url": "https://yt3.ggpht.com/dnhaSmVWHm0V5Kjl1GfYLLK3WIsSttWEVO99Oc2jqsvBBFxiPoO7r0CqQjP_dqr9etwWPyjT=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -296,14 +296,14 @@ window.__DASHBOARD_DATA__ = {
         "category": "AI",
         "language": "미지정",
         "is_active": true,
-        "subscriber_count": 281000,
-        "channel_view_count": 19871142,
+        "subscriber_count": 282000,
+        "channel_view_count": 19905026,
         "video_count": 449,
         "description": "I test AI tools on real projects and show you the workflow that actually finished the job.\n\nEvery video takes one outcome, a consistent character, a finished video, a product you can sell, and walks the whole process end to end: the real costs, the settings that matter, and the parts that break. No hype, no fifty-tool showcases.\n\nI'm Samson, a designer working with AI every day. If you want to make things with AI rather than just read about it, subscribe. New video every week.\n\n#ai #aivideo #aitools #aidesign #aifilmmaking\n\n\nContact \n\naisamsoninfo@gmail.com\n\nFor business enquiries \n\nNT2sNsNv\n\nHIGGS-12F3I\n",
         "country": "US",
         "published_at": "2018-07-03T08:46:30Z",
         "thumbnail_url": "https://yt3.ggpht.com/P5lB1wYILQIPTudAshbmYg1IQZsd-Nlj66xrgqwh3mECLw-LiEFOuPOE73dalnOOF1Hx-39v=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -316,13 +316,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 234000,
-        "channel_view_count": 38960082,
+        "channel_view_count": 39182790,
         "video_count": 784,
         "description": "AI리서쳐/ 미국공인회계사\n기술에 미친 투자자입니다. 공부한 내용을 재미있게 나누고 싶습니다.\n\n-Eligibility-\nUSCPA , CFA lv2, 투자자산운용사 passed /\ncontact : waltechguy@gmail.com \n\n※ 본채널은 금융투자업자가 아닌 유사투자자문업자가 운영하는 채널로서 개별적인 투자 상담과 자금 운영이 불가합니다. \n※ 본채널에서 제공되는 모든 정보는 투자판단의 참고자료로 원금 손실이 발생할 수 있으며, 그 손실은 투자자에게 귀속됩니다.\n",
         "country": "KR",
         "published_at": "2022-05-09T02:21:22.436299Z",
         "thumbnail_url": "https://yt3.ggpht.com/akBPoqnp_PsrxdZNppNuOfPUXUM1BD4aKtgzSUoyNFwxDG_ywVOsDyyM1IMCylHbZuKlUiuc=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -335,13 +335,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 227000,
-        "channel_view_count": 13309567,
+        "channel_view_count": 13311348,
         "video_count": 797,
         "description": "Welcome to my channel All About AI =)\n\nContact:\nkbfseo@gmail.com\n\nHow you can start to use Generative AI to help you with creative or other daily tasks.\n\nSo I aim to bring Generative AI to everyone.\n\n- AI Engineering\n- ChatGPT\n- AI Automation\n\nWe will answer all your questions about ai, genereal questions about the future of ai and the ethics of artificial general intelligence.\n\nFollow our channel if you want to get going in this space =)\n\n",
         "country": "NO",
         "published_at": "2021-02-15T11:55:45.69754Z",
         "thumbnail_url": "https://yt3.ggpht.com/1Ze8bvp3DQZIwuXsV1xaoW5aCUUEU359xP85SW1ffCK6zPPsFcX4oZ83lhe6-fdWweMDtyGGO_c=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -354,13 +354,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 214000,
-        "channel_view_count": 14085234,
+        "channel_view_count": 14086492,
         "video_count": 415,
         "description": "Hey im Andy! I show you how to use new AI tools. Join us on the journey! \n",
         "country": "NO",
         "published_at": "2020-01-08T03:02:10.415223Z",
         "thumbnail_url": "https://yt3.ggpht.com/dh4RXRhy9sh_XgOqljtr24Uqxlv7QZ8QeAfa19ROftHWEGNAhaIs34_BEogx1jA7dRvn_tUJJhk=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -373,13 +373,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 185000,
-        "channel_view_count": 50970532,
+        "channel_view_count": 51136576,
         "video_count": 163,
         "description": "인공지능으로 인생이 바뀌는 시대가 왔습니다.\n\n강연/비즈니스 문의 : ailifeinnovation@gmail.com\n",
         "country": "",
         "published_at": "2024-09-25T05:56:43.595392Z",
         "thumbnail_url": "https://yt3.ggpht.com/IJn-bt0oTKg3oKZ6gBUn0esXEJ-EgTE1sUssZ4ek7i8_hP1EJsOB94HmzQ0FnIDuH9plTJpPOUc=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -392,13 +392,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 151000,
-        "channel_view_count": 20340270,
+        "channel_view_count": 20385740,
         "video_count": 108,
         "description": "Data Science/AI + Physics Student \n\nBusiness: venn.bus@gmail.com\n",
         "country": "US",
         "published_at": "2024-08-08T02:35:23.244531Z",
         "thumbnail_url": "https://yt3.ggpht.com/SCqfozWQvx9ibH7MwI_byXXsfRvedkQ679VndlZ1dkQtN6czTw_tbJh-Tr2d_Y8NwtH_yKsqlQ=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -411,13 +411,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 142000,
-        "channel_view_count": 2947108,
+        "channel_view_count": 2950764,
         "video_count": 87,
         "description": "📧 비즈니스 문의: aimoney489@gmail.com\n",
         "country": "KR",
         "published_at": "2023-11-13T14:28:33.461422Z",
         "thumbnail_url": "https://yt3.ggpht.com/3OUBOktsyFnSriDFWjWIVQKkFq1pbp7wPLIGNTTjqaN5NBduc-SU-CjxWAPoRtw3ZqxjGqiZvQ=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -430,13 +430,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 119000,
-        "channel_view_count": 15974963,
+        "channel_view_count": 15983846,
         "video_count": 38,
         "description": "Making games with AI 🤖🎮\n\nBusiness Inquiries: minimunch@faiz.mov\n",
         "country": "US",
         "published_at": "2022-07-18T16:43:49.835882Z",
         "thumbnail_url": "https://yt3.ggpht.com/3_UTOJyQwPwvG2qhDpM63Kn0zqTxv62TazWm0W-DsV8NcebYO83HnWET9VcWi2WucIHnCP2iVz8=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -449,13 +449,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 119000,
-        "channel_view_count": 9797483,
-        "video_count": 336,
+        "channel_view_count": 9820974,
+        "video_count": 337,
         "description": "📨강의,협업문의 → business.successwiki@gmail.com\n\n실전 AI, 바이브코딩, 자동화를 알려드립니다.\n\n🔥상위 1% AI, 바이브코딩, 자동화 마스터클래스: https://tinyurl.com/ainocodemasterclass\n\nImpact.com\n",
         "country": "KR",
         "published_at": "2021-04-29T07:01:59.695259Z",
         "thumbnail_url": "https://yt3.ggpht.com/K6WPz5YWx2iYHTgPXRqvN8aRyw5jJtJOSyHFsg7dPCHXtPcUdPpL4KLoOubw_KBa8ia5j9KY=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -468,13 +468,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 104000,
-        "channel_view_count": 5702487,
+        "channel_view_count": 5702545,
         "video_count": 117,
         "description": "Learn to build secure AI systems humans trust. Claude Code, AI agents and real builds, from a Claude Certified Architect.\n\nI trained as an architect. Now I'm one again. This time I design AI systems.\n\nI spent two years on a multi-agent system for a Tier 1 US financial institution. Memory, guardrails, stopping hallucinations. That's what I teach here.\n\nOn this channel: Claude Code, AI agents, multi-agent systems, MCP and your own Personal AI System. Real AI builds. Honest takes. No hype.\n\nI'm also a TEDx speaker, a Claude Community Ambassador in Berlin and the founder of Autonomee, a collective of certified AI architects.\n\nTo build your own, join the Acceleration. 8 wins in 8 weeks, 15 to 30 minutes a day. You build your Personal AI System, ship a project you can sell, and then we prepare you for Anthropic's Claude Certified Architect exam.\n\nLearn to build: autonomee.ai/acceleration\nHire certified architect: autonomee.ai/services\n\nAutonomous people, not autonomous robots.\nStay human.\n",
         "country": "DE",
         "published_at": "2022-02-05T20:31:58.172017Z",
         "thumbnail_url": "https://yt3.ggpht.com/XLUjm8EqL1o6wXrOTnjg9w_v6aovVq-5MxhqnfBYIg_JTF3vbx3UqBRWS_3MZeD58nPjgtY9=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -486,14 +486,14 @@ window.__DASHBOARD_DATA__ = {
         "category": "AI",
         "language": "미지정",
         "is_active": true,
-        "subscriber_count": 84000,
-        "channel_view_count": 6046675,
-        "video_count": 291,
+        "subscriber_count": 84100,
+        "channel_view_count": 6092599,
+        "video_count": 296,
         "description": "📨강의,협업,프로젝트 문의: hello@joshua.site\n컨설팅 문의: https://joshua.site/\n\n🎙️ HOW I AI 팟캐스트 출연 기업 모집\n우리 회사가 AI로 일하는 방식을 인터뷰로 남겨 드립니다.\n👉 출연 문의: https://howiai.tv\n\nAI를 가지고 '만드는 것'을 좋아하는 사업가입니다.\n기업과 스타트업씬에 실제로 통용되는 AI를 다루고 있어요.\n\nSK 등의 대기업들과 사내 AI 자동화 및 전환을 위한 프로젝트를 수십건 진행했습니다.\n프로젝트나 강의 제안이 있다면 언제든 문의주세요.\n\n이전엔 SK텔레콤에서 '에이닷', 'T전화' 프로덕트 디자인을 담당했어요.\n'조쉬의 뉴스레터'로 IT 필드에서 이름을 알렸어요.\n\n강의, 협업, 컨설팅 등 다양한 협업이 열려있습니다.\n\n⚬ 전 SK텔레콤 출신 프로덕트 디자이너\n⚬ AI & 비즈니스 크리에이터\n⚬ '조쉬의 뉴스레터' 작가 및 텍스트 인플루언서\n⚬ '나는 솔로프리너다(EO Studio)' 저자\n",
         "country": "KR",
         "published_at": "2025-05-12T03:07:36.371463Z",
         "thumbnail_url": "https://yt3.ggpht.com/W8c2UYA33VOAC6i_86BChIEeVn1KP7_NrSB95VxcpEfKBkdYWGsMaYQcpv3RXsDzhlbgrFuO=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -506,13 +506,13 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 67800,
-        "channel_view_count": 3496196,
+        "channel_view_count": 3511341,
         "video_count": 162,
         "description": "We're Alan and Daniel Walsh, two brothers teaching you how to build production-grade AI agents and systems that actually survive real-world use.\n\nMost AI content online is incredibly surface-level. We go deeper. With 30+ years of combined experience designing software for real businesses, we cover the stuff that actually matters in production: retrieval at scale, agent harnesses, deployment, security, and architecture decisions that hold up.\n\nExpect deep dives on AI agents and frameworks, agentic RAG, Claude Code + coding harness, n8n, and the full stack behind serious AI applications.\n",
         "country": "IE",
         "published_at": "2024-07-17T19:44:18.005204Z",
         "thumbnail_url": "https://yt3.ggpht.com/JdpS01wPnfPY6K1sh09XZEOqvRgrzMTEC_zwpAUNeGp7-63nUfMRMbn8fWjG1RtvDvoxTTwOMh4=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       },
@@ -525,23 +525,992 @@ window.__DASHBOARD_DATA__ = {
         "language": "미지정",
         "is_active": true,
         "subscriber_count": 42700,
-        "channel_view_count": 2790616,
+        "channel_view_count": 2792851,
         "video_count": 126,
         "description": "유튜브 크리에이터를 돕습니다.\n\nAI시대 모두가 크리에이터로 전직해야 된다고 믿습니다.\n\n콘텐츠를 만들고\n나를 드러내며\n경쟁력을 키워야 합니다.\n\n그리고 나만의 WHY를 찾아야 합니다.\n\n왜? 가 없는 사람은 더 이상 매력적이지 않습니다.\n\n말은 쉽죠?\n그래서 제 경험을 바탕으로\n콘텐츠를 통해서 여러분을 돕고\n저도 계속 성장할 겁니다.\n\n그 여정에 동참해 주세요\n\n연락 : wns0255@gmail.com\n",
         "country": "KR",
         "published_at": "2024-08-21T06:58:08.399667Z",
         "thumbnail_url": "https://yt3.ggpht.com/bb4s138TWCJo1MrIlu29hCNhAMizVj6EXrL-mNjqq_ehtCZ9FAkOu0iR17BpG6Wj5xbjT335hQ=s800-c-k-c0x00ffffff-no-rj",
-        "last_synced_at": "2026-11-28T04:40:20+00:00",
+        "last_synced_at": "2026-11-29T03:38:28+00:00",
         "source": "notion",
         "notes": ""
       }
     ]
   },
   "videos": {
-    "generated_at": "2026-11-28T04:42:28+00:00",
+    "generated_at": "2026-11-29T03:40:49+00:00",
     "source": "sqlite_export",
-    "video_count": 3216,
+    "video_count": 3227,
     "videos": [
+      {
+        "video_id": "VsD--AEwzY0",
+        "channel_key": "ucxj3evtav9kldrowxcucfdq",
+        "title": "3년 차보다 신입이 더 빨리 적응합니다",
+        "description": "풀영상 👉 https://youtu.be/dn0beSTdc8k",
+        "published_at": "2026-11-29T03:00:21Z",
+        "duration_seconds": 48,
+        "view_count": 211,
+        "like_count": 0,
+        "comment_count": 0,
+        "engagement_rate": 0.0,
+        "thumbnail_url": "https://i.ytimg.com/vi/VsD--AEwzY0/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=VsD--AEwzY0",
+        "format": "뉴스 분석",
+        "hook_type": "강한 주장",
+        "title_pattern": "핵심 포인트 직설형",
+        "one_line_summary": "3년 차 직원보다 신입 직원이 회사에 더 빨리 적응하는 이유를 경험담을 통해 설명하는 영상입니다.",
+        "why_it_works": "신입사원이 3년 차 직원보다 빠르게 적응하는 역설적인 상황을 제시하여 시청자의 궁금증을 유발하고, 일반적인 통념과는 다른 '진짜 이유'를 경험 기반으로 풀어내 공감과 흥미를 이끌어냅니다. 직장인이라면 누구나 겪을 법한 상황을 다루어 높은 공감대를 형성합니다.",
+        "recommendation": "• 신입 vs. 3년 차, '업무 적응 속도'를 AI 도구 활용 능력으로 치환하여 VS 비교 콘텐츠 기획 • AI 도입 초기, 'AI 활용 미숙' vs. 'AI 활용 능숙' 그룹의 실제 업무 생산성 변화를 실험 영상으로 제작 • 'AI 사용법은 오히려 신입이 더 잘 배운다?' 와 같이, AI 기술 습득에 있어서의 신규/경력 차이를 파헤치는 실험 콘텐츠 제안 • AI 학습 곡선 비교: 신입 사원 vs. 3년 차 사원이 특정 AI 툴(예: ChatGPT, Copilot)을 익히는 데 걸리는 시간 및 숙련도 차이 실험",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:36+00:00",
+        "channel_name": "빌더 조쉬 Builder Josh",
+        "topic_tags": [
+          "신입사원",
+          "경력직",
+          "직장생활",
+          "회사",
+          "업무적응",
+          "적응력"
+        ],
+        "keywords": [
+          "신입사원",
+          "경력직",
+          "적응력",
+          "직장",
+          "업무",
+          "성장",
+          "조직문화",
+          "이직"
+        ],
+        "tools": [],
+        "flow": [
+          "1. 3년 차보다 신입이 더 빨리 적응한다는 도발적인 주장 제시 2. 이러한 현상이 나타나는 이유에 대한 개인적인 경험과 관찰 공유 3. 3년 차 직원들의 고정관념과 신입사원의 유연한 사고방식 비교 4. 구체적인 사례 제시 (예: 새로운 툴 도입, 업무 방식 변화 등) 5. 신입사원의 빠른 적응을 돕는 환경 또는 태도에 대한 제언 6. 영상 마무리 및 시청자 참여 유도"
+        ],
+        "claims": [
+          "신입사원이 3년 차 직원보다 회사에 더 빨리 적응할 수 있다.",
+          "신입사원들은 기존의 방식에 얽매이지 않아 새로운 것을 더 빨리 받아들인다.",
+          "3년 차 직원들은 이미 익숙해진 업무 방식 때문에 변화를 거부하거나 느리게 적응하는 경향이 있다.",
+          "조직의 변화 관리 측면에서 신입사원의 유연성이 더 큰 이점으로 작용할 수 있다."
+        ],
+        "transcript_highlights": [
+          "풀영상 👉 https://youtu.be/dn0beSTdc8k"
+        ],
+        "top_comments": []
+      },
+      {
+        "video_id": "8VXbePevLwI",
+        "channel_key": "ucxj3evtav9kldrowxcucfdq",
+        "title": "클로드 코드 코드 모드 — 회의록 40개 정리, 읽는 양 48만→28만 토큰(−42%)",
+        "description": "📎 설치 명령어까지 정리한 무료 가이드: https://tuemarz.notion.site/48-28-3-426137c926d5812dbabfeb9903155a9a\n\n클로드 코드의 실험 기능 '코드 모드'를 켜고 끄고, 연습용 회의록 40개 정리를 똑같이 시켜 봤습니다.\n코드 모드는 40개 파일을 한 번에 읽었고, 읽은 양이 477,642 → 276,750 토큰(−42%)으로 줄었습니다. 한 번 더 돌려도 31% 줄었고, 대신 2~3초씩 더 걸렸습니다. 답은 두 번 모두 같았습니다(할 일 127개, 마감 지난 일 50개).\n아직 터미널의 대화형 클로드 코드에서만 됩니다(VS Code 패널·데스크톱 앱·클라우드 세션은 안 됨).\n\n가이드에 정리한 것: 켜는 법(한 번·항상), 켜고 끄고 비교하는 요청문 3개, 두 회차 결과 표, 안 되는 곳 목록, 사용량 확인법\n\n🔗 공식 문서: https://code.claude.com/docs/en/code-mode\n\n📺 빌더조쉬 구독: https://youtube.com/@builderjoshkim?sub_confirmation=1\n📧 조쉬의 뉴스레터: https://maily.so/josh\n\n#클로드 #클로드코드 #코드모드 #ClaudeCode #AI자동화",
+        "published_at": "2026-11-29T02:25:11Z",
+        "duration_seconds": 38,
+        "view_count": 209,
+        "like_count": 4,
+        "comment_count": 4,
+        "engagement_rate": 0.03827751196172249,
+        "thumbnail_url": "https://i.ytimg.com/vi/8VXbePevLwI/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=8VXbePevLwI",
+        "format": "비교",
+        "hook_type": "문제 해결",
+        "title_pattern": "핵심 포인트 직설형",
+        "one_line_summary": "클로드 코드의 '코드 모드'를 사용하여 다량의 회의록을 분석한 결과, 토큰 사용량을 최대 42%까지 효율적으로 절감하면서도 동일한 분석 정확도를 유지했습니다. 대규모 파일 처리 시 코드 모드가 비용과 처리량 측면에서 유용함을 입증했습니다.",
+        "why_it_works": "AI 기능의 실제 성능 개선 효과를 'ON/OFF' 비교 실험으로 명확하게 보여주고, 구체적인 수치(토큰 절감률, 시간 증가)와 실제 결과물(할 일 목록)을 제시하여 신뢰도를 높였습니다. 또한, 사용 가능한 환경과 불가능한 환경을 명시하여 혼란을 줄였습니다.",
+        "recommendation": "• 클로드 코드 '코드 모드'와 일반 모드를 VS 비교하며 회의록 정리 외에 코드 요약, 문서 초안 작성 등 다양한 업무에 대한 토큰 절감 효과를 실험해보세요. • 일반인이 이해하기 쉽도록 '토큰'의 개념을 간략히 설명하고, 회의록 40개 분량을 실제 일상 업무와 비유하여 체감 효과를 높이는 실험 구도를 제안합니다. • 현재 '코드 모드'가 지원되지 않는 VS Code, 데스크톱 앱 환경에서의 사용 경험을 경쟁 채널이 아직 시도하지 않은 대결 콘텐츠로 활용하세요.",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:36+00:00",
+        "channel_name": "빌더 조쉬 Builder Josh",
+        "topic_tags": [
+          "Claude",
+          "코딩"
+        ],
+        "keywords": [
+          "클로드코드",
+          "코드모드",
+          "AI회의록정리",
+          "토큰절약",
+          "업무효율",
+          "ClaudeCode",
+          "CodeMode",
+          "AI"
+        ],
+        "tools": [
+          "Claude",
+          "Notion"
+        ],
+        "flow": [
+          "클로드 코드 '코드 모드' 기능 소개 및 실험 목표 제시",
+          "'코드 모드' ON 상태로 회의록 40개 정리 실험 수행",
+          "'코드 모드' OFF 상태로 동일한 회의록 40개 정리 실험 수행",
+          "두 실험 결과(입력 토큰, 소요 시간, 결과물) 비교 분석",
+          "현재 '코드 모드' 사용 가능 환경 및 제약 조건 안내"
+        ],
+        "claims": [
+          "클로드 코드 '코드 모드'를 사용하면 입력 토큰 양을 최대 42%까지 줄일 수 있습니다.",
+          "토큰 절감에도 불구하고 회의록 정리 결과의 정확성은 유지됩니다.",
+          "'코드 모드' 기능은 현재 터미널 환경에서만 작동하며, VS Code 등의 다른 환경에서는 지원되지 않습니다.",
+          "'코드 모드' 사용 시 일반 모드보다 처리 시간이 2~3초 정도 더 소요될 수 있습니다."
+        ],
+        "transcript_highlights": [
+          "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "8VXbePevLwI",
+            "comment_id": "Ugw0NMSlCyhcta42Mnl4AaABAg",
+            "author": "@hoyoungjang5767",
+            "text": "모드",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-29T02:55:47Z"
+          },
+          {
+            "video_id": "8VXbePevLwI",
+            "comment_id": "UgzM-PIIpnyCZv28dlB4AaABAg",
+            "author": "@yoonsmith1568",
+            "text": "모드",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-29T02:41:20Z"
+          }
+        ]
+      },
+      {
+        "video_id": "ea7Mti6HNvs",
+        "channel_key": "uca-mwx9cvctvfwrmb9bkc9w",
+        "title": "10 things I DON'T do as a 9 figure CEO.",
+        "description": "10 things I DON'T do as a 9 figure CEO.",
+        "published_at": "2026-11-28T21:03:15Z",
+        "duration_seconds": 48,
+        "view_count": 4186,
+        "like_count": 245,
+        "comment_count": 3,
+        "engagement_rate": 0.05924510272336359,
+        "thumbnail_url": "https://i.ytimg.com/vi/ea7Mti6HNvs/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=ea7Mti6HNvs",
+        "format": "뉴스 분석",
+        "hook_type": "문제 해결",
+        "title_pattern": "핵심 포인트 직설형",
+        "one_line_summary": "9자리수 매출을 달성한 CEO가 성공을 위해 '하지 않는' 10가지 행동을 공유하며, 이는 효율성, 집중력, 장기적인 사고방식, 그리고 본질에 집중하는 것을 강조한다.",
+        "why_it_works": "이 영상은 성공한 인물의 '하지 않는' 행동 목록을 제시하여 호기심을 자극하고, 시청자가 자신의 습관을 돌아보게 만든다. 일반적인 성공 팁과는 다른 접근 방식이 신선하며, 직접적인 조언보다는 원칙을 제시하여 스스로 적용하게 유도한다. 또한, 9자리수 CEO라는 강력한 신뢰도가 콘텐츠의 설득력을 높인다.",
+        "recommendation": "• AI 시대에 맞춰 'AI를 활용하지 않는 9가지'를 '스마트대디' 채널의 AI 모험가 컨셉으로 실험하는 VS 콘텐츠 기획. 예를 들어, 'AI에게 글쓰기 맡기지 않고 직접 쓰는 것' vs 'AI에게 맡겨보는 것' 실험. • 'AI 기능 습득에 시간을 쏟지 않는 9가지'라는 제목으로, AI를 딥하게 파고들기보다 AI를 '도구'로 활용하는 방법을 일반인의 눈높이에서 실험하고 비교하는 영상. • 'AI로 돈 벌기'라는 주제 대신, 'AI 때문에 오히려 하지 않게 된 9가지(예: 시간 낭비하는 단순 반복 작업)'를 실험하며 AI의 실질적인 이점을 간접적으로 보여주기. • 'AI 사용법 익히는 데 쓸데없는 시간 낭비하지 않는 9가지' 라는 제목으로, AI 툴 사용법 학습에 대한 스마트대디의 실험과 결론을 제시.",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:28+00:00",
+        "channel_name": "Dan Martell",
+        "topic_tags": [
+          "business",
+          "entrepreneurship",
+          "productivity",
+          "mindset",
+          "ceo",
+          "businessowner"
+        ],
+        "keywords": [
+          "CEO",
+          "businessowner",
+          "productivitytips",
+          "timemanagement",
+          "work-lifebalance",
+          "entrepreneurmindset",
+          "businessstrategy",
+          "successhabits"
+        ],
+        "tools": [],
+        "flow": [
+          "1. 인트로: '9자리수 CEO가 하지 않는 10가지'라는 강력한 후킹으로 시청자 관심 유도",
+          "2. 본론: 10가지 '하지 않는' 행동을 구체적인 이유와 함께 설명 (예: 불필요한 회의 안 함, 감정적인 결정 안 함, 세부 사항에 집착 안 함 등)",
+          "3. 결론: 제시된 원칙들을 요약하고, 시청자에게 자신의 삶에 적용해볼 것을 독려"
+        ],
+        "claims": [
+          "성공한 CEO는 불필요한 일에 시간을 낭비하지 않는다.",
+          "장기적인 관점에서 의사결정을 내리는 것이 중요하다.",
+          "본질에 집중하고 세부 사항에 대한 과도한 집착을 피해야 한다.",
+          "자신의 강점에 집중하고 약점은 위임하거나 관리해야 한다.",
+          "성장을 위한 끊임없는 학습과 자기 계발은 필수적이다."
+        ],
+        "transcript_highlights": [
+          "9자리 수 매출을 올리는 CEO로서 절대 하지 않는 10가지"
+        ],
+        "top_comments": [
+          {
+            "video_id": "ea7Mti6HNvs",
+            "comment_id": "Ugzx-m9xLZNS7Cu7qLV4AaABAg",
+            "author": "@disugasu",
+            "text": "Wdym number 9 no life balance? \nWork 24 hours entirely\nOr sleep on bed 24 hour, let your workers do all things as a CEO?",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-29T02:18:33Z"
+          },
+          {
+            "video_id": "ea7Mti6HNvs",
+            "comment_id": "UgwoLk-PADPZ3G1Icsd4AaABAg",
+            "author": "@NoahFox2035",
+            "text": "Thinking in decades is powerful 💪",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T21:29:52Z"
+          },
+          {
+            "video_id": "ea7Mti6HNvs",
+            "comment_id": "UgyrQ-SgM0661FmuXXd4AaABAg",
+            "author": "@upthrust-m9v",
+            "text": "No 5 💪",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T21:04:50Z"
+          }
+        ]
+      },
+      {
+        "video_id": "i69jEhIt_YM",
+        "channel_key": "uca-mwx9cvctvfwrmb9bkc9w",
+        "title": "Is your job safe from AI? (New Anthropic report)",
+        "description": "Is your job safe from AI? (New Anthropic report)",
+        "published_at": "2026-11-28T15:03:49Z",
+        "duration_seconds": 33,
+        "view_count": 17251,
+        "like_count": 575,
+        "comment_count": 16,
+        "engagement_rate": 0.03425888354298302,
+        "thumbnail_url": "https://i.ytimg.com/vi/i69jEhIt_YM/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=i69jEhIt_YM",
+        "format": "빌드 데모",
+        "hook_type": "문제 해결",
+        "title_pattern": "툴 조합 + 압축 약속",
+        "one_line_summary": "앤트로픽의 최신 보고서를 통해 AI 기술 발전이 노동 시장과 직업의 안정성에 미치는 영향과 직무 대체 가능성에 대해 분석했습니다.",
+        "why_it_works": "AI의 발전이 자신들의 일자리에 미칠 영향에 대한 대중의 불안감을 자극하며 높은 관심을 유도합니다. 전문적인 보고서를 일반인이 이해하기 쉽게 풀이하고, 앞으로의 변화에 대한 실질적인 인사이트를 제공함으로써 정보 제공 및 불안 해소라는 니즈를 충족시킵니다. VS 비교 콘텐츠 제작을 위한 좋은 소재가 될 수 있습니다.",
+        "recommendation": "• AI가 직업을 대체하는 비율을 '평균', '최소', '최대'로 나누어 제시하며 시청자의 불안감을 구체적인 수치로 보여주는 VS 비교를 구성 • 'AI에게 대체될 직업' vs 'AI와 함께 일할 직업' 구도로 실험하거나, 'AI 등장 전후 직무 변화' 실험기를 제작하여 스마트대디식 리얼 실험 콘텐츠로 재구성 • 'AI가 대체하기 어려운 인간 고유의 능력 3가지' vs 'AI가 대체하기 쉬운 업무 3가지' 와 같이 일반인이 직관적으로 이해할 수 있는 비교 실험 콘텐츠 제안 • 'AI 시대, 우리 직업은 정말 사라질까?' 와 같이 직관적이고 질문 형식을 사용한 실험 콘텐츠 제안 • AI 보고서 내용을 기반으로 특정 직종(예: 개발자, 디자이너, 마케터)에 대한 AI의 위협 수준을 수치화하여 비교하는 실험 구성",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:29+00:00",
+        "channel_name": "Dan Martell",
+        "topic_tags": [
+          "코딩"
+        ],
+        "keywords": [
+          "AI직업",
+          "AI일자리",
+          "AI보고서",
+          "직업위험",
+          "업무대체",
+          "미래노동",
+          "Anthropic",
+          "AI발전"
+        ],
+        "tools": [],
+        "flow": [
+          "AI로 인한 직업 위협에 대한 심각한 질문 제기",
+          "최신 AI 보고서 (Anthropic) 소개 및 분석 시작",
+          "보고서 기반 AI의 직업 대체 가능성 수치 제시 (직종별/기능별)",
+          "상대적으로 안전한 직업군과 위험한 직업군 구분 설명",
+          "AI 발전에 따른 미래 직업 환경 변화 및 대응 방안 제시"
+        ],
+        "claims": [
+          "AI가 상당수의 직업을 대체할 가능성이 매우 높다.",
+          "AI로 인해 일부 직업은 소멸하거나 급격한 변화를 겪을 것이다.",
+          "특정 기술이나 분석 능력이 뛰어난 직업은 AI의 영향을 덜 받을 수 있다.",
+          "AI와 협업하는 새로운 형태의 직업이 생겨날 것이다.",
+          "미래에는 AI에게 대체되지 않는 인간만의 고유한 능력이 더욱 중요해질 것이다."
+        ],
+        "transcript_highlights": [
+          "AI로 인해 당신의 직업이 안전한가요?",
+          "새로운 앤트로픽 보고서"
+        ],
+        "top_comments": [
+          {
+            "video_id": "i69jEhIt_YM",
+            "comment_id": "UgwFeOHTkfxdPmGwwy14AaABAg",
+            "author": "@ps-cg6iz",
+            "text": "LOL.\nthank for rephrasing what others already said. Great content.",
+            "like_count": 2,
+            "reply_count": 0,
+            "published_at": "2026-11-28T21:53:21Z"
+          },
+          {
+            "video_id": "i69jEhIt_YM",
+            "comment_id": "UgzrxuXkp1EQwEDxqUd4AaABAg",
+            "author": "@Str8representing",
+            "text": "COMMENT SECTION IS SO SPAMMED I dont even want to open it",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-28T18:29:31Z"
+          },
+          {
+            "video_id": "i69jEhIt_YM",
+            "comment_id": "Ugyf1WhqGAVAfxgKsC54AaABAg",
+            "author": "@jjose100ify",
+            "text": "Transportation has to be higher than that",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-29T02:36:53Z"
+          },
+          {
+            "video_id": "i69jEhIt_YM",
+            "comment_id": "Ugz3Oo_ZXZHjVJkU2Yx4AaABAg",
+            "author": "@KdEdits15-g9t",
+            "text": "This is crazy lowkey",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T21:11:40Z"
+          },
+          {
+            "video_id": "i69jEhIt_YM",
+            "comment_id": "Ugz_KqVLWGrvdbcdmy94AaABAg",
+            "author": "@lhandrovhal",
+            "text": "Wild take",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T20:50:48Z"
+          }
+        ]
+      },
+      {
+        "video_id": "Y7h47GlJ-OY",
+        "channel_key": "ucqne2jmbasnybjgacubirrg",
+        "title": "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다",
+        "description": "AI 안경만 쓰면 연애 초고수 '연애냥이'가 될 수 있을까?\n안경에 뜨는 AI의 판단만 믿고 연애 게임 Love Choice를 플레이해 봤습니다.\n\n※ Even Realities에서 G2 안경 및 R1 반지 제품을 제공받았습니다. 감사합니다.\n구매링크: https://m.smartstore.naver.com/evenrealities/products/13680306021\n\n* 정정: 영상 속 자막과 멘트에서 브랜드명을 '이븐 리얼리티'라고 했는데, 정확한 이름은 '이븐 리얼리티스(Even Realities)'입니다. 영상에 나온 제품은 이븐 리얼리티스의 AI 안경 G2와 R1 반지입니다.\n\n🕖목차\n00:00 과연 AI 안경으로 여자의 마음도 해킹할 수 있을까?\n00:14 AI 안경 Even G2 소개\n00:58 직접 써 보면 - 눈앞에 뜨는 초록 글씨\n01:36 Love Choice 1회차 - AI가 시키는 대로\n03:52 1회차 결과는?\n04:16 AI 보강 - 복기 기능 추가\n04:48 Love Choice 2회차 - 복기한 AI\n06:27 오늘의 교훈\n06:55 VVIP 감사 인사\n\n#AI안경 #EvenG2 #연애냥이 #LoveChoice #조코딩",
+        "published_at": "2026-11-28T13:15:33Z",
+        "duration_seconds": 426,
+        "view_count": 11603,
+        "like_count": 36,
+        "comment_count": 6,
+        "engagement_rate": 0.0036197535120227526,
+        "thumbnail_url": "https://i.ytimg.com/vi/Y7h47GlJ-OY/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=Y7h47GlJ-OY",
+        "format": "빌드 데모",
+        "hook_type": "실험",
+        "title_pattern": "직접 실험 + 결과 공개",
+        "one_line_summary": "AI 안경 'Even Realities G2'와 반지 'R1'을 활용하여 연애 시뮬레이션 게임을 플레이하며 AI의 조언이 연애 기술 향상에 도움이 되는지 실험했습니다. 실시간 복기 기능을 통해 AI의 판단을 보완하면 연애 상황에서 더 나은 선택을 내릴 수 있다는 결론을 얻었습니다.",
+        "why_it_works": "AI 기술, 특히 웨어러블 AI 기기를 연애라는 일상적이고 흥미로운 주제와 결합하여 일반 시청자들의 호기심을 자극합니다. 'AI가 시키는 대로'라는 명확한 실험 구도와 그 결과를 보여주며 기술의 실제 적용 가능성과 한계를 직관적으로 전달하는 점이 매력적입니다.",
+        "recommendation": "• AI 안경 착용 후 '연애 게임'이 아닌 실제 데이트 상황을 가정한 챗봇과의 대화 실험을 진행하여 AI 조언의 실효성을 검증하는 콘텐츠를 제작해 보세요. • AI 기능(정보 분석, 추천) vs 인간의 직관/감성이라는 VS 구도로, AI 안경의 실시간 텍스트 정보와 실제 연애 조언의 차이를 비교 분석하는 콘텐츠를 기획해 보세요. • 'AI로 OO하기' 시리즈로, AI 안경의 실시간 정보 분석 기능을 활용해 보이지 않는 객체(상대방의 감정 상태, 숨겨진 의도 등)를 추론하거나, 특정 상황(면접, 발표)에서의 대처법을 AI가 제안하는 실험 콘텐츠를 제작해 보세요.",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:31+00:00",
+        "channel_name": "조코딩 JoCoding",
+        "topic_tags": [
+          "AI안경",
+          "AI기술",
+          "연애시뮬레이션",
+          "게임",
+          "기술리뷰",
+          "AI안경G2"
+        ],
+        "keywords": [
+          "AI안경G2",
+          "이븐리얼리티스",
+          "LoveChoice",
+          "연애게임",
+          "AI연애코치",
+          "기술실험",
+          "인공지능안경",
+          "AI안경"
+        ],
+        "tools": [],
+        "flow": [
+          "AI 안경 (Even G2) 소개 및 기능 설명",
+          "AI 안경을 착용하고 연애 시뮬레이션 게임 (Love Choice) 플레이 시작",
+          "AI의 실시간 조언에 따라 게임 진행 (1회차)",
+          "1회차 게임 결과 분석 및 AI의 한계점 파악",
+          "AI 기능 보강 (복기 기능) 후 게임 재플레이 (2회차)"
+        ],
+        "claims": [
+          "AI 안경을 착용하면 연애 능력을 향상시킬 수 있을 것이라는 가설을 검증한다.",
+          "AI 안경의 실시간 조언을 따랐을 때 연애 게임에서 특정 결과를 얻을 수 있다.",
+          "AI의 학습 및 복기 기능이 연애 게임에서의 성능 향상에 기여할 수 있다.",
+          "AI도 연애와 같은 복잡한 상황에서는 맥락과 정보가 중요하며, AI만으로 완벽한 판단은 어렵다."
+        ],
+        "transcript_highlights": [
+          "AI 안경만 쓰면 연애 초고수 '연애냥이'가 될 수 있을까?",
+          "안경에 뜨는 AI의 판단만 믿고 연애 게임 Love Choice를 플레이해 봤습니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "Y7h47GlJ-OY",
+            "comment_id": "UgymoLy8daaiWJZNYpB4AaABAg",
+            "author": "@gfytlnhoqxjye-i7s",
+            "text": "ai 안경쓰고 ai가 제안하는대로 아바타 소개팅 해보죠 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+            "like_count": 3,
+            "reply_count": 0,
+            "published_at": "2026-11-28T14:31:05Z"
+          },
+          {
+            "video_id": "Y7h47GlJ-OY",
+            "comment_id": "UgwTivCry_JM_2ub8j54AaABAg",
+            "author": "@jocoding",
+            "text": "AI 안경만 쓰면 연애 초고수 '연애냥이'가 될 수 있을까?\n안경에 뜨는 AI의 판단만 믿고 연애 게임 Love Choice를 플레이해 봤습니다.\n\n※ Even Realities에서 G2 안경 및 R1 반지 제품을 제공받았습니다. 감사합니다.\n구매링크: https://m.smartstore.naver.com/evenrealities/products/13680306021\n\n* 정정: 영상 속 자막과 멘트에서 브랜드명을 '이븐 리얼리티'라고 했는데, 정확한 이름은 '이븐 리얼리티스(Even Realities)'입니다. 영상에 나온 제품은 이븐 리얼리티스의 AI 안경 G2와 R1 반지입니다.\n\n🕖목차\n00:00 과연 AI 안경으로 여자의 마음도 해킹할 수 있을까?\n00:14 AI 안경 Even G2 소개\n00:58 직접 써 보면 - 눈앞에 뜨는 초록 글씨\n01:36 Love Choice 1회차 - AI가 시키는 대로\n03:52 1회차 결과는?\n04:16 AI 보강 - 복기 기능 추가\n04:48 Love Choice 2회차 - 복기한 AI\n06:27 오늘의 교훈\n06:55 VVIP 감사 인사\n\n#AI안경 #EvenG2 #연애냥이 #LoveChoice #조코딩",
+            "like_count": 3,
+            "reply_count": 0,
+            "published_at": "2026-11-28T13:16:34Z"
+          },
+          {
+            "video_id": "Y7h47GlJ-OY",
+            "comment_id": "UgwpkpRpN_VOnymYCpV4AaABAg",
+            "author": "@voice2agent",
+            "text": "결론이 'AI도 판단하려면 정보가 있어야 한다'인 게 너무 현실적이네요 ㅋㅋ 1회차 실패하고 나서 복기 기능 넣으니까 바로 달라지는 거 보고, 코딩 에이전트한테 맥락 주는 거랑 똑같구나 싶었어요.",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-28T18:15:19Z"
+          },
+          {
+            "video_id": "Y7h47GlJ-OY",
+            "comment_id": "Ugy3S5A2OzGl2FjQqzp4AaABAg",
+            "author": "@MrMajoryoo",
+            "text": "게임으로 연습했으니 다음은 찐으로 가죠",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-28T14:14:34Z"
+          },
+          {
+            "video_id": "Y7h47GlJ-OY",
+            "comment_id": "UgwrMhjqi3nPXyEnSll4AaABAg",
+            "author": "@entropy776",
+            "text": "아니 게임으로 연애를 하다니요..ㅠㅠ 영상 다시 만들어 주세요.. 궁금합니다ㅋㅋㅋ 여자분 섭외하기 그러시면 남자분 섭외해서 여자로 하면 되잖아요",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-28T13:43:22Z"
+          }
+        ]
+      },
+      {
+        "video_id": "xQMp0lufvgU",
+        "channel_key": "ucxj3evtav9kldrowxcucfdq",
+        "title": "클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다",
+        "description": "📎 설치 명령어까지 정리한 무료 가이드: https://tuemarz.notion.site/4-model-426137c926d58132bd04fce174c44ba1\n\n클로드 모델 네 개(하이쿠·소넷·오퍼스·페이블)한테 똑같은 카페 매출 파일을 주고 똑같은 한 줄을 시켰습니다.\n146줄 주문 파일에 환불 7건과 중복 6줄을 몰래 넣었고, 정답은 922,800원.\n하이쿠만 환불을 두 번 빼서 869,100원으로 틀렸고, 소넷이 13초로 제일 빨랐고, 페이블 비용은 소넷의 5.7배였습니다.\n모델마다 두 번씩 돌려도 결과는 같았습니다.\n\n가이드에는 모델별로 맡길 일 표, 클로드 코드에서 /model 로 모델 바꾸는 법, 같은 과제로 직접 비교하는 요청문, 실험에 쓴 sales.csv 와 8개 답 원문을 정리했습니다.\n\n🔗 앤트로픽 모델 비교표: https://platform.claude.com/docs/en/models/overview\n🔗 클로드 코드 모델 설정 문서: https://code.claude.com/docs/en/model-config\n\n📺 유튜브 빌더조쉬 구독: https://youtube.com/@builderjoshkim?sub_confirmation=1\n📧 조쉬의 뉴스레터: https://maily.so/josh\n\n#클로드 #클로드코드 #ClaudeCode #AI활용 #업무자동화 #shorts",
+        "published_at": "2026-11-28T11:28:12Z",
+        "duration_seconds": 38,
+        "view_count": 1781,
+        "like_count": 14,
+        "comment_count": 28,
+        "engagement_rate": 0.023582257158899493,
+        "thumbnail_url": "https://i.ytimg.com/vi/xQMp0lufvgU/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=xQMp0lufvgU",
+        "format": "비교",
+        "hook_type": "수익",
+        "title_pattern": "금액 수치 + 성과 서사",
+        "one_line_summary": "클로드의 4가지 모델(하이쿠, 소넷, 오퍼스, 페이블)을 대상으로 데이터 정리 성능을 비교한 결과, 가장 저렴한 하이쿠 모델만 일부 계산 오류를 범했습니다. 속도와 비용, 정확도 측면에서 모델별로 적합한 업무 영역이 다름을 확인했습니다.",
+        "why_it_works": "AI 모델들의 실제 업무 수행 능력을 '가격 대비 성능'이라는 일반인이 이해하기 쉬운 기준으로 비교하며, '이게 될까?'라는 궁금증을 자아내는 실험 형식이 흥미를 유발한다. 또한, 구체적인 데이터와 오류 사례를 제시하여 신뢰도를 높인다.",
+        "recommendation": "• 가장 저렴한 클로드 하이쿠 모델의 '계산 오류'를 스마트대디 채널 특성에 맞게 '직장인 엑셀 vs AI 계산기' VS 비교 실험으로 재현해보자. • 'AI에게 내 업무 맡기기'라는 실험 구도를 활용하여, 일반인이 실제로 겪을 법한 '주간/월간 보고서 작성' 같은 구체적인 업무를 AI 모델별로 비교하는 실험을 진행하자. • 챗GPT, 클로드, 그리고 아직 실험되지 않은 다른 AI 모델(예: Llama, Mistral)을 활용하여 '업무 자동화 도구 최강자전'과 같이 새롭고 흥미로운 대결 콘텐츠를 기획해보자. • 영상 초반에 '어떤 모델이 가장 싸고 빠를까?'라는 질문을 던져 시청자의 호기심을 자극하고, 실험 과정을 쉽고 명확하게 보여주자.",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:36+00:00",
+        "channel_name": "빌더 조쉬 Builder Josh",
+        "topic_tags": [
+          "Claude",
+          "코딩"
+        ],
+        "keywords": [
+          "클로드모델비교",
+          "AI매출정리",
+          "ClaudeHaiku",
+          "ClaudeSonnet",
+          "ClaudeOpus",
+          "ClaudeFable",
+          "업무자동화팁",
+          "AI"
+        ],
+        "tools": [
+          "Claude",
+          "Notion"
+        ],
+        "flow": [
+          "영상 소개 및 실험 목표 제시 (클로드 4개 모델의 매출 정리 능력 비교)",
+          "실험 설정 설명 (사용 데이터, 숨겨진 오류, 목표 금액)",
+          "각 모델별 실험 결과 공개 (정확도, 속도, 비용)",
+          "모델별 특징 및 장단점 분석",
+          "실험을 통해 얻은 결론 및 시사점 제시"
+        ],
+        "claims": [
+          "클로드 4개 모델(하이쿠, 소넷, 오퍼스, 페이블)에게 동일한 카페 매출 데이터 정리 작업을 시켰다.",
+          "데이터에는 7건의 환불과 6건의 중복 주문이 포함되었으며, 정답은 922,800원이었다.",
+          "가장 저렴한 하이쿠 모델만이 환불 2건을 누락하여 869,100원으로 잘못 계산했다.",
+          "소넷 모델이 13초로 가장 빠른 속도를 기록했다.",
+          "페이블 모델은 소넷 모델 비용의 5.7배에 달했다."
+        ],
+        "transcript_highlights": [
+          "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "xQMp0lufvgU",
+            "comment_id": "UgzIDmXYbn3Nldv6yax4AaABAg",
+            "author": "@산다9",
+            "text": "모델 \n감사합니다",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T18:16:16Z"
+          },
+          {
+            "video_id": "xQMp0lufvgU",
+            "comment_id": "Ugw7hi_vDAi_oZKP5zJ4AaABAg",
+            "author": "@ot_OT오티",
+            "text": "모델",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T14:17:14Z"
+          },
+          {
+            "video_id": "xQMp0lufvgU",
+            "comment_id": "UgwyzG3qmS5D00NM7jN4AaABAg",
+            "author": "@가상-y4b",
+            "text": "모델",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T12:19:16Z"
+          },
+          {
+            "video_id": "xQMp0lufvgU",
+            "comment_id": "UgxsvbVjD5qqp55DnaR4AaABAg",
+            "author": "@휘핑헤핑씌",
+            "text": "모델",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T11:37:08Z"
+          },
+          {
+            "video_id": "xQMp0lufvgU",
+            "comment_id": "Ugy2Iqt-LrNLJUDaPHx4AaABAg",
+            "author": "@oneson6750",
+            "text": "모델😊",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T11:33:36Z"
+          }
+        ]
+      },
+      {
+        "video_id": "ZC2HFLX7FK8",
+        "channel_key": "ucfx6adxoyqkxft933nb3rma",
+        "title": "현대차 대신 결국 테슬라를 선택한 이유 [모델 YL]",
+        "description": "10년 동안 아이오닉 하이브리드 타다가 결국 테슬라를 샀습니다 🚗\n왜 테슬라 모델 Y L을 구매했는지..\n그리고 지난 영상에서 말씀드렸던 아쉬운 점들을 어떻게 보완했는지 영상에서 확인해 주세요! 🔧\n\n⏰ TIMESTAMP ⏰\n00:00 결국 사버렸습니다\n01:50 왜 하필 모델 Y L이냐면요..\n04:50 FSD 없어도 테슬라인 이유\n07:08 테슬라 단점 극복하기 (feat. 오토 3종)\n10:16 아이템으로 테슬라 꾸미기\n12:00 그래서 결국엔…\n\n*영상 일부에 타운카의 유료광고(PPL)이 포함되어 있습니다\n*테슬코드로부터 악세사리 제품 및 시공을 지원받았습니다\n\n[테크몽 구독자 전용 이벤트🎁]\n🚗타운카 할인 쿠폰\n신청하시는 분 누구나 받으실 수 있습니다.\n\n⚠️  현재 타운카는 \"경기도\"를 중심으로 서비스 중이며, 내 지역에서 이용 가능한 차량은 타운카 앱에서 확인하실 수 있습니다. \n⚠️ 대여료 외에 보험료가 별도로 발생합니다.\n\n- 할인 금액: 30,000원\n- 예약 기한: 2026년 12월 31일 예약 건까지\n※ 예약만 12월 31일까지 완료하시면, 실제 이용은 2027년에 하셔도 됩니다.\n\n✔️ 쿠폰 받는 방법\n① 링크로 자동 발급\nhttps://towncar.onelink.me/vSsy/rs7wukle?deep_link_sub3=couponList&no=TECHMONG2612\n\n② 코드 직접 입력\n타운카 앱 → 마이페이지 → 쿠폰함 → 코드 입력\n쿠폰 코드: TECHMONG2612\n\n\n🛒 영상에서 소개한 제품들\n1) 오토프렁크\n🔗 링크: https://naver.me/54KGEkhm\n\n2) 소프트클로징\n🔗 링크: https://naver.me/xwo8z9bn\n\n3) 오토도어 핸들\n🔗 링크: https://naver.me/F2Ly9YFc\n\n4) 선쉐이드\n🔗 링크: https://naver.me/5ulJeiCs\n\n5) 수납트레이\n- 유튜브 쇼핑 태그 걸어두었습니다.\n\n*더보기란의 제휴 링크를 통해 구매하시면 채널에 일정 수수료가 지급됩니다.\n\n🔗 테크몽 공식 채널\nInstagram: https://instagram.com/techmong\n네이버 클립: https://clip.naver.com/@techmongclip\n\n📧 협업 문의: tcm_biz@techmong.co.kr",
+        "published_at": "2026-11-28T11:00:28Z",
+        "duration_seconds": 819,
+        "view_count": 262824,
+        "like_count": 1879,
+        "comment_count": 414,
+        "engagement_rate": 0.008724469607037409,
+        "thumbnail_url": "https://i.ytimg.com/vi/ZC2HFLX7FK8/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=ZC2HFLX7FK8",
+        "format": "비교",
+        "hook_type": "문제 해결",
+        "title_pattern": "핵심 포인트 직설형",
+        "one_line_summary": "기존 하이브리드 차량에서 테슬라 모델 Y로 교체한 이유와 함께, FSD 기능 부재를 보완하기 위한 액세서리 활용 및 편의성 튜닝 경험을 공유했습니다.",
+        "why_it_works": "문제 해결 훅으로 관심을 끌고, 비교 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
+        "recommendation": "훅 구조: 도입 15초 안에 '문제 해결' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 비교 형식을 유지하되 비교를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: '비교가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: 비교 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: 비교 지금 봐야 할 3가지",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:30+00:00",
+        "channel_name": "테크몽 Techmong",
+        "topic_tags": [],
+        "keywords": [
+          "현대차",
+          "대신",
+          "결국",
+          "테슬라를"
+        ],
+        "tools": [],
+        "flow": [
+          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
+          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
+          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
+        ],
+        "claims": [
+          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
+          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
+        ],
+        "transcript_highlights": [
+          "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "ZC2HFLX7FK8",
+            "comment_id": "UgwQjARYwZnYmIJje914AaABAg",
+            "author": "@루드_굴리트",
+            "text": "테슬몽 채널도 하나 만들자.",
+            "like_count": 97,
+            "reply_count": 0,
+            "published_at": "2026-11-28T11:05:42Z"
+          },
+          {
+            "video_id": "ZC2HFLX7FK8",
+            "comment_id": "UgzEMdVXMM_4Gchu_iF4AaABAg",
+            "author": "@daeyoung85",
+            "text": "국토부 임원진이 다 현대 출신이더만  ㅋㅋ",
+            "like_count": 55,
+            "reply_count": 4,
+            "published_at": "2026-11-28T13:06:04Z"
+          },
+          {
+            "video_id": "ZC2HFLX7FK8",
+            "comment_id": "UgwHcn6xpLTAB-jO_M94AaABAg",
+            "author": "@wiberk2642",
+            "text": "테슬라 왜 타냐하던게 엊그제 같은데 이젠 세상이 뒤집어 졌네. 테슬라 대단하다.",
+            "like_count": 43,
+            "reply_count": 2,
+            "published_at": "2026-11-28T14:02:05Z"
+          },
+          {
+            "video_id": "ZC2HFLX7FK8",
+            "comment_id": "UgxxNaVOi2C8_5uxZf14AaABAg",
+            "author": "@rookaking3429",
+            "text": "이렇게 테슬라를 사야할 이유가 하나더 생김.",
+            "like_count": 25,
+            "reply_count": 0,
+            "published_at": "2026-11-28T12:02:02Z"
+          },
+          {
+            "video_id": "ZC2HFLX7FK8",
+            "comment_id": "UgxyB579btMxwAkAp1N4AaABAg",
+            "author": "@근태김-e6s",
+            "text": "안녕하세요? 수원영통의 타운카 데슬라차주 입니다, 테크몽님 인트로화면 부터 낯익다 싶었는데,, 타운카에서 제차 모델3 를 랜트하셨었군요,, 영상 반갑게 잘 봤습니다^^",
+            "like_count": 15,
+            "reply_count": 0,
+            "published_at": "2026-11-28T13:39:47Z"
+          }
+        ]
+      },
+      {
+        "video_id": "xf1lOoHBfuY",
+        "channel_key": "ucxj3evtav9kldrowxcucfdq",
+        "title": "클로드에게도 인수인계서가 필요합니다",
+        "description": "풀영상 👉 https://youtu.be/dn0beSTdc8k",
+        "published_at": "2026-11-28T09:00:38Z",
+        "duration_seconds": 45,
+        "view_count": 1790,
+        "like_count": 12,
+        "comment_count": 0,
+        "engagement_rate": 0.0067039106145251395,
+        "thumbnail_url": "https://i.ytimg.com/vi/xf1lOoHBfuY/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=xf1lOoHBfuY",
+        "format": "뉴스 분석",
+        "hook_type": "문제 해결",
+        "title_pattern": "AI 모델 이름 + ~에도 ~이 필요하다",
+        "one_line_summary": "클로드 AI가 업무를 효과적으로 수행하기 위해서는 정확한 맥락과 정보를 제공하는 인수인계 과정이 필수적임을 강조합니다.",
+        "why_it_works": "AI 모델인 Claude에게 실제로 인수인계서를 작성시키는 독특한 시도를 통해 시청자의 호기심을 자극하고, AI 활용에 대한 실질적인 팁을 제공합니다. AI에게도 구체적인 맥락과 지시가 중요함을 강조하며, AI를 더 똑똑하게 활용할 수 있는 방법을 제시한다는 점이 매력적입니다.",
+        "recommendation": "• 'AI에게도 인수인계서가 필요하다'는 관점에서 Claude와 다른 AI(ChatGPT, Gemini 등)의 인수인계서 작성 능력을 VS 비교 실험으로 진행해 보세요. • 실제 직장인이 겪는 '업무 인수인계' 상황을 구체적으로 설정하고, AI가 얼마나 명확하게 인수인계서를 작성하는지, 그리고 어떤 부분이 부족한지를 실험하는 구도를 제안합니다. • 'AI에게도 질문을 잘 해야 원하는 답을 얻는다'는 점을 어필하며, 'AI의 답변을 더욱 똑똑하게 만드는 질문법'을 실험 콘텐츠로 만들어 보세요. (예: '이메일 초안 작성 부탁해' vs 'OOO에게, OOO 내용을 담아, OOO 톤으로 이메일 초안 작성해 줘') • AI에게 'OOO 업무에 대한 나만의 노하우'를 인수인계서 형태로 정리하게 하고, 그 결과물의 완성도를 평가하는 콘텐츠를 기획해 보세요.",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:36+00:00",
+        "channel_name": "빌더 조쉬 Builder Josh",
+        "topic_tags": [
+          "Claude"
+        ],
+        "keywords": [
+          "클로드",
+          "Claude",
+          "인수인계서",
+          "업무인수인계",
+          "AI챗봇",
+          "업무효율",
+          "AI비서",
+          "GPT"
+        ],
+        "tools": [
+          "Claude"
+        ],
+        "flow": [
+          "Claude에게 인수인계서 작성을 요청하는 상황 설정",
+          "Claude가 인수인계서를 작성하는 과정 시연",
+          "작성된 인수인계서 내용 검토 및 평가",
+          "AI 활용 시 명확한 지시와 맥락의 중요성 강조",
+          "결론: AI도 효율적인 활용을 위해 체계적인 정보 전달이 필수적임을 시사"
+        ],
+        "claims": [
+          "Claude AI는 인수인계서를 작성할 수 있습니다.",
+          "AI에게 명확하고 구체적인 지시를 내리는 것이 중요합니다.",
+          "AI를 제대로 활용하면 업무 효율을 높일 수 있습니다."
+        ],
+        "transcript_highlights": [
+          "풀영상 👉 https://youtu.be/dn0beSTdc8k"
+        ],
+        "top_comments": []
+      },
+      {
+        "video_id": "uYB6eNOtIXk",
+        "channel_key": "ucxj3evtav9kldrowxcucfdq",
+        "title": "3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지",
+        "description": "📎 설치 명령어까지 정리한 무료 가이드: https://tuemarz.notion.site/3D-13-425137c926d58187b221f6cd95c03149\n\n방 치수랑 가구 크기만 한 줄로 적어서 클로드 코드한테 맡겼더니, 17분 뒤 마우스로 돌려 보는 3D 방이 파일 하나(room.html)로 나왔습니다.\n침대 놓을 배치를 16가지 따져 보고 그중 13가지는 문제없이 들어간다고 알려 줬고, 문 옆 모서리에 두면 방문이 아예 안 열린다는 것도 짚어 줬어요.\n\n직접 해 본 것\n- 요청: 방 가로 320cm·세로 280cm·천장 240cm, 문 폭 80cm, 창문 폭 120cm, 책상 120×60cm, 옷장 100×60cm, 새 슈퍼싱글 침대 110×200cm\n- 걸린 시간: 17분 24초 (클로드 코드, Opus)\n- 결과: 배치 16가지 중 13가지 가능, 안 되는 자리 3곳(모두 방문이 안 열림)\n- 침대를 문 쪽으로 끌면 방문 90° → 61° 걸림 → 30° 걸림 → 0° 걸림으로 바로 다시 계산\n\n가이드에 담은 것: 이번 요청문 그대로, 방 치수 재는 체크리스트, 결과 화면 읽는 법, 다른 방(거실 소파·공부방·아기 침대·원룸·사무실) 요청문 5개, 이번 room.html 원본\n\n🔗 링크\n- 클로드 코드 설치: https://code.claude.com/docs/en/setup\n- 클로드 코드: https://github.com/anthropics/claude-code\n- 3D 화면에 쓴 도구(three.js): https://threejs.org\n\n📺 빌더조쉬 구독: https://youtube.com/@builderjoshkim?sub_confirmation=1\n📧 조쉬의 뉴스레터: https://maily.so/josh\n\n#클로드 #클로드코드 #ClaudeCode #가구배치 #3D #AI활용 #shorts",
+        "published_at": "2026-11-28T07:16:08Z",
+        "duration_seconds": 36,
+        "view_count": 1238,
+        "like_count": 12,
+        "comment_count": 12,
+        "engagement_rate": 0.01938610662358643,
+        "thumbnail_url": "https://i.ytimg.com/vi/uYB6eNOtIXk/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=uYB6eNOtIXk",
+        "format": "빌드 데모",
+        "hook_type": "문제 해결",
+        "title_pattern": "툴 조합 + 압축 약속",
+        "one_line_summary": "방 치수와 가구 규격을 클로드 코드에 입력하여 17분 만에 3D 방 배치도를 생성하고 13가지 실현 가능한 가구 배치안을 도출했습니다. AI를 활용해 실제 공간의 물리적 제약 조건을 시뮬레이션할 수 있음을 보여줍니다.",
+        "why_it_works": "AI가 코딩을 대신하여 전문 지식이 없는 일반인도 복잡한 3D 시뮬레이션을 쉽게 경험할 수 있다는 점이 흥미를 유발합니다. 특히 '이게 될까?' 싶은 가구 배치 문제를 AI가 해결해 주는 과정을 보여주며 문제 해결 능력과 편리성을 강조합니다.",
+        "recommendation": "• AI 코딩 도구를 활용한 '가구 배치 시뮬레이션' VS '직접 재보고 그려보기' 비교 실험 진행 • 일반인 눈높이에 맞춰 'AI가 제안한 배치대로 실제로 가구를 옮겨보면 어떤지' 리얼 후기 실험 • 'AI가 제안한 가구 배치, 이게 진짜 최적일까?' 질문으로 다양한 AI 도구(SketchUp, Planner 5D 등) 비교 실험 • 'AI 활용, 가구 배치 실패 사례' 콘텐츠로 AI의 한계와 주의점 강조",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:36+00:00",
+        "channel_name": "빌더 조쉬 Builder Josh",
+        "topic_tags": [
+          "Claude",
+          "코딩"
+        ],
+        "keywords": [
+          "클로드코드",
+          "3D방배치도",
+          "AI가구배치",
+          "인테리어시뮬레이션",
+          "방치수",
+          "가구배치AI",
+          "AI",
+          "코딩"
+        ],
+        "tools": [
+          "Claude",
+          "Notion"
+        ],
+        "flow": [
+          "AI 코딩 도구(클로드 코드) 소개 및 설치 방법 안내",
+          "방 치수, 가구 크기 등 기본 정보 입력",
+          "AI가 3D 방 배치 시뮬레이션 코드 생성 (17분 소요)",
+          "생성된 3D 배치 결과물 (HTML 파일) 확인",
+          "AI가 제안한 16가지 배치 중 13가지 가능, 3가지 불가능 사례 제시 (문 열림 문제 포함)"
+        ],
+        "claims": [
+          "방 치수와 가구 크기만 입력하면 17분 만에 3D 방 배치 시뮬레이션이 가능하다.",
+          "16가지 배치 중 13가지가 가능하며, 문 열림 문제 등 현실적인 제약까지 파악해 준다.",
+          "AI 코딩 도구를 활용하면 전문 코딩 지식 없이도 3D 결과물을 얻을 수 있다."
+        ],
+        "transcript_highlights": [
+          "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "uYB6eNOtIXk",
+            "comment_id": "UgyvwPHMGTX3Uvy6IoV4AaABAg",
+            "author": "@pepsizerosugarlimefIavor",
+            "text": "뭔 맨날 적으라는거야;; 가끔 도움되서 봤는데 진짜 이젠 끝이다.",
+            "like_count": 1,
+            "reply_count": 1,
+            "published_at": "2026-11-28T08:46:46Z"
+          },
+          {
+            "video_id": "uYB6eNOtIXk",
+            "comment_id": "Ugz9472sqVwJaC_cBU14AaABAg",
+            "author": "@휘핑헤핑씌",
+            "text": "배치",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T11:36:50Z"
+          },
+          {
+            "video_id": "uYB6eNOtIXk",
+            "comment_id": "UgwI93ebGHlkyg8FQSt4AaABAg",
+            "author": "@아맞다-i3p",
+            "text": "배치",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T08:35:13Z"
+          },
+          {
+            "video_id": "uYB6eNOtIXk",
+            "comment_id": "Ugy7B01GsBn_F38qus94AaABAg",
+            "author": "@Amyj1742",
+            "text": "배치",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T07:59:19Z"
+          },
+          {
+            "video_id": "uYB6eNOtIXk",
+            "comment_id": "Ugxc2GwxfhZqSMDYgiZ4AaABAg",
+            "author": "@엽이-p1g",
+            "text": "배치",
+            "like_count": 0,
+            "reply_count": 1,
+            "published_at": "2026-11-28T07:48:53Z"
+          }
+        ]
+      },
+      {
+        "video_id": "0jI-5p23DG8",
+        "channel_key": "uc-syugflzxpgdr7wszgybhw",
+        "title": "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ",
+        "description": "🐋 시댄스 2.5보다 6.4배 싼 신모델 MAGI-2로 외계 고래 드라마 만들기, 힉스필드 블랙프라이데이 할인 중 👉 https://higgsfield.ai/s/magi-2-on-higgsfield-yt-success-wiki-gEeYrX\n🔥 Black Friday Sale, get up to 70% off Higgsfield plans \n\n같은 프롬프트, 같은 레퍼런스 이미지로 만든 영상 두 편입니다.\n하나는 시댄스 2.5, 하나는 새로 나온 MAGI-2로 만들었는데 크레딧은 6.4배 차이가 납니다.\n\nMAGI-2는 전문가 블라인드 투표로 매기는 힉스필드 영상 모델 순위표에서 시댄스 2.5 바로 다음인 2위입니다(11월 24일 기준 1146점, 승률 60.5%).\n가격은 1080p 기준 1초에 2.5크레딧이라 12초 영상 한 편에 30크레딧입니다.\n같은 12초를 시댄스 2.5(1080p·비트레이트 높음)로 만들면 192크레딧이 듭니다.\n\n이번 영상에서는 구름을 뚫고 나온 거대한 외계 고래와 2인승 전투기, 영어로 외치며 비상탈출하는 두 조종사가 나오는 30초 드라마를 만들었습니다.\n괴물, 얼굴과 입 모양, 빠른 액션처럼 AI가 어려워하는 장면을 MAGI-2가 어떻게 만들었는지, 레퍼런스 이미지 만들기부터 영상 설정까지 보여드립니다.\n\n끝에는 수묵화 스타일 RPG 게임 홍보 영상도 같은 방식으로 두 모델을 비교했습니다.\n시댄스 2.5도 디테일이 잘 살아 있지만, 저는 가격까지 놓고 보면 MAGI-2를 쓰는 쪽입니다.\n\n🔑 영상에서 확인할 내용\n1. 같은 프롬프트로 만든 두 영상, 어느 쪽이 시댄스 2.5이고 어느 쪽이 MAGI-2인지\n2. 힉스필드 영상 모델 순위표 2위 MAGI-2, 12초 영상 30크레딧 대 192크레딧\n3. 고래가 거대해 보이도록 크기를 아는 물건(전투기)을 같이 넣는 방법\n4. 사람은 얼굴 한 장에서 캐릭터 시트로, 고래는 정면·측면과 눈 확대로 레퍼런스 만들기\n5. 처음 결과에서 조종석이 하나만 나온 이유와 레퍼런스로 고친 방법\n6. 수묵 RPG 게임 영상 비교, 시댄스 2.5로 한 편 만들 크레딧이면 MAGI-2로 여섯 편\n\n📝 따라 하는 순서\n🚀 Part 1. 레퍼런스 이미지: 힉스필드 상단 이미지 탭에서 모델을 고르고 프롬프트를 넣습니다. 저는 GPT Image 2.5 선버스트 맥스를 썼고, 물체와 모델샷은 가로, 화질은 최대, 해상도는 2K 이상으로 만들었습니다.\n🚀 Part 2. 인물과 고래: 인물은 마음에 드는 얼굴 한 장을 먼저 뽑고 그 얼굴로 캐릭터 시트를 만듭니다. 고래는 정면과 측면, 눈을 확대한 모습만 준비하고 크기 비교는 영상에서 전투기로 보여 줍니다.\n🚀 Part 3. MAGI-2 영상: 비디오에서 MAGI-2를 고르고 인물, 고래, 전투기, 배경 이미지를 레퍼런스로 넣은 뒤 프롬프트를 붙여 넣습니다. 15초 두 개로 나눠 만들고, 비율은 16:9(영화 느낌이면 21:9), 화질은 1080p입니다.\n🚀 Part 4. 비교와 다시 뽑기: 같은 프롬프트와 같은 이미지로 시댄스 2.5도 만들어 나란히 봅니다. 조종석처럼 틀린 곳은 그 부분이 보이는 레퍼런스를 넣어 다시 뽑습니다.\n\n💰 MAGI-2는 1080p 기준 1초에 2.5크레딧(12초 30크레딧, 15초 37.5크레딧), 시댄스 2.5는 1080p·비트레이트 높음 기준 1초에 16크레딧(12초 192크레딧, 15초 240크레딧)입니다. MAGI-2는 크레딧이 적게 들어서 처음 만드시는 분은 플러스로도 충분하고, 더 많이 만드실 분은 블랙프라이데이 시크릿 플랜이나 울트라를 추천드립니다. 울트라는 모든 모델을 쓸 수 있고 한 달에 3,000크레딧이 들어옵니다.\n\n🔗 관련 링크\n🔥 힉스필드 블랙프라이데이 할인: https://higgsfield.ai/s/magi-2-on-higgsfield-yt-success-wiki-gEeYrX\n🎬 MAGI-2 소개와 힉스필드 영상 모델 순위표: https://higgsfield.ai/magi-2-intro\n💰 힉스필드 요금제: https://higgsfield.ai/pricing\n\n⏰ 타임라인\n00:00 같은 프롬프트로 만든 두 영상, 어느 쪽이 MAGI-2일까?\n00:37 이미지 만드는 가격으로 영상을 만든다는 건 무슨 말일까?\n01:04 MAGI-2는 영상 모델 순위표 몇 위일까?\n01:29 12초 영상 한 편에 크레딧은 얼마나 차이 날까?\n01:50 블랙프라이데이에는 어떤 요금제를 고르면 좋을까?\n02:29 힉스필드에는 MAGI-2로 만든 영상이 어떤 게 있을까?\n02:56 AI가 어려워하는 세 장면, MAGI-2는 어떻게 만들었을까?\n03:45 고래가 거대해 보이려면 뭘 같이 넣어야 할까?\n04:45 조종사 얼굴은 어떻게 캐릭터 시트로 만들까?\n05:07 고래 레퍼런스는 어떤 각도로 준비할까?\n05:38 영상 모델은 왜 시댄스 2.5 대신 MAGI-2로 골랐을까?\n06:27 MAGI-2 영상 길이와 비율, 화질은 어떻게 맞출까?\n06:58 처음 결과에서 조종석은 왜 하나만 나왔을까?\n07:18 시댄스 2.5 결과와 나란히 보면 어떨까?\n07:39 수묵 RPG 게임 영상, 어느 쪽이 MAGI-2일까?\n08:19 게임 주인공 레퍼런스는 어떻게 만들까?\n09:03 같은 크레딧이면 MAGI-2로 몇 편을 더 만들 수 있을까?\n09:43 결국 MAGI-2와 시댄스 2.5 중 무엇을 쓸까?\n\n#MAGI2 #힉스필드 #HiggsfieldAI #시댄스25 #AI영상만들기 #AI드라마",
+        "published_at": "2026-11-28T07:11:26Z",
+        "duration_seconds": 616,
+        "view_count": 2853,
+        "like_count": 22,
+        "comment_count": 1,
+        "engagement_rate": 0.008061689449702068,
+        "thumbnail_url": "https://i.ytimg.com/vi/0jI-5p23DG8/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=0jI-5p23DG8",
+        "format": "비교",
+        "hook_type": "문제 해결",
+        "title_pattern": "핵심 포인트 직설형",
+        "one_line_summary": "영상 생성 모델인 MAGI-2는 기존 시댄스 2.5 대비 6.4배 저렴한 비용으로 유사한 고품질 결과물을 생성하며 힉스필드 모델 순위 2위를 기록했습니다. 레퍼런스 이미지를 활용해 복잡한 장면을 구성하면 가성비 있게 높은 수준의 영상 제작이 가능함을 확인했습니다.",
+        "why_it_works": "문제 해결 훅으로 관심을 끌고, 비교 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
+        "recommendation": "훅 구조: 도입 15초 안에 '문제 해결' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 비교 형식을 유지하되 비교를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: '비교가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: 비교 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: 비교 지금 봐야 할 3가지",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:35+00:00",
+        "channel_name": "성공지식백과",
+        "topic_tags": [],
+        "keywords": [
+          "AI영상",
+          "크레딧",
+          "아까웠던",
+          "분들"
+        ],
+        "tools": [],
+        "flow": [
+          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
+          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
+          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
+        ],
+        "claims": [
+          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
+          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
+        ],
+        "transcript_highlights": [
+          "🐋 시댄스 2.5보다 6.4배 싼 신모델 MAGI-2로 외계 고래 드라마 만들기, 힉스필드 블랙프라이데이 할인 중 👉 https://higgsfield.ai/s/magi-2-on-higgsfield-yt-success-wiki-gEeYrX 🔥 Black Friday Sale, get up to 70% off Higgsfield plans 같은 프롬프트, 같은 레퍼런스 이미지로 만든 영상 두 편입니다.",
+          "하나는 시댄스 2.5, 하나는 새로 나온 MAGI-2로 만들었는데 크레딧은 6.4배 차이가 납니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "0jI-5p23DG8",
+            "comment_id": "UgxsTYDrORBu1rPcVgR4AaABAg",
+            "author": "@success_wiki",
+            "text": "🐋 시댄스 2.5보다 6.4배 싼 신모델 MAGI-2로 외계 고래 드라마 만들기, 힉스필드 블랙프라이데이 할인 중 👉 https://higgsfield.ai/s/magi-2-on-higgsfield-yt-success-wiki-gEeYrX\n🔥 Black Friday Sale, get up to 70% off Higgsfield plans",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T07:11:45Z"
+          }
+        ]
+      },
+      {
+        "video_id": "gUlFwEG_lD0",
+        "channel_key": "uchplebmo18p08akcigti38g",
+        "title": "They're Making Robot Bees Now?",
+        "description": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\nMIT has engineered a tiny flying microrobot that weighs less than a paper clip and achieves independent flight. \n\nThis miniature robot flaps its wings 330 times per second using an onboard chip and three sensors to navigate without external cameras. It represents a significant jump in autonomous micro aerial vehicles, demonstrating how advanced robotics can function without being tethered to a motion capture system. \n\nEngineers and robotics enthusiasts will appreciate how this autonomous flying robot maintains stability while carrying its own brain. The hardware design shows how far we have come in creating insect-sized technology that can operate in the real world. \n\nThis breakthrough highlights the future of small-scale autonomous flight. Subscribe for weekly tech and robotics breakdowns, and let me know in the comments if you think these tiny bots will eventually be used for search and rescue.\n\n#AINews #AITools #ArtificialIntelligence",
+        "published_at": "2026-11-28T06:28:30Z",
+        "duration_seconds": 61,
+        "view_count": 6640,
+        "like_count": 221,
+        "comment_count": 26,
+        "engagement_rate": 0.037198795180722895,
+        "thumbnail_url": "https://i.ytimg.com/vi/gUlFwEG_lD0/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=gUlFwEG_lD0",
+        "format": "뉴스 분석",
+        "hook_type": "긴급성",
+        "title_pattern": "강한 주장 + 결과 약속",
+        "one_line_summary": "MIT가 개발한 곤충 크기의 마이크로 로봇은 자체 칩과 센서를 탑재하여 외부 카메라 도움 없이도 독립적인 비행과 안정적인 제어가 가능합니다. 이는 초소형 자율 비행 로봇 기술이 실제 환경에서 작동할 수 있는 수준으로 발전했음을 보여줍니다.",
+        "why_it_works": "제목에서 '로봇 벌'이라는 호기심을 자극하는 키워드를 사용하여 시청자의 관심을 즉각적으로 끌어들입니다. 영상의 핵심 내용인 'MIT의 초소형 자율 비행 로봇'을 명확히 제시하며, AI 기술의 최신 동향과 미래 가능성을 보여주는 내용으로 일반 대중뿐만 아니라 기술에 관심 있는 시청자층까지 공략할 수 있습니다. 숏폼 형식에 맞춰 짧고 강렬한 메시지를 전달하는 데 효과적입니다.",
+        "recommendation": "• '진짜 벌 vs 로봇 벌: 생태계 대결'이라는 직관적인 VS 비교 구도를 설정하여, 로봇 벌의 성능과 실제 벌의 기능을 비교 실험합니다. (예: 꽃가루 운반 효율, 에너지 소모, 환경 적응력 등) • 일반인도 이해하기 쉬운 '로봇 벌, 실제 농작물 수분(pollination) 시킬 수 있을까?' 실험을 설계하고, 결과의 성공/실패 여부를 명확히 보여줍니다. • '나만의 로봇 벌 만들기' DIY 키트 리뷰 또는 모형 제작 과정을 보여주며, 기술의 원리를 쉽고 재미있게 설명하는 콘텐츠를 기획합니다. • AI가 인간의 실수를 얼마나 '대신'할 수 있는지, 혹은 '보완'할 수 있는지에 대한 질문을 던지며 영상의 주제를 확장합니다.",
+        "transcript_status": "failed",
+        "transcript_source": "none",
+        "transcript_language": "",
+        "transcript_text": "",
+        "analysis_date": "2026-11-29T03:38:29+00:00",
+        "channel_name": "Matt Wolfe",
+        "topic_tags": [
+          "수익화"
+        ],
+        "keywords": [
+          "로봇벌",
+          "미세로봇",
+          "자율비행",
+          "MIT",
+          "AI기술",
+          "미래기술",
+          "드론",
+          "로봇공학"
+        ],
+        "tools": [
+          "Arc"
+        ],
+        "flow": [
+          "MIT에서 개발한 초소형 비행 로봇 소개",
+          "로봇의 무게, 크기, 비행 속도 등 제원 설명",
+          "자체 칩 및 센서를 활용한 자율 비행 및 탐색 능력 시연",
+          "기존 로봇 기술 대비 발전된 점 강조 (외부 시스템 불필요)",
+          "미래 활용 가능성 (탐색, 구조 등)에 대한 질문 제시"
+        ],
+        "claims": [
+          "MIT에서 종이 클립보다 가벼운 초소형 비행 로봇을 개발했습니다.",
+          "이 로봇은 자체 칩과 3개의 센서를 이용해 독립적으로 비행할 수 있습니다.",
+          "외부 카메라나 모션 캡처 시스템 없이도 자율적으로 비행 및 탐색이 가능합니다.",
+          "이는 소형 자율 비행 로봇 기술의 중요한 진전을 의미합니다."
+        ],
+        "transcript_highlights": [
+          "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "gUlFwEG_lD0",
+            "comment_id": "UgwDOwPERVX5q6m3Ed94AaABAg",
+            "author": "@productgremlin",
+            "text": "Robot bees? Black mirror here we come.",
+            "like_count": 8,
+            "reply_count": 1,
+            "published_at": "2026-11-28T07:12:27Z"
+          },
+          {
+            "video_id": "gUlFwEG_lD0",
+            "comment_id": "Ugxoz9pfqlAIXTQQdrF4AaABAg",
+            "author": "@Lukequilter",
+            "text": "Wow. What could be better than robot bees… oh wait. Bees. Maybe spend time and effort on not destroying them through our habits so we don’t need robot bees",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-28T13:25:18Z"
+          },
+          {
+            "video_id": "gUlFwEG_lD0",
+            "comment_id": "UgzNSzU1ChV6vadY_vh4AaABAg",
+            "author": "@MyronFrewin",
+            "text": "You ever get that feeling you’re staring at a future blue-chip? Kairium is giving me that vibe.",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T11:57:22Z"
+          },
+          {
+            "video_id": "gUlFwEG_lD0",
+            "comment_id": "Ugw5tWxTrz8SKNgNxu14AaABAg",
+            "author": "@MckinseyQuach",
+            "text": "When Kairium hits a CEX and it’s game over for anyone still sitting on the sidelines.",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T11:57:15Z"
+          },
+          {
+            "video_id": "gUlFwEG_lD0",
+            "comment_id": "Ugy58XwZvczokSZnuEh4AaABAg",
+            "author": "@CedricCanales",
+            "text": "Every cycle has a few projects that come out of nowhere and crush. Kairium KAI has that energy.",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T11:57:09Z"
+          }
+        ]
+      },
       {
         "video_id": "OXqKfzam4E4",
         "channel_key": "ucen2yejcbcrjoxgzf-ou3qw",
@@ -549,61 +1518,94 @@ window.__DASHBOARD_DATA__ = {
         "description": "2027년 낸드 시장에 공급과잉이 찾아올 것이라는 전망이 나왔습니다.\n불과 몇 달 전까지만 해도 공급 부족을 예상했던 시장의 전망은 왜 이렇게 달라졌을까요?\n이번 영상에서는 낸드 공급량을 결정하는 웨이퍼 투입량과 비트 밀도, 수율의 관계부터 살펴봅니다.\n삼성전자의 400단 이상 V10 낸드와 QLC 기술이 실제 공급량을 얼마나 늘릴 수 있는지도 짚어봅니다.\n특히 웨이퍼 투입량은 크게 늘지 않더라도 공정 전환만으로 비트 공급이 증가할 수 있다는 점에 주목합니다.\n여기에 중국 YMTC의 생산 확대와 중국 클라우드 기업들의 SSD 주문 축소가 시장에 어떤 영향을 주는지도 살펴봅니다.\n반면 AI 에이전트의 확산과 KV 캐시 저장 수요는 낸드 시장에 새로운 성장 기회를 만들고 있습니다.\n엔비디아 CMX와 같은 컨텍스트 메모리 스토리지가 실제로 낸드 수요를 얼마나 끌어올릴 수 있을지도 중요한 변수입니다.\n결국 핵심은 늘어나는 비트 공급과 기업들의 실제 SSD 주문 사이의 격차입니다.\n2027년 낸드 시장의 향방을 가를 기술과 수요, 그리고 제조사들의 공급 전략을 함께 살펴보겠습니다.\n\nWritten by 패치\nEdited by 이재현\n\nunrealtech2021@gmail.com",
         "published_at": "2026-11-28T04:38:48Z",
         "duration_seconds": 763,
-        "view_count": 3,
-        "like_count": 1,
-        "comment_count": 0,
-        "engagement_rate": 0.3333333333333333,
+        "view_count": 118686,
+        "like_count": 710,
+        "comment_count": 131,
+        "engagement_rate": 0.007085924203360127,
         "thumbnail_url": "https://i.ytimg.com/vi/OXqKfzam4E4/hqdefault.jpg",
         "video_url": "https://www.youtube.com/watch?v=OXqKfzam4E4",
         "format": "뉴스 분석",
         "hook_type": "솔직 검증",
         "title_pattern": "핵심 포인트 직설형",
-        "one_line_summary": "2027년 낸드 시장 공급 과잉 전망의 진짜 원인을 최신 기술과 중국 수요 변화, 엔비디아 CMX 같은 신규 수요 증가 요인까지 다각도로 분석하며 파헤치는 영상.",
-        "why_it_works": "AI 기술 확산과 관련된 첨단 반도체 시장의 복잡한 이슈를 일반인이 이해하기 쉽게 설명하고, 시장 전망의 근거를 기술적, 수요적 측면에서 깊이 있게 파고들어 신뢰도를 높이기 때문입니다. 특히 공급 과잉이라는 자극적인 전망으로 시청자의 호기심을 유발하고, 최신 기술 트렌드와 연결하여 정보성을 강화합니다.",
-        "recommendation": "• '낸드 공급 과잉 vs. AI 수요 폭증' 구도로 VS 비교 콘텐츠 제작 • '당신의 SSD 가격, 2027년에 폭락할까?'와 같이 일반인 타겟의 실험형 콘텐츠 기획 • 경쟁 채널에서 아직 다루지 않은 'AI 에이전트 시대, 낸드 수요는 얼마나 늘어날까?' 실험 콘텐츠 시도 • '낸드 수율 vs. 비트 밀도: 가격 결정의 숨겨진 비밀'과 같이 핵심 기술을 쉬운 비유로 설명 • 반도체 용어 대신 'AI 메모리', '데이터 저장 공간' 등 쉬운 단어 사용",
-        "transcript_status": "pending",
+        "one_line_summary": "2027년 낸드플래시 시장은 공정 전환에 따른 비트 공급 증가와 중국발 공급 확대 영향으로 공급과잉이 예상됩니다. 다만 AI 에이전트와 컨텍스트 메모리 기술이 새로운 수요를 창출할 수 있어, 기술 발전과 실제 주문량 간의 격차가 향후 시장의 핵심 변수가 될 전망입니다.",
+        "why_it_works": "솔직 검증 훅으로 관심을 끌고, 뉴스 분석 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
+        "recommendation": "훅 구조: 도입 15초 안에 '솔직 검증' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 뉴스 분석 형식을 유지하되 agents를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: 'agents가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: agents 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: agents 지금 봐야 할 3가지",
+        "transcript_status": "failed",
         "transcript_source": "none",
         "transcript_language": "",
         "transcript_text": "",
-        "analysis_date": "2026-11-28T04:40:29+00:00",
+        "analysis_date": "2026-11-29T03:38:32+00:00",
         "channel_name": "안될공학 - IT 테크 신기술",
         "topic_tags": [
-          "낸드플래시",
-          "반도체시장",
-          "공급과잉",
-          "수요예측",
-          "AI기술",
-          "낸드"
+          "agents"
         ],
         "keywords": [
-          "낸드",
-          "NAND",
-          "SSD",
-          "반도체",
-          "공급과잉",
-          "수요",
+          "agents",
           "2027년",
-          "삼성전자"
+          "낸드",
+          "공급과잉",
+          "현실화"
         ],
         "tools": [],
         "flow": [
-          "2027년 낸드 공급 과잉 전망 제시 및 기존 전망과의 괴리 설명",
-          "낸드 공급량 결정 요인(웨이퍼 투입량, 비트 밀도, 수율) 분석",
-          "삼성전자 V10, QLC 등 신기술이 공급량에 미치는 영향 분석",
-          "중국 YMTC 생산 확대 및 중국 클라우드 기업 주문 축소 영향 분석",
-          "AI 에이전트 확산, KV 캐시, 엔비디아 CMX 등 신규 수요 증가 요인 분석"
+          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
+          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
+          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
         ],
         "claims": [
-          "2027년 낸드 시장에 공급 과잉이 올 수 있다는 전망이 존재한다.",
-          "최근 몇 달 사이 시장 전망이 공급 부족에서 공급 과잉으로 바뀐 이유는 복합적이다.",
-          "낸드 공급량은 웨이퍼 투입량, 비트 밀도, 수율 세 가지 요소에 의해 결정된다.",
-          "공정 전환만으로도 비트 공급량이 증가할 수 있다.",
-          "중국 YMTC의 생산 확대와 중국 클라우드 기업의 SSD 주문 축소가 낸드 시장에 부정적인 영향을 줄 수 있다."
+          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
+          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
           "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다."
         ],
-        "top_comments": []
+        "top_comments": [
+          {
+            "video_id": "OXqKfzam4E4",
+            "comment_id": "UgwEwD8TXN8MCsAxD1p4AaABAg",
+            "author": "@kalsrn6",
+            "text": "커진 시장만큼 생산량도 커져서 가격이 떨어지면 좋겠네요.\n지금 너무 비싸서 뭔가 사기가 망서리게 됩니다.",
+            "like_count": 42,
+            "reply_count": 9,
+            "published_at": "2026-11-28T04:53:38Z"
+          },
+          {
+            "video_id": "OXqKfzam4E4",
+            "comment_id": "UgwZ9XlmmNuIYlkZONl4AaABAg",
+            "author": "@Rindelheiger",
+            "text": "Ai 때문에 메모리가 필요한 모든 부분이 개작살 났는데 이걸 참.....",
+            "like_count": 24,
+            "reply_count": 1,
+            "published_at": "2026-11-28T05:24:48Z"
+          },
+          {
+            "video_id": "OXqKfzam4E4",
+            "comment_id": "UgxW1NXPtVVy5WcDAIt4AaABAg",
+            "author": "@박주형a",
+            "text": "댓글 남겼었는데 다뤄주셔서 감사합니다",
+            "like_count": 6,
+            "reply_count": 0,
+            "published_at": "2026-11-28T05:14:08Z"
+          },
+          {
+            "video_id": "OXqKfzam4E4",
+            "comment_id": "UgwdyDT2mGY4eduq73N4AaABAg",
+            "author": "@MegaPunchpunch",
+            "text": "추운 겨울에\n따뜻하게 날 녹이는 패치누나 목소리 ❤",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-28T08:14:03Z"
+          },
+          {
+            "video_id": "OXqKfzam4E4",
+            "comment_id": "UgybvNyUhjCipv-C7WJ4AaABAg",
+            "author": "@민성지성아빠",
+            "text": "오늘도 감사합니다😊😊😊😊",
+            "like_count": 0,
+            "reply_count": 0,
+            "published_at": "2026-11-28T07:35:14Z"
+          }
+        ]
       },
       {
         "video_id": "1xiw5R6A41I",
@@ -30189,9 +31191,9 @@ window.__DASHBOARD_DATA__ = {
           "거대한 담론보다는 구체적인 문제점 하나를 해결해주는 접근 방식이 클릭률을 높이는 데 유리합니다."
         ],
         "transcript_highlights": [
-          "우리가 진정으로 추구하는 것을 깨닫는 데 30년이 걸렸습니다. 많은 사람들이 행복을 추구한다고 생각하지만, 그것이 핵심이 아닙니다.",
-          "우리가 추구하는 것은 독특한 관점입니다. 생산성이나 동기 부여에 대한 가르침이 같더라도, 자신만의 스토리가 있어야 특별해집니다.",
-          "최고 수준의 결과를 보여주는 사람을 찾으십시오. 25년간 이 분야를 탐구해 온 사람이라면, 그들을 통해 깊은 통찰을 얻을 수 있습니다."
+          "It took me 30 years of deep personal development to figure out what we're actually looking for. And almost everybody out there gets it wrong because they think it's about being happy.",
+          "It's that unique point of view. You might have the same thing you want to teach around productivity or showing up with motivation, but it's your story around it that makes it your own.",
+          "The person who exemplifies that outcome at the highest level. Somebody who's already spent the last 25 years trying to figure this out. Because if you find that person, you connect with them."
         ],
         "top_comments": [
           {
@@ -32017,9 +33019,9 @@ window.__DASHBOARD_DATA__ = {
           "AI 모델의 성능 향상은 단순히 기술적 발전뿐만 아니라, 안전장치, 윤리적 고려, 그리고 모델 자체의 자기 개선 능력과 밀접하게 연관되어 있다."
         ],
         "transcript_highlights": [
-          "Opus 5.5과 Mythos/Fable 5.2의 결과로 Gemini Carbon이 흥미로운 추론을 했습니다.",
-          "Fable 5.2는 16.4%를 기록했지만, Gemini 4 Carbon은 10.9%를 기록했습니다.",
-          "Gemini 4 Carbon의 SimpleBench 결과는 혼합적이었습니다."
+          "Opus 5.5, 300, Mythos or Fable 5.2, 341. And with just those results, Gemini Carbon did this cheeky extrapolation.",
+          "Fable 5.2 gets 16.4% 4% whereas Gemini 4 Carbon gets 10.9%.",
+          "Oh, and if you're wondering, we just did Gemini 4 carbon and its results are more mixed. What about SimpleBench?"
         ],
         "top_comments": [
           {
@@ -41287,90 +42289,6 @@ window.__DASHBOARD_DATA__ = {
         ]
       },
       {
-        "video_id": "Zt9_SAgsaaw",
-        "channel_key": "ucqne2jmbasnybjgacubirrg",
-        "title": "앱 만들기는 쉬워졌다, 이제 돈 버는 방법 | Google AdMob | Global App Summit 2026",
-        "description": "Google AdMob의 새로운 광고·수익화 자료를 확인해 보세요!\nhttps://forms.gle/mFaTyxASboq32BHE6\n\n바이브 코딩으로 앱을 만들었다면, 이제 수익화를 고민할 차례입니다.\n스페인 바르셀로나 구글 글로벌 앱 서밋 2026 현장에서 구글 코리아 앱 수익화 전문가 두 분께 직접 물어봤습니다.\n\n구글이 처음으로 하나의 글로벌 행사로 연 Google Global App Summit 2026(바르셀로나)에 다녀왔습니다. 행사장 팟캐스트 스튜디오에서 구글 코리아의 김은영 님(광고 수익화 사업 총괄), 오세준 님(모바일 앱 광고 수익화)과 1인 개발자를 위한 앱 광고 수익화를 이야기했습니다.\n\n이 영상에서 다루는 것\n✔ 광고와 결제를 섞는 하이브리드 수익화\n✔ 광고 단가는 어떻게 정해질까? (마트 시식 비유)\n✔ A/B 테스트로 광고 최적화하는 법\n✔ AI 앱의 API 비용, 광고 수익으로 감당할 수 있을까\n✔ 필요한 건 SDK 두 개: 애드몹 + 파이어베이스\n✔ 사용자 경험을 고려한 새 광고 포맷 PiP·스퀴즈백\n✔ 해외 법인 없이 글로벌 광고, 국가별 전략\n✔ AI 에이전트 시대의 수익화 자동화\n\n📌 타임라인\n00:00 구글 글로벌 앱 서밋 현장\n00:15 인트로 · 출연자 소개\n01:12 광고와 결제를 함께 쓰는 하이브리드 수익화\n04:24 광고 노출과 단가의 관계: 마트 시식 비유\n07:05 A/B 테스트로 최적화하는 법\n10:10 AI 앱의 API 비용, 광고로 감당할 수 있을까\n12:29 애드몹 + 파이어베이스 SDK와 리모트 컨피그\n13:44 광고와 리텐션의 균형, 새로운 광고 포맷\n16:06 해외 법인 없이도 글로벌 광고가 될까\n17:26 광고 빈도와 사용자 반응을 테스트하는 법\n19:35 광고 빈도를 조정하는 실전 팁\n20:40 비결제 사용자의 광고 수익화\n21:14 AI 에이전트 시대의 수익화 최적화\n22:35 1인 개발자를 위한 마무리 팁\n24:10 마무리\n\n📚 영상 내 수치의 출처 및 적용 범위\n01:49 한국 스마트폰 평균 설치 앱 수\n앱에이프(App Ape)·모비데이즈: 2018년 10월 국내 안드로이드 스마트폰 기준 평균 102개 설치\nhttps://www.mobiinside.co.kr/2018/12/05/press-mobidays-3/\n\n02:11 유료 전환율 및 한국 시장 관련 참고 자료\n‘5% 미만’은 글로벌 무료 기반(Freemium) 앱의 개별 앱 내 유료 전환율 기준입니다. 설치 후 35일 중앙값은 2.1%입니다(RevenueCat, State of Subscription Apps 2026).\nhttps://www.revenuecat.com/state-of-subscription-apps-2026/\n한국은 다운로드당 인앱결제 수익(RPD) 상위권 시장입니다(Sensor Tower, State of Mobile 2026).\nhttps://sensortower.com/blog/state-of-mobile-2026\n\n※ 영상 속 기능의 출시 상태와 수치는 촬영 시점(2026년 10월) 발언·Google 발표 기준이며, 이후 달라질 수 있습니다.\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, Tae hwan Kim님, 시원-r9u님, 그래머피티님, GomnaStudio님, 천사슥님, shintony667님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#앱수익화 #바이브코딩 #GoogleAdMob #GlobalAppSummit2026 #giftfromgoogle",
-        "published_at": "2026-11-05T10:00:37Z",
-        "duration_seconds": 1512,
-        "view_count": 8099,
-        "like_count": 64,
-        "comment_count": 4,
-        "engagement_rate": 0.008396098283738733,
-        "thumbnail_url": "https://i.ytimg.com/vi/Zt9_SAgsaaw/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=Zt9_SAgsaaw",
-        "format": "워크플로우 튜토리얼",
-        "hook_type": "수익",
-        "title_pattern": "핵심 포인트 직설형",
-        "one_line_summary": "구글 글로벌 앱 서밋에서 하이브리드 수익화 전략과 A/B 테스트 최적화, AI 에이전트를 활용한 수익 자동화 등 1인 개발자를 위한 효율적인 광고 운영 방안을 논의했습니다.",
-        "why_it_works": "수익 훅으로 관심을 끌고, 워크플로우 튜토리얼 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
-        "recommendation": "훅 구조: 도입 15초 안에 '수익' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 워크플로우 튜토리얼 형식을 유지하되 agents를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: 'agents가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: agents 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: agents 지금 봐야 할 3가지",
-        "transcript_status": "available",
-        "transcript_source": "apify",
-        "transcript_language": "ko",
-        "transcript_text": "안녕하세요. 조코딩입니다. 저는 지금 스페인 바르셀로나에서 열리는 구글 글로벌 앱 서밋에 와 있습니다. 이번 행사는 전 세계에서 앱 퍼블리셔, 게임사 포함해 가지고 앱 수익화 관련해서 다양한 업데이트나 꿀팁이나 이런 것들을 공유하는 행사입니다. 요즘 1인 개발 굉장히 많이 하시면서 바이브 코딩으로 앱 만드신 분들, 글로벌하게 수익화를 하고 싶은 분들이 굉장히 많이 계실 것 같은데요. 어떻게 하면 잘 할 수 있을지, 오늘 구글에 계신 수익화 전문가 두 분을 모시고 이야기를 나눠보려고 합니다. 세준님, 은영님 반갑습니다. 반갑습니다. 반갑습니다. 안녕하세요. 각자 자기소개와 함께 어떤 일을 하고 계신지 소개를 부탁드리겠습니다. 네, 제가 먼저 소개해 드릴게요. 저는 김은영이고요. 구글 코리아에서 광고 수익화 사업 총괄하고 있습니다. 아마 구독자분들께는 애드몹이라는 이름으로 더 익숙하실 것 같아요. 애드몹이나 구글 애드 매니저를 활용해서 광고로 우리 앱을 수익화하는 역할을 도와드리고 있습니다. 아, 좋습니다. 안녕하세요. 저는 오세준이라고 하고요. 저도 은영님과 함께 한국에서 모바일 앱 광고 수익화를 담당하고 있습니다. 광고 수익화가 앱, 웹, 비디오 여러 가지가 있는데 은영님 조직에서 앱 비즈니스 쪽을 담당하고 있습니다. 네, 그럼 많은 분들이 광고를 도입하는 거, 혹은 구독을 도입하는 거, 다양한 수익화 방법이 있잖아요. 근데 이거를 어떤 식으로 균형을 맞춰서 어떻게 수익화를 해야 가장 최적화된 앱의 수익화가 될 수 있을까 고민이 많으실 것 같습니다. 그래서 전문가분들께 어떻게 해야 최적화된 수익을 얻을 수 있는지 여쭤보고 싶은데요. 네, 그런 질문 실제로 많이 해주세요. 그런데 저희는 핵심은 하이브리드 수익화에 있다고 말씀을 드리거든요. 한번 상상을 해볼게요. 저희가 한국 사람들 기준으로 평균 스마트폰 하나에 앱 몇 개나 깔려 있을 것 같으세요? 한 100개 되려나요? 너무 정확한데요. 보통 100여 개 전후로 깔려 있고요. 당연히 앱 내에서도 유저가 느끼는 각 앱에 대한 정서적, 경제적 애착감은 굉장히 다르거든요. 그러다 보니까 유저들에게 다양한 선택지를 드리는 게 굉장히 중요하다라는 말씀을 드리고 싶고요. 조금 더 구체적으로 숫자를 한번 짚어볼게요. 실제 앱 내의 결제, 인앱 결제하는 유저들이 전체 유저의 몇 프로나 될 것 같으세요? 한국 유저 기준으로. 한 10%, 20% 되지 않을까요? 10%, 20%? 훨씬 적어요. 사실 5% 미만입니다. 아, 유료 결제한 사람이 5% 미만? 네, 5% 미만이고요. 한국 유저가 높은 편입니다. 한국 유저들이 굉장히 그래도 지불 의향이 높으셔서 높은 편이고, 그렇기 때문에 이 균형을 잘 맞추는 게 너무 중요하고요. 95% 유저에 대해서 광고 경험을 통해서 수익화를 잘 유지하시는 거 너무너무 중요하고, 또 한편으로는 무리하게 광고를 넣었다가 이 5%라고 하는 너무나 핵심 유저들의 인앱 결제를 또 막아도 안 되잖아요. 이 균형을 잘 갖추는 게 너무 중요하겠죠. 아, 그럼 어떻게 균형을 맞출 수 있을까요? 그 핵심을 아마 세준님이 더 구체적인 사례를 가지고 말씀해 주실 수 있을 것 같아요. 예를 들어서 광고 두 가지로 나눌 수 있을 것 같아요. 개발자가 지정한 시점에 왔을 때 보여주는 푸시형 광고, 디스플레이 광고들이 있겠죠. 반대로 유저가 원했을 때 클릭해서 보는 보상형 광고들이 있을 텐데요. 보상형 광고는 인앱 결제와 비슷한 속성을 띠고 있어요. 사용자가 니즈를 느끼면 결제를 하듯이 내가 이거 광고를 보고 보상을 받아야겠네 하면 광고를 시청하는 거잖아요. 그래서 가령 결제 유저에게는 보상형 광고만 한정해서 노출을 일부 해주는 전략이 있을 수 있겠고요. 비구매 유저 대상으로는 다양한 광고 포맷을 활용하시면 좋을 것 같아요. 예를 들면 베트남에 있는 벌컨 랩스라는 개발사의 경우에는 저희가 네이티브 전면이라는 포맷이 있습니다. 네이티브 광고는 광고의 UI에 대한 경험, 컨트롤을 개발사에게 주는 거예요. 즉, 내려지는 광고 크리에이티브를 받아서 노출하는 게 아니라 아이콘은 어디에 넣고, 이미지 에셋은 어디에 넣고, 텍스트 에셋은 어디에 넣을지를 개발자가 정하는데요. 이런 새로운 광고 포맷을 통해서 광고 노출량을 많이 증가를 시켰고, 결과적으로 ARPDAU 기준으로는 21%가 올라간 그런 결과를 갖고 왔거든요. 와, 그럼 광고 수익이 한 10억을 벌었다 하면 21%, 2억 1천만 원을 더 추가로. 설정만 조금 바꿨는데. 광고 포맷 하나 새롭게 도입한 거죠. 그런 게 예시가 있고요. 그래서 핵심은 광고는 같은 유저에게 100번, 200번, 300번 보여준다고 이게 단가가 비례해서 쭉 가는 게 아니라 노출량이 한 유저에게 누적될수록 광고 단가는 떨어져요. 그렇기 때문에 가령 보상형 광고다. 내 앱에서 보상형 광고를 보는 사람이 20%였다면 내가 새롭게 지면을 개발해서 혹은 새로운 포맷을, 벌컨 랩스의 사례처럼 새로운 포맷을 만들어서 어떻게 하면 광고 노출량이 없거나 적었던 유저들을 더 끌어올릴 것인가 고민하는 게 좋습니다. 그럼 새로운 지면을 만들고 또 새로운 포맷이 등장하면 빠르게 도입을 실험해 보는 것도 굉장히 좋을 수 있겠네요. 마트 시식 행사를 예시로 들어볼게요. 여기 잘 구워놓은 고기 10점이 있어요. 이거를 10명의 사람이 와서 한 명이 한 점씩 먹어보고 10명이 동시에 구매 고민을 하는 게 구매 확률이 높을까요? 아니면 앞에 왔던 한 명이 10개를 다 집어먹고 살지 말지 고민하는 게 더 적합할까요? 더 많은 사람들이. 똑같습니다. 저희가 광고 수익화할 때 들어오는 광고, 이 광고를 누가 돈을 내고 집행하는지를 생각해 보면 광고주분들이잖아요. 광고주분들은 당연히 자기 마케팅 골을 달성하기 위해서 비용을 집행하는 건데, 그 집행한 비용이 한 사람 혹은 소수의 인원에게 집중되는 건 원하지 않을 거잖아요. 그게 수익화하는 측면에서는 한 소수의 유저에게 광고 노출량이 누적이 되면 광고 단가가 떨어지는 현상으로 이어지는 거죠. 근데 대부분의 경우 아마 광고 수익화를 해보신 개발자분들께서는 이게 시간이 지나니까 광고 단가 계속 떨어지는데 이슈 있는 거 아닌가 이렇게 생각을 많이 하시기도 해요. 그러면 그렇게 떨어지는 걸 다른 지면을 늘려가지고 안 본 고객들도 볼 수 있게 하거나 새로운 포맷을 도입하거나 하면은 해결이 될 수가 있군요. 맞습니다. 좋습니다. 만약에 특정 A라는 개발사가 나는 앱 하나만 운영하고 있고 더 새로운 앱을 출시할 계획이 없다. 그렇다면은 그 앱 하나를 쓰고 있는 사용자들은 대부분 고정적으로 쭉 가잖아요. 그러면 사실 수익화에 좋은 현상은 아니에요. 근데 그런 경우다, 그런 시나리오다 하면 해보실 수 있는 게 광고 지면을 적어도 3개월에서 6개월 단위로 조금씩 업데이트를 해보시는 거예요. 지면의 위치를 업데이트해 보신다든가, 광고가 나오는 플로우에다가 변화를 줘 보신다든가. 그래서 사용자 입장에서 봤을 때는 계속해서 새로운 자극이 들어오는 그런 경험을 유도해 보시는 게 좋습니다. 이거는 게임사나 논게임사를 통틀어서 유저를 많이 갖고 있는 앱에 있어서의 광고 최적화하는 기술 중 하나거든요. 그래서 사용자들이 광고에 눈이 멀지 않도록 계속 눈을 띄워주는 그런 역할도 하시면 좋습니다. 아, 좋습니다. 감사합니다. 그러면 조금 구체적인 사례도 궁금한데요. 어떤 회사에서는 A/B 테스팅을 이렇게 했더니 엄청 성과가 좋더라, 이런 구체적인 사례도 있을까요? 네. A/B 테스팅은 사실 생각하시는 게 다 A/B 테스팅 시나리오가 될 수 있고요. 예를 들면은 제가 캐주얼 게임사를 운영하고 있다 해볼게요. 항상 이 스테이지 10에서 11 넘어갈 때 유저들이 30% 이상 이탈을 한다라는 의문이 들었을 때는 왜 넘어갈까 의문이 들 거잖아요. 그런데 마침 거기 전면 광고가 있었어요. 그럼 이 전면 광고 때문인가라는 의문이 들 거잖아요. 그럴 수 있죠. 예. 그래서 예를 들면은 북미 다수의 앱사들은 A/B 테스팅을 굉장히 활발하게 하고 있는데요. 예시로 몇 가지를 들어보자면요. 그럼 이 전면 광고 이슈인지를 진단하기 위해서 사용자들을 4~5개의 그룹으로 나눈 다음에 그룹 1번에는 전면 광고를 제거하고, 그룹 2번에는 전면 광고를 하루에 2번 보여주고, 그다음 그룹에는 4번 보여주고, 그다음 그룹은 이틀에 한 번 보여주는 이런 시나리오를 테스트를 해보는 거죠. 그렇게 한 충분히 2주, 3주 정도를 돌려본 다음에 사용자의 리텐션은 어땠는지, 나의 수익화 지표는 어땠는지, 내가 혹시 페이드 마케팅을 하고 있다면은 그 지표는 어떻게 변화했는지를 다 보고, 그랬을 때 ROAS나 LTV를 계산해 보는 거예요. 수익성이 어땠는지 시나리오별로. 그럼 그중에서 제일 성과가 안 좋고 제일 성과가 좋은 게 있을 거잖아요. 어떻게 하시겠어요? 그러면 성과가 좋은 거를 택하지 않을까요? 그렇죠. 성과가 좋은 게 디폴트 값이 되는 거예요. 그럼 요 디폴트 값으로 또 운영을 하면서 또 여러 가지 의문이 드는 상황들이 생길 거잖아요. 이걸 또 가설로 세우고 A/B 테스팅으로 시나리오 검증을 해 나가는 겁니다. 잘 나오는 걸 고정해 놓고 다른 변수들을 또 바꿔보고. 그렇죠. 그것만 계속 반복하면 점점 더 최적화가 되는군요. 그렇죠. 근데 이런 거, 사람이 이걸 다 설계하고 했다면 이제는 에이전트도 충분히 이런 설계를 할 수 있지 않을까 싶은데요. 그래서 이거를 그냥 에이전트한테 A/B 테스트 이런 거 변수 나눠서 설계해줘 하고 선택하고 하는 걸 계속 반복도 시킬 수 있지 않을까요? 네, 그럴 거라 예상합니다. 그리고 운영상에서 에이전트들이 손을 덜어주게 되면은 이런 테스트를 단기간에 더 많이 할 수 있을 것으로 기대를 하고 있어서요. 그러네요. 저희도 그런 시대가 빨리 오기를 희망하고 있습니다. 한 가지, 최근에 제가 유럽의 개발사 대표님을 만났는데 이분이 실제 엔지니어 출신은 아니세요. 근데 최근에 바이브코딩이나 AI 에이전트 나오면서 너무 신났다는 거예요. 예전에는 본인이 직접 못하니까 야, 이런 거 되지 않냐? 이거 이렇게 해보면 어때? 이게 말로 주문하고 기다리고 눈치 보고 했는데 이제는 본인이 다 돌린다는 거예요. 너무너무 신난다고. 정말 너무 제대로 진짜 즐거운 시대가 왔다고 되게 좋아하시더라고요. 아, 진짜 그럴 것 같아요. 사실 이거 A/B 테스트 해보고 싶은데 대표님이면은 &#39;이거 해줘&#39; 하기에는 또 각자 직원들 하는 일도 있고 복잡하니까. 근데 이제 직접 대표님이. 본인이 직접 돌리시고 그다음 날 아침에 야, 이렇게 하니까 이렇게 되던데? 하고 너무 신나하시더라고요. 그런 실험해 보기가 너무 좋은 세상이 됐네요. 네, 그러면 실제로 앱을 만들어서 광고를 붙이고자 하시는 분들 중에서 AI가 들어간 앱을 요즘에 많이들 만드시잖아요. 그래서 AI API, 제미나이 API를 연결해서 쓰게 되면 토큰 비용이 나온단 말이죠. 그러면 이거랑 광고 수익이랑 비교를 했을 때 광고 수익이 높아야 사실 앱을 만드는 의미가 있잖아요. 맞습니다. 그러면 이거를 설계함에 있어서 어떻게 개발자들이 설계를 해야 될까요? 아무래도 광고 단가도 다 다를 것 같고. 그리고 이게 복잡한 인프라가 필요하지 않을까? 이런 생각도 드는데, 이걸 어떻게 해결할 수 있을까요? 네, 너무나 좋은 질문 같습니다. 일단 1차적으로는 내가 예를 들어 수익 측면에서 내가 한 사람이 사용자에게 하루에 평균적으로 얼마를 벌 수 있고, 얼마를 벌고 있는지를 확인하는 게 중요한 것 같아요. 확인하는 작업을 하려면은 앞서 말씀드린 것처럼 트래킹도 해야 되고, 내 앱의 트래픽을 잘 이해하고 있어야 되잖아요. 그리고 결제하는 유저들을 빼놓고 광고 수익에 기여하는 유저들만 뽑고 논다면은 모든 것은 사용자 LTV에 달려 있을 것 같아요. 그래서 이 LTV를 극대화하기 위해서 다른 페이월 경험을 구성을 해야 되는, 구매를 할 것 같은 상위 2~3%의 사용자들에게는 화면이 전환되거나 할 때 광고가 나오는 것을 다 스킵을 해버리는 거고, 비구매 확률이 굉장히 높은 사용자들에게는 광고를 많이 보여주는 게 이득일 거잖아요. 그렇지만 어느 정도까지 보여주는 게 적정한지를 여러 테스트를 통해서 확인해야 될 것 같습니다. 그랬을 때 내가 지출하게 되는 API 비용 대비 나의 수익이 높다라고 하면 이게 굴러가는 비즈니스가 되는 거잖아요. 그래서 그 접점을 확인하셔야 될 것 같아요. 5회 토큰 비용에 예를 들어 1.5센트가 든다고 가정을 해보면요. 그 1.5센트보다 더 벌어야 되는데, 가령 나의 광고 eCPM이 30불이다. 그리고 광고 일치율이 95%다 하면은 내 수익이 2.85센트 정도가 될 겁니다. 그렇다 하면은 실제로 2.85센트에서 API 비용 1.5센트를 뺀 1.35센트가 남게 되는 거니까 이거는 유효한 비즈니스로 볼 수 있는 거죠. 그렇게 해서 내가 원하는 비즈니스를 구현하는 데 있어서 내가 가령 AI 토큰 비용을 얼마를 쓰는지, 그리고 나는 현재 얼마를 벌고 있는지 여기가 시작점이고요. 여기서 최적화를 해 나가는 작업이 필요할 것 같아요. 그런 데 있어서 인프라가 개발자가 만들어놔야 되는지, 아니면 이거를 파이어베이스나 애드몹에서 해주는지 이런 것도 궁금한데요. 1차적으로 광고 수익화를 한다 하면 애드몹을 돌리기 위한 SDK가 필요하겠죠. 그래서 1차적으로 이게 들어가고요. 파이어베이스를 쓴다고 하면 파이어베이스 애널리틱스 SDK가 추가로 필요합니다. 그리고 만약에 내가 앱 업데이트 없이 다양한 시나리오를 한번 사용자들에게 테스트를 해보고 싶다 하면 파이어베이스에 있는 리모트 컨피그라는 기능이 있어요. 원격 제어라고 보시면 됩니다. 앱 업데이트 없이 특정 사용자에게는 좀 다른 콘텐츠를 보여준다거나 할 수 있는 기능인데요. 요거에 지원하는 SDK, 그래서 도합 애드몹 플러스 파이어베이스 2개 SDK를 심으면 됩니다. 이야, 간단하네요. 뭔가 대단한 인프라를 요구하는 건 아니고. 네, 그러네요. 개발을 하시는 분들이라면 비교적 수월하게 일주일 내로는 다 충분히, 일주일도 사실 제가 본 바로 제일 빨리 하신 분들은 반나절 만에 이거 다 하시기도 하고요. 이야, 근데 요즘 바이브코딩에 SDK 연결 다 해주니까 1시간 만에, 30분 안에도 할 수 있지 않을까요? 가능할 것 같습니다. 좋습니다. 그럼 SDK 딱 2개만 연동하면 그런 수익화나 API 사용량 대비 수익이 나는지, 이런 거를 데이터로서 검증할 수 있다는 게. 일단은 수익화도 당연히 중요하지만, 그렇다고 전면 광고 이런 거 너무 많이 보여주면, 저도 생각해 보면 앱에서 전면 광고가 너무 많이 뜬다, 앱 삭제하게 되거든요. 그런 앱을 안 만들려면 사실 그 균형을 잘 맞춰야 되잖아요. 어떻게 하면 이 광고를 보여주는 것과 유저의 재방문, 즉 리텐션을 높이는 거를 어떻게 균형을 맞춰야 될까요? 근데 의외로 되게 많이 오해하시는 게 유저들은 무조건 광고를 싫어할 것이다라는 편견을 많이들 갖고 계신데, 사실 광고 자체보다는 타이밍입니다. 타이밍이 굉장히 중요하고요. 내가 정말 몰입도 있게 콘텐츠나 게임을 플레이하고 있는데 전면을 갑자기 발라버리면서 나의 몰입을 방해한다, 이게 정말 최악인 거거든요. 그래서 유저의 몰입감을 방해하지 않는 적당한 그런 새로운 포맷들이 굉장히 많이 나오고 있고요. 이런 게 최근에 계속 저희 구글에서도 투자하고 있는 포맷의 새로운 혁신의 방향성이기도 합니다. 그러면 유저의 흐름을 깨지 않는 그런 광고가 새로 나오는 건가요? 네, 이번에 새로운 포맷들이 좀 소개되고 있는데, 세준님이 조금 더 소개해 주실 수 있을 것 같아요. 네, 일반적으로 알고 계시는 디스플레이 배너, 전면 광고, 리워드 비디오 등은 잘 알려져 있죠. 저희가 새롭게 이번에 출시한 포맷 중에 픽처 인 픽처, 영어로 PiP 약어인데요. 예를 들어 여러분들이 유튜브 보시다가 홈 버튼을 누르거나 아니면 홈 화면으로 나가면 이렇게 작은 화면으로 영상이 띄워져 있잖아요. 딱 그렇게 광고가 나오는 거예요. 그래서 그게 픽처 인 픽처 포맷이라고 해서 몰입감 있게 콘텐츠를 소비하지만 그걸 방해를 최소화하면서 광고를 보여줄 수 있는 그런 포맷이고요. 요지는 앱 콘텐츠를 소비하는 사용자의 경험이 가장 중요하잖아요. 이거를 최대한 지키면서 그럼에도 그 안에서 광고 비즈니스를 만들어 볼 수 있는 그런 새로운 포맷들을 많이 개발을 하고 있습니다. 아, 그렇군요. 굉장히 혁신적이네요. 좋게 봐주셔서 감사합니다. 근데 저 스퀴즈백 데모 보고 깜짝 놀랐는데 그냥 기존 화면 그대로 살짝 쪼그라들고 주변 경계부만 광고가 딱 뜨더라고요. 그래서 와, 이거면 진짜 광고를 아무리 넣더라도 사실 앱 사용 경험은 그대로 유지한 채로 또 광고 수익도 얻어갈 수 있으니까 개발자들은 거의 무조건 도입을 해야겠다라는 생각이 좀 들었습니다. 맞습니다. 네, 이번에는 좀 해외 시장, 글로벌 시장으로 넘어가 보겠습니다. 한국에 계신 많은 개발자분들이 글로벌 타겟으로 앱을 만드는 경우가 많은데요. 그러면 여기에 광고를 넣을 때 글로벌 타겟 대상 광고를 그냥 한국에서도 만들 수 있는 건지, 아니면 해외 사업자를 내가지고 해외 사업자여야지만 이렇게 해외 광고를 유치를 할 수 있는 건지, 그런 게 궁금한데요. 어떻게 되어 있나요? 실제로 애드몹 SDK 하나만 넣으시면 전 세계 유저들을 타겟하실 수가 있습니다. 그래서 해외 오피스가 필요하다거나 그런 건 전혀 필요가 없고요. 다만 제일 중요한 거는 여러 국가의 유저들이 우리 앱을 사랑하게 만드는 데 훨씬 더 시간을 많이 쓰시는 게 훨씬 더 중요합니다. 그냥 자동으로 SDK 안에서 글로벌 광고가 다 되는군요. 그럼요. 다만 해외 유저들이 우리 앱에 잘 방문하고 리텐션 될 수 있는 그런 장치들을 잘 마련하시고, 계속 강조되는 것처럼 리포팅이나 이런 대시보드 보시면서 어떤 부분들을 좀 더 개선해서 유저의 경험을 좀 더 향상시키고 계속 재방문하거나 다시 리텐션하게 하실 것인가를 고민하시는 게 훨씬 더 중요해졌다고 볼 수 있을 것 같아요. 이야, 좋은데요. 그럼 광고 사이드는 그냥 구글 애드몹에 맡기고 앱의 본질에만 딱 집중하면 되는. 맞습니다. 너무 좋은 환경이 된 것 같습니다. 그러면 좀 더 고급화된 세부 기술도 있을까요? 이거는 사실 개인적으로 하고 싶은 말이 되게 많은데요. 일단 구현하는 측면으로는 내 유저가 한국에 있든 미국에 있든 은영님께서 말씀하신 대로 그냥 구글 GMA SDK 하나만 구현해 놓으면 알아서 전 세계 유저들에게 광고가 송출이 돼요. 제가 그래도 몇 년간 한국 앱 퍼블리셔분들과 일을 하면서 느낀 경험을 조금 소개해 드리고 싶은데요. 한국 퍼블리셔분들이 되게 좋은 아이디어도 많으시고, 그리고 선택과 집중도 잘 하시는 편 같아요. 근데 앱 콘텐츠에 대해서는 이 기조가 뚜렷하게 보이는데, 수익화 쪽으로 넘어가면 굉장히 보수적으로 바뀌시는 경우를 많이 봤습니다. 즉, 저희 시선에서 봤을 때는 지금 갖고 계신 기준보다 좀 더 올려서 수익화를 해보셔도, 가령 전면 광고 하루에 하나 보여주던 걸 2회까지 보여주셔도 괜찮을 것 같은데, 이걸 테스트해 볼 여력이 안 되신다거나 혹은 그렇게까지 해야 되느냐 하는 질문을 가지고 안 가시는 경우가 많았어요. 근데 글로벌 시장에서 좀 유의미하게 성과를 내려면 나는 글로벌 유저들을 타겟팅하는 수많은 앱 퍼블리셔들과 경쟁을 하는 위치가 되잖아요. 그렇기 때문에 그 시장에서 실제 가치 있게 비즈니스를 하려면 조금 더 공격적으로 가보실 필요도 있을 것 같아요. 그래서 기술적인 구현보다는 소위 개발하시는 분들이 마인드셋 측면에서 수익화도 조금 더 내가 잘해볼 수 있지 않을까 하는 고민을 해보시고, 그다음에 전 세계 유저들이 다 한국 유저, 사실 한국 유저는 광고에 굉장히 민감한 편입니다. 아, 그렇군요. 근데 반면에 예를 들어 스토어의 리뷰를 보면 너 고마워. 너가 이거 광고 넣어줬기 때문에 내가 무료로 쓰는 거 알고 있으니까 앞으로 응원할게 이러는 유저도 많이 있거든요. 그렇기 때문에 너무 두려워하지 마시고요. 앞서도 말씀드린 대로 어디까지 광고 프리퀀시를 높이는 게 내 앱 유저들의 임계점인지를 계속 확인해 보시면서, 그것도 국가별로 진출하시면 국가별로 전략을 그렇게 확인해 보시는 게 중요하지 않을까 생각을 합니다. 아, 그렇군요. 그러면 보시는 분들 살짝 좀 더 횟수를 늘려가지고 약간 공격적으로 하셔도 수익화 측면에서 훨씬 좋을 것 같습니다. 네, 그럼 추가로 좀 실용적인, 실무적인 팁도 좀 궁금할 것 같은데요. SDK를 설치하고 나서 광고 횟수를 좀 더 공격적으로 해봐야겠다라고 하시는 분들이 광고 횟수를 어떻게 늘릴 수가 있는 건가요? 네, 두 가지 방법이 있을 것 같아요. 디스플레이 광고처럼 퍼블리셔가 코드로 설정한 순간에 광고가 나가게 되는 광고는 하드코딩으로 하셔야 돼요. 그래서 이런 조건을 만족해서 이런 스크린에 왔을 때 이 광고를 보여주라는 걸 코딩으로 하셔야 되고, 보상형 광고 같은 경우는 애드몹 프론트엔드 콘솔에서 사용자당 하루 프리퀀시 캡 2회, 3회 이렇게 설정은 하실 수가 있어요. 근데 되게 좀 깊게 들어가서 내가 분석을 해보고 사용자마다 광고 경험을 되게 맞춰서 가지고 싶다 하시면 사실 코딩하는 작업이 수반되기는 해야 됩니다. 근데 요즘에는 그런 코딩도 AI에 맡기면 어느 정도 해주니까. 맞습니다. 그냥 AI한테 좀 더 횟수 늘려줘만 해도 알아서 설정을 바꿔줄 수 있겠네요. 그렇죠. 좋습니다. 그러면 좀 더 공격적으로 글로벌 타겟 하시는 분들은 광고 횟수를 좀 늘려보셔도 좋을 것 같습니다. 아까 저희 처음에 조코딩님하고 얘기 나눌 때 결제하는 유저 비율이 굉장히 적고 비결제 유저가 비율이 높다고 했잖아요. 근데 결국은 비결제 유저의 LTV는 빵인 거예요. 광고 없으면. 나의 수익에 기여하는 게 0인 거잖아요. 그렇죠, 그렇죠. 나는 서버 유지비 비용이 나가고 계속 비용만 나가는 마이너스인 상태인 거라, 그거를 딱 한국에서 했다 생각해 보시고 글로벌을 봐 보시면 은영님 말씀하신 대로 결제 유저의 풀이 더 줄 거예요. 훨씬 줄어들죠. 아까 제가 5% 얘기했잖아요. 5% 미만. 한국이 그럼 좀 더 높고 해외가 낮군요. 많이 높습니다. 그렇군요. 최적화도 애드몹 SDK만 넣으면 알아서 해주는 편일까요? 기본적인 최적화는 돌아가고요. 근데 내가 고급 최적화를 해보고 싶다 하면 좀 시간 투자를 하셔야죠. 그렇군요. 근데 그것 또한 제 생각에는 바이브코딩으로 어느 정도 코딩 단에서도 AI가 해주는 영역들이 있을 것 같아서. 그날이 왔다고 생각합니다. 또 이 방송에서 나가도 되는지 모르겠지만 업데이트 내용을 좀 미리 들어봤을 때 스킬도 나왔다고 들었거든요. 그래서 그런 스킬 같은 걸 에이전트에 꽂기만 하면 알아서 이런 최적화도 해줄 수 있지 않을까 싶은데. 그렇죠. 맞나요? 가능해질 걸로 생각합니다. 좋습니다. 야, 그러면 이런 원래 되게 고급 기술일 수 있잖아요. 이런 국가별로 최적화를 맞춰서 하고 이런 게 되게 어려울 수 있었는데 사실 이거를 요즘 AI 에이전트 시대니까 그냥 애드몹 스킬만 꽂아놓고 알아서 해줘만 해도 내 데이터를 분석하고 그거에 맞춰서 광고를 넣으면 굉장히 수익화를 더 잘할 수가 있겠네요. 그렇죠. 과거 대비 운영 비용이 확실히 절감이 될 거고요. 과거에 고민을 해서 코딩을 하는 일들을 에이전트한테 위임을 맡겨버릴 수 있으니까 같은 시간에 더 많은 테스트도 해볼 수 있고, 더 많은 최적화의 결과도 보실 수 있을 것 같습니다. 좋습니다. 글로벌 수익화가 점점 쉬워지고 있군요. 좋습니다. 네, 마지막으로 지금 제 구독자분들 중에 1인 앱 개발해서 사이드 프로젝트하고 이런 분들 굉장히 많으세요. 그래서 그런 분들을 위해서 수익화를 위한 팁을 주신다면 어떤 게 있을지, 마무리로 부탁드리겠습니다. 저는 좀 의외의 답변일 수도 있는데요. 내가 유저들에게 어떤 경험을 선사하고 싶은가, 내 앱의 정말 유니크한 아이덴티티가 무엇인가에 대해서 훨씬 더 날카롭게 고민하시는 것을 너무너무 추천드립니다. 진짜 나는 유저들에게 어떤 경험을 선사하고 싶은가에 대해서 훨씬 더 나만의 색깔을 가지고 고민해 보시면 너무 좋을 것 같아요. 좋네요. 광고는 구글에게 맡겨라. 앱의 본질만 집중하면 되는 그런 시대가 점점 되고 있는 것 같습니다. 네, 그다음에 세준님. 은영님께서 멋있는 말씀해 주셨으니까 저는 조금 더 실용단으로 한번 가보자면요. 고민하시는 시간 조금 덜어내시고 실제 해보시면 좋을 것 같아요. 조그마한 트래픽이라도 실제 고민거리를 테스트를 해보시고 결과를 보신 다음에 계속 단계별로 업데이트를 해보시는 그런 실행 전략을 강화하시는 것도 좋을 것 같아요. 왜냐하면 저희가 AI 얘기 많이 나눴지만 AI로 인해서 개발하는 속도가 많이 빨라졌습니다. 2년 전에 내가 한 달 고민하고 한 달 개발해서 출시하는 게 지금은 누군가에게는 3일 고민하고 3일 테스트해 보고 3일 업데이트하고 계속 발전해 나갈 수 있거든요. 즉, 속도 경쟁도 하나의 민감한 상황이 된 것 같아요. 그렇기 때문에 고민 중요하다. 그렇지만 실행을 꼭 해보시고 그 결과를 보시고 또 빠르게 실행을 해보시는 것, 그게 좀 더 있으면 좋지 않을까 생각합니다. 굉장히 실용적인 팁 감사드립니다. 그게 저는 제일 인상적이었던 것 같아요. 그러니까 한국 사람들이 생각보다 광고 수익화를 이거 좀 너무 이탈 많이 하지 않을까 싶어서 주저하는 그런 성향이 많다는 게 좀 인상적이었고, 글로벌에서는 좀 더 광고를 더 과감하게 시도를 해보셔도 좋지 않을까 싶습니다. 오늘 유익한 말씀해 주신 두 분 너무 감사드리고요. 네, 앱 수익화는 처음부터 거창하게 막 생각하실 필요가 없습니다. 그냥 SDK 딱 두 개만 설치하면 구글이 웬만한 영역들은 알아서 해주거든요. 그래서 이번에 진행하신 사이드 프로젝트가 있다면 구글의 파이어베이스, 애드몹 SDK를 딱 적용을 하시고 광고 수익화 여러 가지 시도를 해보시면서 내 앱의 글로벌 앱 수익화를 성공적으로 이뤄내시길 응원하겠습니다. 네, 그러면 이제 방송 마치도록 하겠습니다. 두 분 참여해 주셔서 감사드립니다. 감사합니다. 감사합니다. 즐거웠습니다~ 파이팅!",
-        "analysis_date": "2026-11-06T03:21:18+00:00",
-        "channel_name": "조코딩 JoCoding",
-        "topic_tags": [
-          "agents",
-          "automation",
-          "monetization"
-        ],
-        "keywords": [
-          "agents",
-          "automation",
-          "monetization",
-          "앱",
-          "만들기는",
-          "쉬워졌다",
-          "이제"
-        ],
-        "tools": [],
-        "flow": [
-          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
-          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
-          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
-        ],
-        "claims": [
-          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
-          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
-        ],
-        "transcript_highlights": [
-          "내가 정말 몰입도 있게 콘텐츠나 게임을 플레이하고 있는데 전면을 갑자기 발라버리면서 나의 몰입을 방해한다, 이게 정말 최악인 거거든요. 그래서 유저의 몰입감을 방해하지 않는 적당한 그런 새로운 포맷들이 굉장히 많이 나오고 있고요. 이런 게 최근에 계속 저희 구글에서도 투자하고 있는 포맷의 새로운 혁신의 방향성이기도 합니다.",
-          "근데 이런 거, 사람이 이걸 다 설계하고 했다면 이제는 에이전트도 충분히 이런 설계를 할 수 있지 않을까 싶은데요. 그래서 이거를 그냥 에이전트한테 A/B 테스트 이런 거 변수 나눠서 설계해줘 하고 선택하고 하는 걸 계속 반복도 시킬 수 있지 않을까요? 그리고 운영상에서 에이전트들이 손을 덜어주게 되면은 이런 테스트를 단기간에 더 많이 할 수 있을 것으로 기대를 하고 있어서요.",
-          "그렇지만 어느 정도까지 보여주는 게 적정한지를 여러 테스트를 통해서 확인해야 될 것 같습니다. 그랬을 때 내가 지출하게 되는 API 비용 대비 나의 수익이 높다라고 하면 이게 굴러가는 비즈니스가 되는 거잖아요. 그래서 그 접점을 확인하셔야 될 것 같아요."
-        ],
-        "top_comments": [
-          {
-            "video_id": "Zt9_SAgsaaw",
-            "comment_id": "Ugx02s8VwPb25KO3MRN4AaABAg",
-            "author": "@머튼스센",
-            "text": "인터넷에 검색하면 나오는 내용 말고\n애드센스 심사 거절 사유 같은 오래된 이슈나 좀 제대로 다뤄주세요;; 열심히 오랜시간 만들어놓고 가치가 별로 없다는 이유로 거절 때려서 좌절하는 사람들이 얼마나 많은데 ㅋㅋㅋ",
-            "like_count": 1,
-            "reply_count": 0,
-            "published_at": "2026-11-05T22:45:40Z"
-          },
-          {
-            "video_id": "Zt9_SAgsaaw",
-            "comment_id": "UgxSxYfrhABqI3NEYpx4AaABAg",
-            "author": "@A_serena",
-            "text": "54초? 첫 시청자네요 여성분 목소리 좋으시네요 잘 볼게요",
-            "like_count": 1,
-            "reply_count": 0,
-            "published_at": "2026-11-05T10:02:46Z"
-          },
-          {
-            "video_id": "Zt9_SAgsaaw",
-            "comment_id": "Ugx2_WE8Bf3X_nzxcAh4AaABAg",
-            "author": "@jocoding",
-            "text": "Google AdMob의 새로운 광고·수익화 자료를 확인해 보세요!\nhttps://forms.gle/mFaTyxASboq32BHE6\n\n바이브 코딩으로 앱을 만들었다면, 이제 수익화를 고민할 차례입니다.\n스페인 바르셀로나 구글 글로벌 앱 서밋 2026 현장에서 구글 코리아 앱 수익화 전문가 두 분께 직접 물어봤습니다.\n\n구글이 처음으로 하나의 글로벌 행사로 연 Google Global App Summit 2026(바르셀로나)에 다녀왔습니다. 행사장 팟캐스트 스튜디오에서 구글 코리아의 김은영 님(광고 수익화 사업 총괄), 오세준 님(모바일 앱 광고 수익화)과 1인 개발자를 위한 앱 광고 수익화를 이야기했습니다.\n\n이 영상에서 다루는 것\n✔ 광고와 결제를 섞는 하이브리드 수익화\n✔ 광고 단가는 어떻게 정해질까? (마트 시식 비유)\n✔ A/B 테스트로 광고 최적화하는 법\n✔ AI 앱의 API 비용, 광고 수익으로 감당할 수 있을까\n✔ 필요한 건 SDK 두 개: 애드몹 + 파이어베이스\n✔ 사용자 경험을 고려한 새 광고 포맷 PiP·스퀴즈백\n✔ 해외 법인 없이 글로벌 광고, 국가별 전략\n✔ AI 에이전트 시대의 수익화 자동화\n\n📌 타임라인\n00:00 구글 글로벌 앱 서밋 현장\n00:15 인트로 · 출연자 소개\n01:12 광고와 결제를 함께 쓰는 하이브리드 수익화\n04:24 광고 노출과 단가의 관계: 마트 시식 비유\n07:05 A/B 테스트로 최적화하는 법\n10:10 AI 앱의 API 비용, 광고로 감당할 수 있을까\n12:29 애드몹 + 파이어베이스 SDK와 리모트 컨피그\n13:44 광고와 리텐션의 균형, 새로운 광고 포맷\n16:06 해외 법인 없이도 글로벌 광고가 될까\n17:26 광고 빈도와 사용자 반응을 테스트하는 법\n19:35 광고 빈도를 조정하는 실전 팁\n20:40 비결제 사용자의 광고 수익화\n21:14 AI 에이전트 시대의 수익화 최적화\n22:35 1인 개발자를 위한 마무리 팁\n24:10 마무리\n\n📚 영상 내 수치의 출처 및 적용 범위\n01:49 한국 스마트폰 평균 설치 앱 수\n앱에이프(App Ape)·모비데이즈: 2018년 10월 국내 안드로이드 스마트폰 기준 평균 102개 설치\nhttps://www.mobiinside.co.kr/2018/12/05/press-mobidays-3/\n\n02:11 유료 전환율 및 한국 시장 관련 참고 자료\n‘5% 미만’은 글로벌 무료 기반(Freemium) 앱의 개별 앱 내 유료 전환율 기준입니다. 설치 후 35일 중앙값은 2.1%입니다(RevenueCat, State of Subscription Apps 2026).\nhttps://www.revenuecat.com/state-of-subscription-apps-2026/\n한국은 다운로드당 인앱결제 수익(RPD) 상위권 시장입니다(Sensor Tower, State of Mobile 2026).\nhttps://sensortower.com/blog/state-of-mobile-2026\n\n※ 영상 속 기능의 출시 상태와 수치는 촬영 시점(2026년 10월) 발언·Google 발표 기준이며, 이후 달라질 수 있습니다.\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, Tae hwan Kim님, 시원-r9u님, 그래머피티님, GomnaStudio님, 천사슥님, shintony667님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#앱수익화 #바이브코딩 #GoogleAdMob #GlobalAppSummit2026 #giftfromgoogle",
-            "like_count": 1,
-            "reply_count": 0,
-            "published_at": "2026-11-05T10:01:38Z"
-          }
-        ]
-      },
-      {
         "video_id": "ZpGJbPOZFps",
         "channel_key": "ucb11saf7wsn4grcqukoohrw",
         "title": "아이패드 미니 가격인데.. 프로 키보드와 팬슬이 기본 구성품이라고?",
@@ -41462,6 +42380,90 @@ window.__DASHBOARD_DATA__ = {
             "like_count": 8,
             "reply_count": 0,
             "published_at": "2026-11-05T10:13:15Z"
+          }
+        ]
+      },
+      {
+        "video_id": "Zt9_SAgsaaw",
+        "channel_key": "ucqne2jmbasnybjgacubirrg",
+        "title": "앱 만들기는 쉬워졌다, 이제 돈 버는 방법 | Google AdMob | Global App Summit 2026",
+        "description": "Google AdMob의 새로운 광고·수익화 자료를 확인해 보세요!\nhttps://forms.gle/mFaTyxASboq32BHE6\n\n바이브 코딩으로 앱을 만들었다면, 이제 수익화를 고민할 차례입니다.\n스페인 바르셀로나 구글 글로벌 앱 서밋 2026 현장에서 구글 코리아 앱 수익화 전문가 두 분께 직접 물어봤습니다.\n\n구글이 처음으로 하나의 글로벌 행사로 연 Google Global App Summit 2026(바르셀로나)에 다녀왔습니다. 행사장 팟캐스트 스튜디오에서 구글 코리아의 김은영 님(광고 수익화 사업 총괄), 오세준 님(모바일 앱 광고 수익화)과 1인 개발자를 위한 앱 광고 수익화를 이야기했습니다.\n\n이 영상에서 다루는 것\n✔ 광고와 결제를 섞는 하이브리드 수익화\n✔ 광고 단가는 어떻게 정해질까? (마트 시식 비유)\n✔ A/B 테스트로 광고 최적화하는 법\n✔ AI 앱의 API 비용, 광고 수익으로 감당할 수 있을까\n✔ 필요한 건 SDK 두 개: 애드몹 + 파이어베이스\n✔ 사용자 경험을 고려한 새 광고 포맷 PiP·스퀴즈백\n✔ 해외 법인 없이 글로벌 광고, 국가별 전략\n✔ AI 에이전트 시대의 수익화 자동화\n\n📌 타임라인\n00:00 구글 글로벌 앱 서밋 현장\n00:15 인트로 · 출연자 소개\n01:12 광고와 결제를 함께 쓰는 하이브리드 수익화\n04:24 광고 노출과 단가의 관계: 마트 시식 비유\n07:05 A/B 테스트로 최적화하는 법\n10:10 AI 앱의 API 비용, 광고로 감당할 수 있을까\n12:29 애드몹 + 파이어베이스 SDK와 리모트 컨피그\n13:44 광고와 리텐션의 균형, 새로운 광고 포맷\n16:06 해외 법인 없이도 글로벌 광고가 될까\n17:26 광고 빈도와 사용자 반응을 테스트하는 법\n19:35 광고 빈도를 조정하는 실전 팁\n20:40 비결제 사용자의 광고 수익화\n21:14 AI 에이전트 시대의 수익화 최적화\n22:35 1인 개발자를 위한 마무리 팁\n24:10 마무리\n\n📚 영상 내 수치의 출처 및 적용 범위\n01:49 한국 스마트폰 평균 설치 앱 수\n앱에이프(App Ape)·모비데이즈: 2018년 10월 국내 안드로이드 스마트폰 기준 평균 102개 설치\nhttps://www.mobiinside.co.kr/2018/12/05/press-mobidays-3/\n\n02:11 유료 전환율 및 한국 시장 관련 참고 자료\n‘5% 미만’은 글로벌 무료 기반(Freemium) 앱의 개별 앱 내 유료 전환율 기준입니다. 설치 후 35일 중앙값은 2.1%입니다(RevenueCat, State of Subscription Apps 2026).\nhttps://www.revenuecat.com/state-of-subscription-apps-2026/\n한국은 다운로드당 인앱결제 수익(RPD) 상위권 시장입니다(Sensor Tower, State of Mobile 2026).\nhttps://sensortower.com/blog/state-of-mobile-2026\n\n※ 영상 속 기능의 출시 상태와 수치는 촬영 시점(2026년 10월) 발언·Google 발표 기준이며, 이후 달라질 수 있습니다.\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, Tae hwan Kim님, 시원-r9u님, 그래머피티님, GomnaStudio님, 천사슥님, shintony667님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#앱수익화 #바이브코딩 #GoogleAdMob #GlobalAppSummit2026 #giftfromgoogle",
+        "published_at": "2026-11-05T10:00:37Z",
+        "duration_seconds": 1512,
+        "view_count": 8099,
+        "like_count": 64,
+        "comment_count": 4,
+        "engagement_rate": 0.008396098283738733,
+        "thumbnail_url": "https://i.ytimg.com/vi/Zt9_SAgsaaw/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=Zt9_SAgsaaw",
+        "format": "워크플로우 튜토리얼",
+        "hook_type": "수익",
+        "title_pattern": "핵심 포인트 직설형",
+        "one_line_summary": "구글 글로벌 앱 서밋에서 하이브리드 수익화 전략과 A/B 테스트 최적화, AI 에이전트를 활용한 수익 자동화 등 1인 개발자를 위한 효율적인 광고 운영 방안을 논의했습니다.",
+        "why_it_works": "수익 훅으로 관심을 끌고, 워크플로우 튜토리얼 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
+        "recommendation": "훅 구조: 도입 15초 안에 '수익' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 워크플로우 튜토리얼 형식을 유지하되 agents를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: 'agents가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: agents 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: agents 지금 봐야 할 3가지",
+        "transcript_status": "available",
+        "transcript_source": "apify",
+        "transcript_language": "ko",
+        "transcript_text": "안녕하세요. 조코딩입니다. 저는 지금 스페인 바르셀로나에서 열리는 구글 글로벌 앱 서밋에 와 있습니다. 이번 행사는 전 세계에서 앱 퍼블리셔, 게임사 포함해 가지고 앱 수익화 관련해서 다양한 업데이트나 꿀팁이나 이런 것들을 공유하는 행사입니다. 요즘 1인 개발 굉장히 많이 하시면서 바이브 코딩으로 앱 만드신 분들, 글로벌하게 수익화를 하고 싶은 분들이 굉장히 많이 계실 것 같은데요. 어떻게 하면 잘 할 수 있을지, 오늘 구글에 계신 수익화 전문가 두 분을 모시고 이야기를 나눠보려고 합니다. 세준님, 은영님 반갑습니다. 반갑습니다. 반갑습니다. 안녕하세요. 각자 자기소개와 함께 어떤 일을 하고 계신지 소개를 부탁드리겠습니다. 네, 제가 먼저 소개해 드릴게요. 저는 김은영이고요. 구글 코리아에서 광고 수익화 사업 총괄하고 있습니다. 아마 구독자분들께는 애드몹이라는 이름으로 더 익숙하실 것 같아요. 애드몹이나 구글 애드 매니저를 활용해서 광고로 우리 앱을 수익화하는 역할을 도와드리고 있습니다. 아, 좋습니다. 안녕하세요. 저는 오세준이라고 하고요. 저도 은영님과 함께 한국에서 모바일 앱 광고 수익화를 담당하고 있습니다. 광고 수익화가 앱, 웹, 비디오 여러 가지가 있는데 은영님 조직에서 앱 비즈니스 쪽을 담당하고 있습니다. 네, 그럼 많은 분들이 광고를 도입하는 거, 혹은 구독을 도입하는 거, 다양한 수익화 방법이 있잖아요. 근데 이거를 어떤 식으로 균형을 맞춰서 어떻게 수익화를 해야 가장 최적화된 앱의 수익화가 될 수 있을까 고민이 많으실 것 같습니다. 그래서 전문가분들께 어떻게 해야 최적화된 수익을 얻을 수 있는지 여쭤보고 싶은데요. 네, 그런 질문 실제로 많이 해주세요. 그런데 저희는 핵심은 하이브리드 수익화에 있다고 말씀을 드리거든요. 한번 상상을 해볼게요. 저희가 한국 사람들 기준으로 평균 스마트폰 하나에 앱 몇 개나 깔려 있을 것 같으세요? 한 100개 되려나요? 너무 정확한데요. 보통 100여 개 전후로 깔려 있고요. 당연히 앱 내에서도 유저가 느끼는 각 앱에 대한 정서적, 경제적 애착감은 굉장히 다르거든요. 그러다 보니까 유저들에게 다양한 선택지를 드리는 게 굉장히 중요하다라는 말씀을 드리고 싶고요. 조금 더 구체적으로 숫자를 한번 짚어볼게요. 실제 앱 내의 결제, 인앱 결제하는 유저들이 전체 유저의 몇 프로나 될 것 같으세요? 한국 유저 기준으로. 한 10%, 20% 되지 않을까요? 10%, 20%? 훨씬 적어요. 사실 5% 미만입니다. 아, 유료 결제한 사람이 5% 미만? 네, 5% 미만이고요. 한국 유저가 높은 편입니다. 한국 유저들이 굉장히 그래도 지불 의향이 높으셔서 높은 편이고, 그렇기 때문에 이 균형을 잘 맞추는 게 너무 중요하고요. 95% 유저에 대해서 광고 경험을 통해서 수익화를 잘 유지하시는 거 너무너무 중요하고, 또 한편으로는 무리하게 광고를 넣었다가 이 5%라고 하는 너무나 핵심 유저들의 인앱 결제를 또 막아도 안 되잖아요. 이 균형을 잘 갖추는 게 너무 중요하겠죠. 아, 그럼 어떻게 균형을 맞출 수 있을까요? 그 핵심을 아마 세준님이 더 구체적인 사례를 가지고 말씀해 주실 수 있을 것 같아요. 예를 들어서 광고 두 가지로 나눌 수 있을 것 같아요. 개발자가 지정한 시점에 왔을 때 보여주는 푸시형 광고, 디스플레이 광고들이 있겠죠. 반대로 유저가 원했을 때 클릭해서 보는 보상형 광고들이 있을 텐데요. 보상형 광고는 인앱 결제와 비슷한 속성을 띠고 있어요. 사용자가 니즈를 느끼면 결제를 하듯이 내가 이거 광고를 보고 보상을 받아야겠네 하면 광고를 시청하는 거잖아요. 그래서 가령 결제 유저에게는 보상형 광고만 한정해서 노출을 일부 해주는 전략이 있을 수 있겠고요. 비구매 유저 대상으로는 다양한 광고 포맷을 활용하시면 좋을 것 같아요. 예를 들면 베트남에 있는 벌컨 랩스라는 개발사의 경우에는 저희가 네이티브 전면이라는 포맷이 있습니다. 네이티브 광고는 광고의 UI에 대한 경험, 컨트롤을 개발사에게 주는 거예요. 즉, 내려지는 광고 크리에이티브를 받아서 노출하는 게 아니라 아이콘은 어디에 넣고, 이미지 에셋은 어디에 넣고, 텍스트 에셋은 어디에 넣을지를 개발자가 정하는데요. 이런 새로운 광고 포맷을 통해서 광고 노출량을 많이 증가를 시켰고, 결과적으로 ARPDAU 기준으로는 21%가 올라간 그런 결과를 갖고 왔거든요. 와, 그럼 광고 수익이 한 10억을 벌었다 하면 21%, 2억 1천만 원을 더 추가로. 설정만 조금 바꿨는데. 광고 포맷 하나 새롭게 도입한 거죠. 그런 게 예시가 있고요. 그래서 핵심은 광고는 같은 유저에게 100번, 200번, 300번 보여준다고 이게 단가가 비례해서 쭉 가는 게 아니라 노출량이 한 유저에게 누적될수록 광고 단가는 떨어져요. 그렇기 때문에 가령 보상형 광고다. 내 앱에서 보상형 광고를 보는 사람이 20%였다면 내가 새롭게 지면을 개발해서 혹은 새로운 포맷을, 벌컨 랩스의 사례처럼 새로운 포맷을 만들어서 어떻게 하면 광고 노출량이 없거나 적었던 유저들을 더 끌어올릴 것인가 고민하는 게 좋습니다. 그럼 새로운 지면을 만들고 또 새로운 포맷이 등장하면 빠르게 도입을 실험해 보는 것도 굉장히 좋을 수 있겠네요. 마트 시식 행사를 예시로 들어볼게요. 여기 잘 구워놓은 고기 10점이 있어요. 이거를 10명의 사람이 와서 한 명이 한 점씩 먹어보고 10명이 동시에 구매 고민을 하는 게 구매 확률이 높을까요? 아니면 앞에 왔던 한 명이 10개를 다 집어먹고 살지 말지 고민하는 게 더 적합할까요? 더 많은 사람들이. 똑같습니다. 저희가 광고 수익화할 때 들어오는 광고, 이 광고를 누가 돈을 내고 집행하는지를 생각해 보면 광고주분들이잖아요. 광고주분들은 당연히 자기 마케팅 골을 달성하기 위해서 비용을 집행하는 건데, 그 집행한 비용이 한 사람 혹은 소수의 인원에게 집중되는 건 원하지 않을 거잖아요. 그게 수익화하는 측면에서는 한 소수의 유저에게 광고 노출량이 누적이 되면 광고 단가가 떨어지는 현상으로 이어지는 거죠. 근데 대부분의 경우 아마 광고 수익화를 해보신 개발자분들께서는 이게 시간이 지나니까 광고 단가 계속 떨어지는데 이슈 있는 거 아닌가 이렇게 생각을 많이 하시기도 해요. 그러면 그렇게 떨어지는 걸 다른 지면을 늘려가지고 안 본 고객들도 볼 수 있게 하거나 새로운 포맷을 도입하거나 하면은 해결이 될 수가 있군요. 맞습니다. 좋습니다. 만약에 특정 A라는 개발사가 나는 앱 하나만 운영하고 있고 더 새로운 앱을 출시할 계획이 없다. 그렇다면은 그 앱 하나를 쓰고 있는 사용자들은 대부분 고정적으로 쭉 가잖아요. 그러면 사실 수익화에 좋은 현상은 아니에요. 근데 그런 경우다, 그런 시나리오다 하면 해보실 수 있는 게 광고 지면을 적어도 3개월에서 6개월 단위로 조금씩 업데이트를 해보시는 거예요. 지면의 위치를 업데이트해 보신다든가, 광고가 나오는 플로우에다가 변화를 줘 보신다든가. 그래서 사용자 입장에서 봤을 때는 계속해서 새로운 자극이 들어오는 그런 경험을 유도해 보시는 게 좋습니다. 이거는 게임사나 논게임사를 통틀어서 유저를 많이 갖고 있는 앱에 있어서의 광고 최적화하는 기술 중 하나거든요. 그래서 사용자들이 광고에 눈이 멀지 않도록 계속 눈을 띄워주는 그런 역할도 하시면 좋습니다. 아, 좋습니다. 감사합니다. 그러면 조금 구체적인 사례도 궁금한데요. 어떤 회사에서는 A/B 테스팅을 이렇게 했더니 엄청 성과가 좋더라, 이런 구체적인 사례도 있을까요? 네. A/B 테스팅은 사실 생각하시는 게 다 A/B 테스팅 시나리오가 될 수 있고요. 예를 들면은 제가 캐주얼 게임사를 운영하고 있다 해볼게요. 항상 이 스테이지 10에서 11 넘어갈 때 유저들이 30% 이상 이탈을 한다라는 의문이 들었을 때는 왜 넘어갈까 의문이 들 거잖아요. 그런데 마침 거기 전면 광고가 있었어요. 그럼 이 전면 광고 때문인가라는 의문이 들 거잖아요. 그럴 수 있죠. 예. 그래서 예를 들면은 북미 다수의 앱사들은 A/B 테스팅을 굉장히 활발하게 하고 있는데요. 예시로 몇 가지를 들어보자면요. 그럼 이 전면 광고 이슈인지를 진단하기 위해서 사용자들을 4~5개의 그룹으로 나눈 다음에 그룹 1번에는 전면 광고를 제거하고, 그룹 2번에는 전면 광고를 하루에 2번 보여주고, 그다음 그룹에는 4번 보여주고, 그다음 그룹은 이틀에 한 번 보여주는 이런 시나리오를 테스트를 해보는 거죠. 그렇게 한 충분히 2주, 3주 정도를 돌려본 다음에 사용자의 리텐션은 어땠는지, 나의 수익화 지표는 어땠는지, 내가 혹시 페이드 마케팅을 하고 있다면은 그 지표는 어떻게 변화했는지를 다 보고, 그랬을 때 ROAS나 LTV를 계산해 보는 거예요. 수익성이 어땠는지 시나리오별로. 그럼 그중에서 제일 성과가 안 좋고 제일 성과가 좋은 게 있을 거잖아요. 어떻게 하시겠어요? 그러면 성과가 좋은 거를 택하지 않을까요? 그렇죠. 성과가 좋은 게 디폴트 값이 되는 거예요. 그럼 요 디폴트 값으로 또 운영을 하면서 또 여러 가지 의문이 드는 상황들이 생길 거잖아요. 이걸 또 가설로 세우고 A/B 테스팅으로 시나리오 검증을 해 나가는 겁니다. 잘 나오는 걸 고정해 놓고 다른 변수들을 또 바꿔보고. 그렇죠. 그것만 계속 반복하면 점점 더 최적화가 되는군요. 그렇죠. 근데 이런 거, 사람이 이걸 다 설계하고 했다면 이제는 에이전트도 충분히 이런 설계를 할 수 있지 않을까 싶은데요. 그래서 이거를 그냥 에이전트한테 A/B 테스트 이런 거 변수 나눠서 설계해줘 하고 선택하고 하는 걸 계속 반복도 시킬 수 있지 않을까요? 네, 그럴 거라 예상합니다. 그리고 운영상에서 에이전트들이 손을 덜어주게 되면은 이런 테스트를 단기간에 더 많이 할 수 있을 것으로 기대를 하고 있어서요. 그러네요. 저희도 그런 시대가 빨리 오기를 희망하고 있습니다. 한 가지, 최근에 제가 유럽의 개발사 대표님을 만났는데 이분이 실제 엔지니어 출신은 아니세요. 근데 최근에 바이브코딩이나 AI 에이전트 나오면서 너무 신났다는 거예요. 예전에는 본인이 직접 못하니까 야, 이런 거 되지 않냐? 이거 이렇게 해보면 어때? 이게 말로 주문하고 기다리고 눈치 보고 했는데 이제는 본인이 다 돌린다는 거예요. 너무너무 신난다고. 정말 너무 제대로 진짜 즐거운 시대가 왔다고 되게 좋아하시더라고요. 아, 진짜 그럴 것 같아요. 사실 이거 A/B 테스트 해보고 싶은데 대표님이면은 &#39;이거 해줘&#39; 하기에는 또 각자 직원들 하는 일도 있고 복잡하니까. 근데 이제 직접 대표님이. 본인이 직접 돌리시고 그다음 날 아침에 야, 이렇게 하니까 이렇게 되던데? 하고 너무 신나하시더라고요. 그런 실험해 보기가 너무 좋은 세상이 됐네요. 네, 그러면 실제로 앱을 만들어서 광고를 붙이고자 하시는 분들 중에서 AI가 들어간 앱을 요즘에 많이들 만드시잖아요. 그래서 AI API, 제미나이 API를 연결해서 쓰게 되면 토큰 비용이 나온단 말이죠. 그러면 이거랑 광고 수익이랑 비교를 했을 때 광고 수익이 높아야 사실 앱을 만드는 의미가 있잖아요. 맞습니다. 그러면 이거를 설계함에 있어서 어떻게 개발자들이 설계를 해야 될까요? 아무래도 광고 단가도 다 다를 것 같고. 그리고 이게 복잡한 인프라가 필요하지 않을까? 이런 생각도 드는데, 이걸 어떻게 해결할 수 있을까요? 네, 너무나 좋은 질문 같습니다. 일단 1차적으로는 내가 예를 들어 수익 측면에서 내가 한 사람이 사용자에게 하루에 평균적으로 얼마를 벌 수 있고, 얼마를 벌고 있는지를 확인하는 게 중요한 것 같아요. 확인하는 작업을 하려면은 앞서 말씀드린 것처럼 트래킹도 해야 되고, 내 앱의 트래픽을 잘 이해하고 있어야 되잖아요. 그리고 결제하는 유저들을 빼놓고 광고 수익에 기여하는 유저들만 뽑고 논다면은 모든 것은 사용자 LTV에 달려 있을 것 같아요. 그래서 이 LTV를 극대화하기 위해서 다른 페이월 경험을 구성을 해야 되는, 구매를 할 것 같은 상위 2~3%의 사용자들에게는 화면이 전환되거나 할 때 광고가 나오는 것을 다 스킵을 해버리는 거고, 비구매 확률이 굉장히 높은 사용자들에게는 광고를 많이 보여주는 게 이득일 거잖아요. 그렇지만 어느 정도까지 보여주는 게 적정한지를 여러 테스트를 통해서 확인해야 될 것 같습니다. 그랬을 때 내가 지출하게 되는 API 비용 대비 나의 수익이 높다라고 하면 이게 굴러가는 비즈니스가 되는 거잖아요. 그래서 그 접점을 확인하셔야 될 것 같아요. 5회 토큰 비용에 예를 들어 1.5센트가 든다고 가정을 해보면요. 그 1.5센트보다 더 벌어야 되는데, 가령 나의 광고 eCPM이 30불이다. 그리고 광고 일치율이 95%다 하면은 내 수익이 2.85센트 정도가 될 겁니다. 그렇다 하면은 실제로 2.85센트에서 API 비용 1.5센트를 뺀 1.35센트가 남게 되는 거니까 이거는 유효한 비즈니스로 볼 수 있는 거죠. 그렇게 해서 내가 원하는 비즈니스를 구현하는 데 있어서 내가 가령 AI 토큰 비용을 얼마를 쓰는지, 그리고 나는 현재 얼마를 벌고 있는지 여기가 시작점이고요. 여기서 최적화를 해 나가는 작업이 필요할 것 같아요. 그런 데 있어서 인프라가 개발자가 만들어놔야 되는지, 아니면 이거를 파이어베이스나 애드몹에서 해주는지 이런 것도 궁금한데요. 1차적으로 광고 수익화를 한다 하면 애드몹을 돌리기 위한 SDK가 필요하겠죠. 그래서 1차적으로 이게 들어가고요. 파이어베이스를 쓴다고 하면 파이어베이스 애널리틱스 SDK가 추가로 필요합니다. 그리고 만약에 내가 앱 업데이트 없이 다양한 시나리오를 한번 사용자들에게 테스트를 해보고 싶다 하면 파이어베이스에 있는 리모트 컨피그라는 기능이 있어요. 원격 제어라고 보시면 됩니다. 앱 업데이트 없이 특정 사용자에게는 좀 다른 콘텐츠를 보여준다거나 할 수 있는 기능인데요. 요거에 지원하는 SDK, 그래서 도합 애드몹 플러스 파이어베이스 2개 SDK를 심으면 됩니다. 이야, 간단하네요. 뭔가 대단한 인프라를 요구하는 건 아니고. 네, 그러네요. 개발을 하시는 분들이라면 비교적 수월하게 일주일 내로는 다 충분히, 일주일도 사실 제가 본 바로 제일 빨리 하신 분들은 반나절 만에 이거 다 하시기도 하고요. 이야, 근데 요즘 바이브코딩에 SDK 연결 다 해주니까 1시간 만에, 30분 안에도 할 수 있지 않을까요? 가능할 것 같습니다. 좋습니다. 그럼 SDK 딱 2개만 연동하면 그런 수익화나 API 사용량 대비 수익이 나는지, 이런 거를 데이터로서 검증할 수 있다는 게. 일단은 수익화도 당연히 중요하지만, 그렇다고 전면 광고 이런 거 너무 많이 보여주면, 저도 생각해 보면 앱에서 전면 광고가 너무 많이 뜬다, 앱 삭제하게 되거든요. 그런 앱을 안 만들려면 사실 그 균형을 잘 맞춰야 되잖아요. 어떻게 하면 이 광고를 보여주는 것과 유저의 재방문, 즉 리텐션을 높이는 거를 어떻게 균형을 맞춰야 될까요? 근데 의외로 되게 많이 오해하시는 게 유저들은 무조건 광고를 싫어할 것이다라는 편견을 많이들 갖고 계신데, 사실 광고 자체보다는 타이밍입니다. 타이밍이 굉장히 중요하고요. 내가 정말 몰입도 있게 콘텐츠나 게임을 플레이하고 있는데 전면을 갑자기 발라버리면서 나의 몰입을 방해한다, 이게 정말 최악인 거거든요. 그래서 유저의 몰입감을 방해하지 않는 적당한 그런 새로운 포맷들이 굉장히 많이 나오고 있고요. 이런 게 최근에 계속 저희 구글에서도 투자하고 있는 포맷의 새로운 혁신의 방향성이기도 합니다. 그러면 유저의 흐름을 깨지 않는 그런 광고가 새로 나오는 건가요? 네, 이번에 새로운 포맷들이 좀 소개되고 있는데, 세준님이 조금 더 소개해 주실 수 있을 것 같아요. 네, 일반적으로 알고 계시는 디스플레이 배너, 전면 광고, 리워드 비디오 등은 잘 알려져 있죠. 저희가 새롭게 이번에 출시한 포맷 중에 픽처 인 픽처, 영어로 PiP 약어인데요. 예를 들어 여러분들이 유튜브 보시다가 홈 버튼을 누르거나 아니면 홈 화면으로 나가면 이렇게 작은 화면으로 영상이 띄워져 있잖아요. 딱 그렇게 광고가 나오는 거예요. 그래서 그게 픽처 인 픽처 포맷이라고 해서 몰입감 있게 콘텐츠를 소비하지만 그걸 방해를 최소화하면서 광고를 보여줄 수 있는 그런 포맷이고요. 요지는 앱 콘텐츠를 소비하는 사용자의 경험이 가장 중요하잖아요. 이거를 최대한 지키면서 그럼에도 그 안에서 광고 비즈니스를 만들어 볼 수 있는 그런 새로운 포맷들을 많이 개발을 하고 있습니다. 아, 그렇군요. 굉장히 혁신적이네요. 좋게 봐주셔서 감사합니다. 근데 저 스퀴즈백 데모 보고 깜짝 놀랐는데 그냥 기존 화면 그대로 살짝 쪼그라들고 주변 경계부만 광고가 딱 뜨더라고요. 그래서 와, 이거면 진짜 광고를 아무리 넣더라도 사실 앱 사용 경험은 그대로 유지한 채로 또 광고 수익도 얻어갈 수 있으니까 개발자들은 거의 무조건 도입을 해야겠다라는 생각이 좀 들었습니다. 맞습니다. 네, 이번에는 좀 해외 시장, 글로벌 시장으로 넘어가 보겠습니다. 한국에 계신 많은 개발자분들이 글로벌 타겟으로 앱을 만드는 경우가 많은데요. 그러면 여기에 광고를 넣을 때 글로벌 타겟 대상 광고를 그냥 한국에서도 만들 수 있는 건지, 아니면 해외 사업자를 내가지고 해외 사업자여야지만 이렇게 해외 광고를 유치를 할 수 있는 건지, 그런 게 궁금한데요. 어떻게 되어 있나요? 실제로 애드몹 SDK 하나만 넣으시면 전 세계 유저들을 타겟하실 수가 있습니다. 그래서 해외 오피스가 필요하다거나 그런 건 전혀 필요가 없고요. 다만 제일 중요한 거는 여러 국가의 유저들이 우리 앱을 사랑하게 만드는 데 훨씬 더 시간을 많이 쓰시는 게 훨씬 더 중요합니다. 그냥 자동으로 SDK 안에서 글로벌 광고가 다 되는군요. 그럼요. 다만 해외 유저들이 우리 앱에 잘 방문하고 리텐션 될 수 있는 그런 장치들을 잘 마련하시고, 계속 강조되는 것처럼 리포팅이나 이런 대시보드 보시면서 어떤 부분들을 좀 더 개선해서 유저의 경험을 좀 더 향상시키고 계속 재방문하거나 다시 리텐션하게 하실 것인가를 고민하시는 게 훨씬 더 중요해졌다고 볼 수 있을 것 같아요. 이야, 좋은데요. 그럼 광고 사이드는 그냥 구글 애드몹에 맡기고 앱의 본질에만 딱 집중하면 되는. 맞습니다. 너무 좋은 환경이 된 것 같습니다. 그러면 좀 더 고급화된 세부 기술도 있을까요? 이거는 사실 개인적으로 하고 싶은 말이 되게 많은데요. 일단 구현하는 측면으로는 내 유저가 한국에 있든 미국에 있든 은영님께서 말씀하신 대로 그냥 구글 GMA SDK 하나만 구현해 놓으면 알아서 전 세계 유저들에게 광고가 송출이 돼요. 제가 그래도 몇 년간 한국 앱 퍼블리셔분들과 일을 하면서 느낀 경험을 조금 소개해 드리고 싶은데요. 한국 퍼블리셔분들이 되게 좋은 아이디어도 많으시고, 그리고 선택과 집중도 잘 하시는 편 같아요. 근데 앱 콘텐츠에 대해서는 이 기조가 뚜렷하게 보이는데, 수익화 쪽으로 넘어가면 굉장히 보수적으로 바뀌시는 경우를 많이 봤습니다. 즉, 저희 시선에서 봤을 때는 지금 갖고 계신 기준보다 좀 더 올려서 수익화를 해보셔도, 가령 전면 광고 하루에 하나 보여주던 걸 2회까지 보여주셔도 괜찮을 것 같은데, 이걸 테스트해 볼 여력이 안 되신다거나 혹은 그렇게까지 해야 되느냐 하는 질문을 가지고 안 가시는 경우가 많았어요. 근데 글로벌 시장에서 좀 유의미하게 성과를 내려면 나는 글로벌 유저들을 타겟팅하는 수많은 앱 퍼블리셔들과 경쟁을 하는 위치가 되잖아요. 그렇기 때문에 그 시장에서 실제 가치 있게 비즈니스를 하려면 조금 더 공격적으로 가보실 필요도 있을 것 같아요. 그래서 기술적인 구현보다는 소위 개발하시는 분들이 마인드셋 측면에서 수익화도 조금 더 내가 잘해볼 수 있지 않을까 하는 고민을 해보시고, 그다음에 전 세계 유저들이 다 한국 유저, 사실 한국 유저는 광고에 굉장히 민감한 편입니다. 아, 그렇군요. 근데 반면에 예를 들어 스토어의 리뷰를 보면 너 고마워. 너가 이거 광고 넣어줬기 때문에 내가 무료로 쓰는 거 알고 있으니까 앞으로 응원할게 이러는 유저도 많이 있거든요. 그렇기 때문에 너무 두려워하지 마시고요. 앞서도 말씀드린 대로 어디까지 광고 프리퀀시를 높이는 게 내 앱 유저들의 임계점인지를 계속 확인해 보시면서, 그것도 국가별로 진출하시면 국가별로 전략을 그렇게 확인해 보시는 게 중요하지 않을까 생각을 합니다. 아, 그렇군요. 그러면 보시는 분들 살짝 좀 더 횟수를 늘려가지고 약간 공격적으로 하셔도 수익화 측면에서 훨씬 좋을 것 같습니다. 네, 그럼 추가로 좀 실용적인, 실무적인 팁도 좀 궁금할 것 같은데요. SDK를 설치하고 나서 광고 횟수를 좀 더 공격적으로 해봐야겠다라고 하시는 분들이 광고 횟수를 어떻게 늘릴 수가 있는 건가요? 네, 두 가지 방법이 있을 것 같아요. 디스플레이 광고처럼 퍼블리셔가 코드로 설정한 순간에 광고가 나가게 되는 광고는 하드코딩으로 하셔야 돼요. 그래서 이런 조건을 만족해서 이런 스크린에 왔을 때 이 광고를 보여주라는 걸 코딩으로 하셔야 되고, 보상형 광고 같은 경우는 애드몹 프론트엔드 콘솔에서 사용자당 하루 프리퀀시 캡 2회, 3회 이렇게 설정은 하실 수가 있어요. 근데 되게 좀 깊게 들어가서 내가 분석을 해보고 사용자마다 광고 경험을 되게 맞춰서 가지고 싶다 하시면 사실 코딩하는 작업이 수반되기는 해야 됩니다. 근데 요즘에는 그런 코딩도 AI에 맡기면 어느 정도 해주니까. 맞습니다. 그냥 AI한테 좀 더 횟수 늘려줘만 해도 알아서 설정을 바꿔줄 수 있겠네요. 그렇죠. 좋습니다. 그러면 좀 더 공격적으로 글로벌 타겟 하시는 분들은 광고 횟수를 좀 늘려보셔도 좋을 것 같습니다. 아까 저희 처음에 조코딩님하고 얘기 나눌 때 결제하는 유저 비율이 굉장히 적고 비결제 유저가 비율이 높다고 했잖아요. 근데 결국은 비결제 유저의 LTV는 빵인 거예요. 광고 없으면. 나의 수익에 기여하는 게 0인 거잖아요. 그렇죠, 그렇죠. 나는 서버 유지비 비용이 나가고 계속 비용만 나가는 마이너스인 상태인 거라, 그거를 딱 한국에서 했다 생각해 보시고 글로벌을 봐 보시면 은영님 말씀하신 대로 결제 유저의 풀이 더 줄 거예요. 훨씬 줄어들죠. 아까 제가 5% 얘기했잖아요. 5% 미만. 한국이 그럼 좀 더 높고 해외가 낮군요. 많이 높습니다. 그렇군요. 최적화도 애드몹 SDK만 넣으면 알아서 해주는 편일까요? 기본적인 최적화는 돌아가고요. 근데 내가 고급 최적화를 해보고 싶다 하면 좀 시간 투자를 하셔야죠. 그렇군요. 근데 그것 또한 제 생각에는 바이브코딩으로 어느 정도 코딩 단에서도 AI가 해주는 영역들이 있을 것 같아서. 그날이 왔다고 생각합니다. 또 이 방송에서 나가도 되는지 모르겠지만 업데이트 내용을 좀 미리 들어봤을 때 스킬도 나왔다고 들었거든요. 그래서 그런 스킬 같은 걸 에이전트에 꽂기만 하면 알아서 이런 최적화도 해줄 수 있지 않을까 싶은데. 그렇죠. 맞나요? 가능해질 걸로 생각합니다. 좋습니다. 야, 그러면 이런 원래 되게 고급 기술일 수 있잖아요. 이런 국가별로 최적화를 맞춰서 하고 이런 게 되게 어려울 수 있었는데 사실 이거를 요즘 AI 에이전트 시대니까 그냥 애드몹 스킬만 꽂아놓고 알아서 해줘만 해도 내 데이터를 분석하고 그거에 맞춰서 광고를 넣으면 굉장히 수익화를 더 잘할 수가 있겠네요. 그렇죠. 과거 대비 운영 비용이 확실히 절감이 될 거고요. 과거에 고민을 해서 코딩을 하는 일들을 에이전트한테 위임을 맡겨버릴 수 있으니까 같은 시간에 더 많은 테스트도 해볼 수 있고, 더 많은 최적화의 결과도 보실 수 있을 것 같습니다. 좋습니다. 글로벌 수익화가 점점 쉬워지고 있군요. 좋습니다. 네, 마지막으로 지금 제 구독자분들 중에 1인 앱 개발해서 사이드 프로젝트하고 이런 분들 굉장히 많으세요. 그래서 그런 분들을 위해서 수익화를 위한 팁을 주신다면 어떤 게 있을지, 마무리로 부탁드리겠습니다. 저는 좀 의외의 답변일 수도 있는데요. 내가 유저들에게 어떤 경험을 선사하고 싶은가, 내 앱의 정말 유니크한 아이덴티티가 무엇인가에 대해서 훨씬 더 날카롭게 고민하시는 것을 너무너무 추천드립니다. 진짜 나는 유저들에게 어떤 경험을 선사하고 싶은가에 대해서 훨씬 더 나만의 색깔을 가지고 고민해 보시면 너무 좋을 것 같아요. 좋네요. 광고는 구글에게 맡겨라. 앱의 본질만 집중하면 되는 그런 시대가 점점 되고 있는 것 같습니다. 네, 그다음에 세준님. 은영님께서 멋있는 말씀해 주셨으니까 저는 조금 더 실용단으로 한번 가보자면요. 고민하시는 시간 조금 덜어내시고 실제 해보시면 좋을 것 같아요. 조그마한 트래픽이라도 실제 고민거리를 테스트를 해보시고 결과를 보신 다음에 계속 단계별로 업데이트를 해보시는 그런 실행 전략을 강화하시는 것도 좋을 것 같아요. 왜냐하면 저희가 AI 얘기 많이 나눴지만 AI로 인해서 개발하는 속도가 많이 빨라졌습니다. 2년 전에 내가 한 달 고민하고 한 달 개발해서 출시하는 게 지금은 누군가에게는 3일 고민하고 3일 테스트해 보고 3일 업데이트하고 계속 발전해 나갈 수 있거든요. 즉, 속도 경쟁도 하나의 민감한 상황이 된 것 같아요. 그렇기 때문에 고민 중요하다. 그렇지만 실행을 꼭 해보시고 그 결과를 보시고 또 빠르게 실행을 해보시는 것, 그게 좀 더 있으면 좋지 않을까 생각합니다. 굉장히 실용적인 팁 감사드립니다. 그게 저는 제일 인상적이었던 것 같아요. 그러니까 한국 사람들이 생각보다 광고 수익화를 이거 좀 너무 이탈 많이 하지 않을까 싶어서 주저하는 그런 성향이 많다는 게 좀 인상적이었고, 글로벌에서는 좀 더 광고를 더 과감하게 시도를 해보셔도 좋지 않을까 싶습니다. 오늘 유익한 말씀해 주신 두 분 너무 감사드리고요. 네, 앱 수익화는 처음부터 거창하게 막 생각하실 필요가 없습니다. 그냥 SDK 딱 두 개만 설치하면 구글이 웬만한 영역들은 알아서 해주거든요. 그래서 이번에 진행하신 사이드 프로젝트가 있다면 구글의 파이어베이스, 애드몹 SDK를 딱 적용을 하시고 광고 수익화 여러 가지 시도를 해보시면서 내 앱의 글로벌 앱 수익화를 성공적으로 이뤄내시길 응원하겠습니다. 네, 그러면 이제 방송 마치도록 하겠습니다. 두 분 참여해 주셔서 감사드립니다. 감사합니다. 감사합니다. 즐거웠습니다~ 파이팅!",
+        "analysis_date": "2026-11-06T03:21:18+00:00",
+        "channel_name": "조코딩 JoCoding",
+        "topic_tags": [
+          "agents",
+          "automation",
+          "monetization"
+        ],
+        "keywords": [
+          "agents",
+          "automation",
+          "monetization",
+          "앱",
+          "만들기는",
+          "쉬워졌다",
+          "이제"
+        ],
+        "tools": [],
+        "flow": [
+          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
+          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
+          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
+        ],
+        "claims": [
+          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
+          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
+        ],
+        "transcript_highlights": [
+          "내가 정말 몰입도 있게 콘텐츠나 게임을 플레이하고 있는데 전면을 갑자기 발라버리면서 나의 몰입을 방해한다, 이게 정말 최악인 거거든요. 그래서 유저의 몰입감을 방해하지 않는 적당한 그런 새로운 포맷들이 굉장히 많이 나오고 있고요. 이런 게 최근에 계속 저희 구글에서도 투자하고 있는 포맷의 새로운 혁신의 방향성이기도 합니다.",
+          "근데 이런 거, 사람이 이걸 다 설계하고 했다면 이제는 에이전트도 충분히 이런 설계를 할 수 있지 않을까 싶은데요. 그래서 이거를 그냥 에이전트한테 A/B 테스트 이런 거 변수 나눠서 설계해줘 하고 선택하고 하는 걸 계속 반복도 시킬 수 있지 않을까요? 그리고 운영상에서 에이전트들이 손을 덜어주게 되면은 이런 테스트를 단기간에 더 많이 할 수 있을 것으로 기대를 하고 있어서요.",
+          "그렇지만 어느 정도까지 보여주는 게 적정한지를 여러 테스트를 통해서 확인해야 될 것 같습니다. 그랬을 때 내가 지출하게 되는 API 비용 대비 나의 수익이 높다라고 하면 이게 굴러가는 비즈니스가 되는 거잖아요. 그래서 그 접점을 확인하셔야 될 것 같아요."
+        ],
+        "top_comments": [
+          {
+            "video_id": "Zt9_SAgsaaw",
+            "comment_id": "Ugx02s8VwPb25KO3MRN4AaABAg",
+            "author": "@머튼스센",
+            "text": "인터넷에 검색하면 나오는 내용 말고\n애드센스 심사 거절 사유 같은 오래된 이슈나 좀 제대로 다뤄주세요;; 열심히 오랜시간 만들어놓고 가치가 별로 없다는 이유로 거절 때려서 좌절하는 사람들이 얼마나 많은데 ㅋㅋㅋ",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-05T22:45:40Z"
+          },
+          {
+            "video_id": "Zt9_SAgsaaw",
+            "comment_id": "UgxSxYfrhABqI3NEYpx4AaABAg",
+            "author": "@A_serena",
+            "text": "54초? 첫 시청자네요 여성분 목소리 좋으시네요 잘 볼게요",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-05T10:02:46Z"
+          },
+          {
+            "video_id": "Zt9_SAgsaaw",
+            "comment_id": "Ugx2_WE8Bf3X_nzxcAh4AaABAg",
+            "author": "@jocoding",
+            "text": "Google AdMob의 새로운 광고·수익화 자료를 확인해 보세요!\nhttps://forms.gle/mFaTyxASboq32BHE6\n\n바이브 코딩으로 앱을 만들었다면, 이제 수익화를 고민할 차례입니다.\n스페인 바르셀로나 구글 글로벌 앱 서밋 2026 현장에서 구글 코리아 앱 수익화 전문가 두 분께 직접 물어봤습니다.\n\n구글이 처음으로 하나의 글로벌 행사로 연 Google Global App Summit 2026(바르셀로나)에 다녀왔습니다. 행사장 팟캐스트 스튜디오에서 구글 코리아의 김은영 님(광고 수익화 사업 총괄), 오세준 님(모바일 앱 광고 수익화)과 1인 개발자를 위한 앱 광고 수익화를 이야기했습니다.\n\n이 영상에서 다루는 것\n✔ 광고와 결제를 섞는 하이브리드 수익화\n✔ 광고 단가는 어떻게 정해질까? (마트 시식 비유)\n✔ A/B 테스트로 광고 최적화하는 법\n✔ AI 앱의 API 비용, 광고 수익으로 감당할 수 있을까\n✔ 필요한 건 SDK 두 개: 애드몹 + 파이어베이스\n✔ 사용자 경험을 고려한 새 광고 포맷 PiP·스퀴즈백\n✔ 해외 법인 없이 글로벌 광고, 국가별 전략\n✔ AI 에이전트 시대의 수익화 자동화\n\n📌 타임라인\n00:00 구글 글로벌 앱 서밋 현장\n00:15 인트로 · 출연자 소개\n01:12 광고와 결제를 함께 쓰는 하이브리드 수익화\n04:24 광고 노출과 단가의 관계: 마트 시식 비유\n07:05 A/B 테스트로 최적화하는 법\n10:10 AI 앱의 API 비용, 광고로 감당할 수 있을까\n12:29 애드몹 + 파이어베이스 SDK와 리모트 컨피그\n13:44 광고와 리텐션의 균형, 새로운 광고 포맷\n16:06 해외 법인 없이도 글로벌 광고가 될까\n17:26 광고 빈도와 사용자 반응을 테스트하는 법\n19:35 광고 빈도를 조정하는 실전 팁\n20:40 비결제 사용자의 광고 수익화\n21:14 AI 에이전트 시대의 수익화 최적화\n22:35 1인 개발자를 위한 마무리 팁\n24:10 마무리\n\n📚 영상 내 수치의 출처 및 적용 범위\n01:49 한국 스마트폰 평균 설치 앱 수\n앱에이프(App Ape)·모비데이즈: 2018년 10월 국내 안드로이드 스마트폰 기준 평균 102개 설치\nhttps://www.mobiinside.co.kr/2018/12/05/press-mobidays-3/\n\n02:11 유료 전환율 및 한국 시장 관련 참고 자료\n‘5% 미만’은 글로벌 무료 기반(Freemium) 앱의 개별 앱 내 유료 전환율 기준입니다. 설치 후 35일 중앙값은 2.1%입니다(RevenueCat, State of Subscription Apps 2026).\nhttps://www.revenuecat.com/state-of-subscription-apps-2026/\n한국은 다운로드당 인앱결제 수익(RPD) 상위권 시장입니다(Sensor Tower, State of Mobile 2026).\nhttps://sensortower.com/blog/state-of-mobile-2026\n\n※ 영상 속 기능의 출시 상태와 수치는 촬영 시점(2026년 10월) 발언·Google 발표 기준이며, 이후 달라질 수 있습니다.\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, Tae hwan Kim님, 시원-r9u님, 그래머피티님, GomnaStudio님, 천사슥님, shintony667님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#앱수익화 #바이브코딩 #GoogleAdMob #GlobalAppSummit2026 #giftfromgoogle",
+            "like_count": 1,
+            "reply_count": 0,
+            "published_at": "2026-11-05T10:01:38Z"
           }
         ]
       },
@@ -72134,9 +73136,9 @@ window.__DASHBOARD_DATA__ = {
           "10시간 후, 38개의 좋아요와 몇 개의 댓글을 얻으며 '바이럴'에 성공했다."
         ],
         "transcript_highlights": [
-          "So, let's paste our AI influencer into here. Now, my boy Bill right here, he's going to get us famous on Instagram.",
-          "Okay, let's press play. Wait, am I going to get copyright from this? Let's Let's Bro, this is actually okay.",
-          "This will be the final one to upload. As I said, I'm going to come back the next day and let's see if I blew up overnight. That would actually be like hilarious."
+          "AI 인플루언서를 활용하여 인스타그램에서 유명세를 얻을 것입니다.",
+          "저작권 문제가 발생할지 우려했지만, 문제는 없을 것 같습니다.",
+          "업로드 후 다음 날 확인하여 하룻밤 사이에 유명해졌는지 살펴보겠습니다."
         ],
         "top_comments": [
           {
@@ -75580,53 +76582,6 @@ window.__DASHBOARD_DATA__ = {
         ]
       },
       {
-        "video_id": "pG1VCoVfWPM",
-        "channel_key": "ucxj3evtav9kldrowxcucfdq",
-        "title": "AI를 가르치지 않고 대신 만들어주고 수익의 30%를 받습니다",
-        "description": "[조쉬의 뉴스레터 및 소셜 미디어]\n\n🗞️ 조쉬의 뉴스레터 (1만명 이상 구독 중)\n뉴스레터를 구독하고, 가장 빨리 AI 인사이트를 받아보세요! \nhttps://maily.so/josh\n\n🔗 소셜 미디어 (도합 3만 이상)\nThreads: https://www.threads.com/@joshproductletter\nLinkedIn: https://www.linkedin.com/in/uxjosh/\n\n🚀 ASC 모집 (연간 멤버십 프로그램)\n조쉬의 '실행' 중심 연간 멤버십 프로그램 모집 정보를 확인하세요!\nhttps://www.solopreneur.co.kr/",
-        "published_at": "2026-10-16T09:00:03Z",
-        "duration_seconds": 38,
-        "view_count": 1370,
-        "like_count": 3,
-        "comment_count": 0,
-        "engagement_rate": 0.0021897810218978104,
-        "thumbnail_url": "https://i.ytimg.com/vi/pG1VCoVfWPM/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=pG1VCoVfWPM",
-        "format": "빌드 데모",
-        "hook_type": "수익",
-        "title_pattern": "금액 수치 + 성과 서사",
-        "one_line_summary": "직접 기술을 가르치기보다 AI를 활용해 고객의 결과물을 대신 만들어주고 수익을 배분하는 비즈니스 모델을 제안합니다.",
-        "why_it_works": "수익 훅으로 관심을 끌고, 빌드 데모 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
-        "recommendation": "훅 구조: 도입 15초 안에 '수익' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 빌드 데모 형식을 유지하되 빌드 데모를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: '빌드 데모가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: 빌드 데모 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: 빌드 데모 지금 봐야 할 3가지",
-        "transcript_status": "available",
-        "transcript_source": "apify",
-        "transcript_language": "ko",
-        "transcript_text": "그냥 저희는 AI를 알려주고를 떠나서 AI로 가지고 있는 문제를 그냥 해결해 줘 버리는 거죠. 예를 들어서 자영업자 또는 작은 회사가 요즘에 K가 다 인기잖아요. 뭐 아마존에 외국인 대상으로 사업을 하고 싶다. 근데 나 번역도 할 줄 모르고 아무것도 할 줄 몰라. 그러면 그냥 저희가 AI를 이용해 가지고 그걸 그냥 만들어 줘 버리는 거예요. 그리고 거기서 발생하는 수익에 30% 우리가 가져가겠다. 기존에 이제 비즈니스는 가지고 있고 매출처를 새로 뚫어주고 AI로 저희가 뚫고 거기서 그냥 발생하는 그 어떻게 보면은 그냥 어디셔널한 그러한 세일즈 레버뉴가 나오는 거죠. 거기에 30%를 가정하는 형태 이러한 구조로 이제 비즈니스를 하는게 굉장히 기회가 많이 열려 있는 거 같아요.",
-        "analysis_date": "2026-10-17T01:14:29+00:00",
-        "channel_name": "빌더 조쉬 Builder Josh",
-        "topic_tags": [],
-        "keywords": [
-          "AI를",
-          "가르치지",
-          "않고",
-          "대신"
-        ],
-        "tools": [],
-        "flow": [
-          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
-          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
-          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
-        ],
-        "claims": [
-          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
-          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
-        ],
-        "transcript_highlights": [
-          "근데 나 번역도 할 줄 모르고 아무것도 할 줄 몰라. 그러면 그냥 저희가 AI를 이용해 가지고 그걸 그냥 만들어 줘 버리는 거예요. 그리고 거기서 발생하는 수익에 30% 우리가 가져가겠다."
-        ],
-        "top_comments": []
-      },
-      {
         "video_id": "_WWo2XV9Kks",
         "channel_key": "ucxj3evtav9kldrowxcucfdq",
         "title": "등록해 둔 에이전트도 관리 안 된 권한을 덥석 씁니다",
@@ -75673,6 +76628,53 @@ window.__DASHBOARD_DATA__ = {
         ],
         "transcript_highlights": [
           "그러니까 이게 예를 들면 우리의 중앙 장본 또는 뭐 중앙 레지스트리 시스템에 에이전트가 없으면 그게 섀도우 에이전트고 에이전트가 있으면 되고 이런 건 아니라고 생각해요."
+        ],
+        "top_comments": []
+      },
+      {
+        "video_id": "pG1VCoVfWPM",
+        "channel_key": "ucxj3evtav9kldrowxcucfdq",
+        "title": "AI를 가르치지 않고 대신 만들어주고 수익의 30%를 받습니다",
+        "description": "[조쉬의 뉴스레터 및 소셜 미디어]\n\n🗞️ 조쉬의 뉴스레터 (1만명 이상 구독 중)\n뉴스레터를 구독하고, 가장 빨리 AI 인사이트를 받아보세요! \nhttps://maily.so/josh\n\n🔗 소셜 미디어 (도합 3만 이상)\nThreads: https://www.threads.com/@joshproductletter\nLinkedIn: https://www.linkedin.com/in/uxjosh/\n\n🚀 ASC 모집 (연간 멤버십 프로그램)\n조쉬의 '실행' 중심 연간 멤버십 프로그램 모집 정보를 확인하세요!\nhttps://www.solopreneur.co.kr/",
+        "published_at": "2026-10-16T09:00:03Z",
+        "duration_seconds": 38,
+        "view_count": 1370,
+        "like_count": 3,
+        "comment_count": 0,
+        "engagement_rate": 0.0021897810218978104,
+        "thumbnail_url": "https://i.ytimg.com/vi/pG1VCoVfWPM/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=pG1VCoVfWPM",
+        "format": "빌드 데모",
+        "hook_type": "수익",
+        "title_pattern": "금액 수치 + 성과 서사",
+        "one_line_summary": "직접 기술을 가르치기보다 AI를 활용해 고객의 결과물을 대신 만들어주고 수익을 배분하는 비즈니스 모델을 제안합니다.",
+        "why_it_works": "수익 훅으로 관심을 끌고, 빌드 데모 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
+        "recommendation": "훅 구조: 도입 15초 안에 '수익' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 빌드 데모 형식을 유지하되 빌드 데모를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: '빌드 데모가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: 빌드 데모 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: 빌드 데모 지금 봐야 할 3가지",
+        "transcript_status": "available",
+        "transcript_source": "apify",
+        "transcript_language": "ko",
+        "transcript_text": "그냥 저희는 AI를 알려주고를 떠나서 AI로 가지고 있는 문제를 그냥 해결해 줘 버리는 거죠. 예를 들어서 자영업자 또는 작은 회사가 요즘에 K가 다 인기잖아요. 뭐 아마존에 외국인 대상으로 사업을 하고 싶다. 근데 나 번역도 할 줄 모르고 아무것도 할 줄 몰라. 그러면 그냥 저희가 AI를 이용해 가지고 그걸 그냥 만들어 줘 버리는 거예요. 그리고 거기서 발생하는 수익에 30% 우리가 가져가겠다. 기존에 이제 비즈니스는 가지고 있고 매출처를 새로 뚫어주고 AI로 저희가 뚫고 거기서 그냥 발생하는 그 어떻게 보면은 그냥 어디셔널한 그러한 세일즈 레버뉴가 나오는 거죠. 거기에 30%를 가정하는 형태 이러한 구조로 이제 비즈니스를 하는게 굉장히 기회가 많이 열려 있는 거 같아요.",
+        "analysis_date": "2026-10-17T01:14:29+00:00",
+        "channel_name": "빌더 조쉬 Builder Josh",
+        "topic_tags": [],
+        "keywords": [
+          "AI를",
+          "가르치지",
+          "않고",
+          "대신"
+        ],
+        "tools": [],
+        "flow": [
+          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
+          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
+          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
+        ],
+        "claims": [
+          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
+          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
+        ],
+        "transcript_highlights": [
+          "근데 나 번역도 할 줄 모르고 아무것도 할 줄 몰라. 그러면 그냥 저희가 AI를 이용해 가지고 그걸 그냥 만들어 줘 버리는 거예요. 그리고 거기서 발생하는 수익에 30% 우리가 가져가겠다."
         ],
         "top_comments": []
       },
@@ -84796,9 +85798,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "So now social media manager can do what they do well right to create social media content and then copyriter actually writes a piece based on actual pain points that already identified for them. So this happens monthly.",
-          "Can you use AI without losing your soul or your mind? It's undeniable that internet is ruined with AI slop.",
-          "They are selling close to 4 million and will save CO2 hours daily. Well, I think we tried to help um with how Carlos should charge, but two hours for CEO daily is a insane huge saving."
+          "소셜 미디어 관리자는 콘텐츠 제작에 집중하고, 카피라이터는 미리 파악된 고객의 고충을 바탕으로 글을 작성합니다. 이 과정은 월별로 진행됩니다.",
+          "AI 기술을 사용하면서도 창의성과 정신 건강을 유지할 수 있을까요? 인터넷에는 AI로 생성된 무의미한 콘텐츠가 넘쳐나고 있습니다.",
+          "이 회사는 약 4백만 개를 판매하며 매일 CO2 배출량을 절감합니다. CEO의 하루 2시간 절약은 엄청난 효율성 증대입니다."
         ],
         "top_comments": [
           {
@@ -87845,9 +88847,9 @@ window.__DASHBOARD_DATA__ = {
           "세 가지 핵심 필터(성공 습관, 타인과의 약속, 사업의 기본)를 모두 지킬 수 있을 때만 '예스'해야 한다."
         ],
         "transcript_highlights": [
-          "Sometimes in the excitement of a new opportunity, I say yes and I forget, oh no, I've already made these commitments to people. For me to even say yes to this, I have to go and evaluate and renegotiate those commitments.",
-          "For me to even say yes to this, I have to go and evaluate and renegotiate those commitments. And then the third one is the business fundamentals.",
-          "If I can see myself saying yes and not sacrificing those three things, then I say"
+          "새로운 기회 앞에서 신나서 '네'라고 답하고 나서, 이미 다른 약속이 있었다는 사실을 잊는 경우가 있습니다.",
+          "새로운 제안을 수락하기 전에 기존 약속을 검토하고 재협상해야 합니다.",
+          "사업의 기본 원칙을 고려합니다."
         ],
         "top_comments": [
           {
@@ -98648,9 +99650,9 @@ window.__DASHBOARD_DATA__ = {
           "자동차 디테일링은 고객 응대에서 스트레스를 받을 가능성이 있다."
         ],
         "transcript_highlights": [
-          "AI 자동화는 멋지죠. 발리의 해변에서 쉬면서 AI 자동화 고객을 확보하고 즐기세요.",
-          "사람들에게는 음식, 주거, 청소 서비스라는 두 가지가 필요합니다.",
-          "하지만 그는 아마도 어리석은 사람들과 상대하느라 뇌 손상을 입었을 것입니다."
+          "AI automation, that's chill. I think you could chill out on the beach in Bali, get yourself some AI automation clients, and just have some fun.",
+          "I think you could chill out on the beach in Bali, get yourself some AI automation clients, and just have some fun. People need two things to live. Food and shelter, cleaning service.",
+          "But I'd imagine he's probably got some brain damage from having to deal with some ding-dongs in the"
         ],
         "top_comments": [
           {
@@ -101627,8 +102629,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "Opus 5.5를 사용하여 한 번의 프롬프트와 수정으로 완벽하게 타이밍이 맞춰진 애니메이션과 사용자 지정 사운드 효과가 포함된 인트로를 만들었습니다.",
-          "매우 긴 프롬프트였지만, 여러 작업을 일괄 처리하고 GPT-6가 최신 이미지 및 비디오 모델을 사용하여 작업을 수행하도록 할 수 있다는 점이 흥미롭습니다."
+          "So, I put that in and got out this version first. This intro was animated and edited with Opus 5.5 using just one prompt and one round of revisions. Now, I had a few suggestions of how I wanted to improve it.",
+          "This intro was animated and edited with Opus 5.5 using just one prompt and one round of revisions. I get perfectly timed animations and even custom sound effects.",
+          "So, that was a super long prompt. But, why is this interesting? Well, what we can do is we can batch all of these tasks out and then get GPT-6 to use the latest image and video models to perform these tasks."
         ],
         "top_comments": [
           {
@@ -115378,9 +116381,9 @@ window.__DASHBOARD_DATA__ = {
           "복잡한 투명도를 위해 버튼 클릭 대신 직접 프롬프트를 사용하는 것이 더 효과적입니다."
         ],
         "transcript_highlights": [
-          "So I'll show that on a background and you can tell it's actually see-through. The same thing for a picture of water and a dragonfly so you can see through the wings.",
-          "With say a jellyfish where it needs transparency in the body, or I think they call it a bell and the tentacles. So I'll show that on a background and you can tell it's actually see-through.",
-          "So I'll show that on a background and you can tell it's actually see-through."
+          "배경 위에 투명한 잠자리 날개와 물 사진을 보여드리겠습니다.",
+          "투명해야 하는 해파리 몸통과 촉수도 배경 위에 보여드리겠습니다.",
+          "이것 역시 배경 위에 투명도를 보여드리겠습니다."
         ],
         "top_comments": []
       },
@@ -120774,9 +121777,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "Astra의 실제 작동 방식을 파악하려면 에이전트 파일과 스킬을 삭제하는 실험을 해보세요.",
-          "GPT-6 Astra를 99% 이상의 사용자가 더 잘 활용할 수 있도록 6가지 팁을 알려드립니다. 이는 잠재력을 최대한 발휘하지 못하거나 불필요하게 사용량을 소모하는 경우를 방지합니다.",
-          "Astra는 토큰 효율성이 뛰어나지만, 특히 낮은 노력 수준에서 작동할 때에도 여전히 비용이 많이 들고 사용량이 빠르게 소모될 수 있습니다."
+          "You will hear lots of people saying to do an abilation type test on it and just delete your agents file and delete all of your skills and to see how Astra actually works for your particular tasks.",
+          "GBT6 Astra is incredibly powerful, but most people are either not using it to its full potential or they're needlessly burning through their usage. In this video, I'll go through six tips that will help you use GPT6 Astra better than 99% of people.",
+          "Astra is quite efficient from a token perspective, especially if you operate at lower effort levels, but it's still expensive and it's still going to plow through your usage as you use it for a lot of tasks."
         ],
         "top_comments": [
           {
@@ -123758,9 +124761,9 @@ window.__DASHBOARD_DATA__ = {
           "회의 중 메모는 100% 녹음이 AI를 통해 가능하지만, 핵심 내용을 파악하고 요약하는 데는 인간의 개입이 필요할 수 있습니다."
         ],
         "transcript_highlights": [
-          "I negotiate big money deals. Bigger the problem, more you should be involved. If you're stuck and you're like, how do I get my assistant to use the AI?",
-          "Bigger the problem, more you should be involved. If you're stuck and you're like, how do I get my assistant to use the AI? Just comment EA below and I'll send you my assistant playbook that he uses AI.",
-          "Hiring a new employee. I do final interviews, I own it. Preparing for an important meeting."
+          "큰 규모의 거래를 협상하며, 문제가 클수록 더 깊이 관여해야 합니다.",
+          "AI 활용에 어려움을 겪는다면 'EA'라고 댓글을 남겨주세요. AI를 사용하는 비서 운영 가이드북을 보내드리겠습니다.",
+          "신규 직원 채용 시 최종 면접을 직접 담당하며, 중요한 회의 준비도 책임집니다."
         ],
         "top_comments": [
           {
@@ -124671,9 +125674,8 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "Every entrepreneur should ask themselves, if I take 2 weeks off for the year, what happens?",
-          "Every entrepreneur should ask themselves, if I take 2 weeks off for the year, what happens? It forces you to ask the question, did you design the machine to operate without you, or did you make everything dependent on you?",
-          "It forces you to ask the question, did you design the machine to operate without you, or did you make everything dependent on you?"
+          "매년 2주간 휴가를 간다면 사업에 어떤 영향이 있을지 자문해보세요.",
+          "이는 사업체가 당신 없이도 운영되도록 설계되었는지, 아니면 모든 것이 당신에게 의존하게 만들어졌는지 질문하게 만듭니다."
         ],
         "top_comments": [
           {
@@ -125367,9 +126369,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "I told you not to bet against Elon. It is the simplest AI agent tool to set up. When I'm on my laptop, ask the chat GPT voice agent to collaborate with my Grockbot agents to get work done.",
-          "It now [music] has the ability to monitor and review your computer as an image and decipher all the apps, all the tools, and it creates a separate cursor, and it can click around while you're on the computer.",
-          "And the second one, Grockbot. I told you not to bet against Elon. It is the simplest AI agent tool to set up."
+          "일론 머스크에게 내기를 걸지 말라고 했잖아. Grockbot은 설정이 가장 쉬운 AI 에이전트 도구야. 노트북에서 Grockbot 음성 에이전트에게 다른 Grockbot 에이전트와 협력해서 일을 처리하라고 하면 돼.",
+          "이 AI는 이제 컴퓨터 화면을 이미지로 인식하고 모든 앱과 도구를 파악할 수 있어. 별도의 커서를 만들어 컴퓨터 화면을 클릭하며 작업할 수 있지.",
+          "Grockbot에 내기를 걸지 말라고 했잖아. 설정이 가장 쉬운 AI 에이전트 도구야."
         ],
         "top_comments": [
           {
@@ -125479,9 +126481,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "We got a bunch of new AI releases this week, as well as some AI researchers telling us that we need to be way more scared of AI than we actually are right now. There's some important stuff going on right now, and I don't want to waste your time.",
-          "We are seeing AI researchers leave left and right because they're scared of the implications of these AI models. We are hearing stories of people trying to create bioweapons with AI models.",
-          "And then I can see up in the top, it already renamed itself Gary. Now, let's get into it. Here's a snapshot of things I can help you with."
+          "이번 주 새로운 AI 출시 소식과 함께, AI 연구자들이 현재 우리가 생각하는 것보다 AI에 대해 훨씬 더 두려워해야 한다고 경고했습니다. 중요한 내용이 많으니 바로 본론으로 들어가겠습니다.",
+          "AI 연구자들이 AI 모델의 결과에 대한 우려로 속속 회사를 떠나고 있으며, AI 모델로 생화학 무기를 만들려는 시도도 있다는 이야기가 들립니다.",
+          "상단에서 보시다시피, 제 이름은 이미 '개리'로 변경되었습니다. 이제 제가 무엇을 도와드릴 수 있는지 자세히 살펴보겠습니다."
         ],
         "top_comments": [
           {
@@ -126777,9 +127779,9 @@ window.__DASHBOARD_DATA__ = {
           "거창한 담론보다는 작은 병목 현상을 해결해주는 구체적인 정보가 클릭을 유도하기 쉽습니다."
         ],
         "transcript_highlights": [
-          "This is the 10-hour game, and we spent around 27,000 credits on this one using the loot mode. This is actually very nice.",
-          "Well, this team might be unbeatable for me coming to realize that. Now, if you want to make games just like these inside of Tasana AI, be sure to check out the first link in the description. And I'll also leave a link to the 10-hour game if you guys want to",
-          "I just asked to make the pack openings better and introduce more variety to the cards. And this version fixed one of the biggest problems with the other version because this thing in the background used to render on top of the cards. So, it would kind of obstruct the view of it."
+          "10시간 플레이에 약 27,000 크레딧을 사용했으며, 루팅 모드를 활용했습니다. 상당히 만족스러운 결과입니다.",
+          "Tasana AI를 사용하여 이와 유사한 게임을 만들고 싶다면 설명란의 첫 번째 링크를 확인해 보세요. 10시간 게임에 대한 링크도 남겨두겠습니다.",
+          "카드 팩 개봉 경험 개선과 다양한 카드 추가를 요청했습니다. 이전 버전에서 카드 위에 렌더링되어 시야를 가렸던 배경 요소 문제를 해결하여 가장 큰 문제점 중 하나를 개선했습니다."
         ],
         "top_comments": [
           {
@@ -127180,9 +128182,8 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "If I point, it now moves around my mouse. I can maybe go down here and pinch and actually open up.",
-          "I can maybe go down here and pinch and actually open up. And in one sentence, she created a new interface for the computer where you can point your finger, and if you do this, it clicks.",
-          "GPT-6 Astra is here, and it's not just, you know, better at doing typical tasks. It does a whole new category of things."
+          "손가락으로 포인터를 움직이고, 핀치 제스처로 메뉴를 열거나 실행할 수 있는 새로운 컴퓨터 인터페이스가 개발되었습니다.",
+          "GPT-6 Astra는 기존 작업 개선뿐만 아니라 완전히 새로운 범주의 기능들을 수행합니다."
         ],
         "top_comments": []
       },
@@ -127229,9 +128230,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "For connecting with your customers, use these. And if you want my full AI stack, comment the word stack below and I'll send it over.",
-          "For running your business, use these tools. For growing your network, use these over here.",
-          "For managing your finances, use these tools. For running your business, use these tools."
+          "고객과의 소통을 위해 이 도구들을 사용하세요. 제 AI 스택 전체를 원하시면 'stack'이라고 댓글을 달아주시면 보내드리겠습니다.",
+          "사업 운영을 위해서는 이 도구들을, 네트워킹 확장을 위해서는 저쪽의 도구들을 활용하세요.",
+          "재정 관리를 위해서는 이 도구들을, 사업 운영을 위해서는 이 도구들을 사용하세요."
         ],
         "top_comments": [
           {
@@ -136151,9 +137152,9 @@ window.__DASHBOARD_DATA__ = {
           "과거의 부정적인 에너지나 중독 경험을 긍정적인 목표에 집중시키는 전환 능력이 중요하다."
         ],
         "transcript_highlights": [
-          "중독적인 성격은 몰두하는 법을 가르치고, 이는 결국 뛰어난 사업가로 만든다.",
-          "혼란 속에서 불확실성에 대처하는 법을 배우면서 뛰어난 사업가로 성장한다.",
-          "뛰어난 사업가들은 혼란 속에서 불확실성에 대처하는 법을 배우며 성장한다."
+          "And that actually makes them [ __ ] crazy great entrepreneurs. Usually have some kind of addictive personality because it teaches them obsession.",
+          "Because in that chaos they learn how to deal with uncertainty. And that actually makes them [ __ ] crazy great entrepreneurs.",
+          "And that actually makes them [ __ ] crazy great entrepreneurs."
         ],
         "top_comments": [
           {
@@ -136265,9 +137266,9 @@ window.__DASHBOARD_DATA__ = {
           "GPT-6 Astra는 공개되었으나 아직 모든 사용자에게 접근이 제한적이며, 일부 벤치마크에서 높은 성능을 보였다."
         ],
         "transcript_highlights": [
-          "지난주에 이미 길게 이야기했기 때문에 큰 뉴스는 아니지만, 엔비디아가 허깅 페이스를 공식 인수했습니다.",
-          "이번 주는 정말 정신이 없었습니다. 대부분의 주마다 뉴스가 많다고 언급하지만, 이번 주는 특히 더 그랬습니다.",
-          "이러한 모델들에 대해 더 깊이 다룬 두 개의 영상을 이번 주에 제작했으니 확인해 보시기 바랍니다."
+          "This would have been a much bigger story if I hadn't already went off on a big long rant in last week's news video, but Nvidia officially acquired Hugging Face. We talked about it last week because there was rumors that it was going to happen.",
+          "This week was absolutely insane. I know most weeks I talk about, hey, there's a lot of news this week.",
+          "I'm curious what you think about that. But again, I made two other videos this week that go even deeper on all of these models."
         ],
         "top_comments": [
           {
@@ -138296,6 +139297,81 @@ window.__DASHBOARD_DATA__ = {
         ]
       },
       {
+        "video_id": "n4dU5JjbNHg",
+        "channel_key": "ucqne2jmbasnybjgacubirrg",
+        "title": "100조 토큰까지 처리할 수 있는 모델의 충격적인 진실",
+        "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, 차딩Chading TV님, Sicongbabe님, 정진균님, Tae hwan Kim님, 시원-r9u님, YCN유림방송님, 그래머피티님, GomnaStudio님, 천사슥님, 예스타님, shintony667님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ai #오픈소스 #glm",
+        "published_at": "2026-09-03T09:00:24Z",
+        "duration_seconds": 30,
+        "view_count": 13729,
+        "like_count": 117,
+        "comment_count": 4,
+        "engagement_rate": 0.008813460557943041,
+        "thumbnail_url": "https://i.ytimg.com/vi/n4dU5JjbNHg/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=n4dU5JjbNHg",
+        "format": "빌드 데모",
+        "hook_type": "문제 해결",
+        "title_pattern": "툴 조합 + 압축 약속",
+        "one_line_summary": "하루 100조 토큰을 처리할 수 있는 중국의 대규모 언어 모델 인프라를 분석하며, 엄청난 추론 능력을 뒷받침하는 기술적 배경과 트래픽 처리 역량을 설명한다.",
+        "why_it_works": "문제 해결 훅으로 관심을 끌고, 빌드 데모 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
+        "recommendation": "훅 구조: 도입 15초 안에 '문제 해결' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 빌드 데모 형식을 유지하되 빌드 데모를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: '빌드 데모가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: 빌드 데모 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: 빌드 데모 지금 봐야 할 3가지",
+        "transcript_status": "available",
+        "transcript_source": "apify",
+        "transcript_language": "ko",
+        "transcript_text": "GLM 5.3 플래시가 나왔습니다. OX8라는 이지의 모델인데 성능 왜 이렇게 좋냐라고 난리가 났었던 그 모델이 GLM 5.3의 플래시 버전이었습니다. 종합 점수를 보자면 맥스가요 정도 위치해 있고요. 플래시도 57. 프론티어이라고 볼 수 있겠죠. GLM이 오픈 [음악] 라우터에서 많이 풀었거든요. 근데이 모든 트래픽이 중국산 AI 칩에서 처리됐다고 합니다. 하루에 100트릴리언 토큰 무료라고 했거든요. 트릴리언을 처리할 정도로 추론 인프라가 갇혀져 있는 겁니다.",
+        "analysis_date": "2026-09-04T00:54:48+00:00",
+        "channel_name": "조코딩 JoCoding",
+        "topic_tags": [],
+        "keywords": [
+          "100조",
+          "토큰까지",
+          "처리할",
+          "수"
+        ],
+        "tools": [],
+        "flow": [
+          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
+          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
+          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
+        ],
+        "claims": [
+          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
+          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
+        ],
+        "transcript_highlights": [
+          "근데이 모든 트래픽이 중국산 AI 칩에서 처리됐다고 합니다. 하루에 100트릴리언 토큰 무료라고 했거든요. 트릴리언을 처리할 정도로 추론 인프라가 갇혀져 있는 겁니다."
+        ],
+        "top_comments": [
+          {
+            "video_id": "n4dU5JjbNHg",
+            "comment_id": "UgzXWHbJhdjoYb3UrtV4AaABAg",
+            "author": "@닉값-p1e",
+            "text": "현제 오픈라우터에서 할인도 해서 매우 싼 가격에 GPT 5.5급 모델을 돌릴 수 있음",
+            "like_count": 11,
+            "reply_count": 0,
+            "published_at": "2026-09-03T09:23:17Z"
+          },
+          {
+            "video_id": "n4dU5JjbNHg",
+            "comment_id": "UgzKe4qsTtQGzm0ZWep4AaABAg",
+            "author": "@yyy0202",
+            "text": "산업스파이들 풀어주니까 이지경 와버린거지",
+            "like_count": 8,
+            "reply_count": 0,
+            "published_at": "2026-09-03T11:46:01Z"
+          },
+          {
+            "video_id": "n4dU5JjbNHg",
+            "comment_id": "UgyB0gsURmTst6CSMRB4AaABAg",
+            "author": "@cliche9660",
+            "text": "결국 중국제제가 중국의 발전을 도모한 셈.. 제제 안했으면 저만큼 칩도 팔아먹었을껄",
+            "like_count": 4,
+            "reply_count": 0,
+            "published_at": "2026-09-03T11:20:55Z"
+          }
+        ]
+      },
+      {
         "video_id": "qOV-iaoc5_s",
         "channel_key": "ucnkdlskirtttornjvklo1aq",
         "title": "AI 이미지, 그만 생성하세요. 이제 잘 고치는 게 실력입니다",
@@ -138378,81 +139454,6 @@ window.__DASHBOARD_DATA__ = {
             "like_count": 0,
             "reply_count": 0,
             "published_at": "2026-09-03T10:23:48Z"
-          }
-        ]
-      },
-      {
-        "video_id": "n4dU5JjbNHg",
-        "channel_key": "ucqne2jmbasnybjgacubirrg",
-        "title": "100조 토큰까지 처리할 수 있는 모델의 충격적인 진실",
-        "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, 차딩Chading TV님, Sicongbabe님, 정진균님, Tae hwan Kim님, 시원-r9u님, YCN유림방송님, 그래머피티님, GomnaStudio님, 천사슥님, 예스타님, shintony667님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ai #오픈소스 #glm",
-        "published_at": "2026-09-03T09:00:24Z",
-        "duration_seconds": 30,
-        "view_count": 13729,
-        "like_count": 117,
-        "comment_count": 4,
-        "engagement_rate": 0.008813460557943041,
-        "thumbnail_url": "https://i.ytimg.com/vi/n4dU5JjbNHg/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=n4dU5JjbNHg",
-        "format": "빌드 데모",
-        "hook_type": "문제 해결",
-        "title_pattern": "툴 조합 + 압축 약속",
-        "one_line_summary": "하루 100조 토큰을 처리할 수 있는 중국의 대규모 언어 모델 인프라를 분석하며, 엄청난 추론 능력을 뒷받침하는 기술적 배경과 트래픽 처리 역량을 설명한다.",
-        "why_it_works": "문제 해결 훅으로 관심을 끌고, 빌드 데모 형식으로 내용을 빠르게 정리해 시청자가 '바로 써먹을 수 있다'고 느끼게 만듭니다.",
-        "recommendation": "훅 구조: 도입 15초 안에 '문제 해결' 관점으로 문제를 못 박고, 왜 지금 봐야 하는지 먼저 선언합니다. • 복제할 포장 요소: 빌드 데모 형식을 유지하되 빌드 데모를 실제 사용 장면 1개와 결과 변화 2개로 더 좁혀 설명합니다. • 비어 있는 콘텐츠 영역: '빌드 데모가 내 작업 흐름에서 어디에 꽂히는가'를 사례 중심으로 보여주는 후속 영상이 비어 있습니다. • 추천 제목: 빌드 데모 이슈를 내 채널 관점으로 다시 정리해보자 • 썸네일 카피 힌트: 빌드 데모 지금 봐야 할 3가지",
-        "transcript_status": "available",
-        "transcript_source": "apify",
-        "transcript_language": "ko",
-        "transcript_text": "GLM 5.3 플래시가 나왔습니다. OX8라는 이지의 모델인데 성능 왜 이렇게 좋냐라고 난리가 났었던 그 모델이 GLM 5.3의 플래시 버전이었습니다. 종합 점수를 보자면 맥스가요 정도 위치해 있고요. 플래시도 57. 프론티어이라고 볼 수 있겠죠. GLM이 오픈 [음악] 라우터에서 많이 풀었거든요. 근데이 모든 트래픽이 중국산 AI 칩에서 처리됐다고 합니다. 하루에 100트릴리언 토큰 무료라고 했거든요. 트릴리언을 처리할 정도로 추론 인프라가 갇혀져 있는 겁니다.",
-        "analysis_date": "2026-09-04T00:54:48+00:00",
-        "channel_name": "조코딩 JoCoding",
-        "topic_tags": [],
-        "keywords": [
-          "100조",
-          "토큰까지",
-          "처리할",
-          "수"
-        ],
-        "tools": [],
-        "flow": [
-          "처음 15초 안에 문제를 선명하게 정의하고 왜 지금 봐야 하는지 못 박는다.",
-          "중간 구간에서 툴, 사례, 비교 포인트를 빠르게 제시해 정보 밀도를 높인다.",
-          "마지막에는 시청자가 바로 따라할 수 있는 다음 액션과 적용 예시로 닫는다."
-        ],
-        "claims": [
-          "단순 소개보다 실제 사용 장면을 바로 보여주는 구조가 반응을 만든다.",
-          "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
-        ],
-        "transcript_highlights": [
-          "근데이 모든 트래픽이 중국산 AI 칩에서 처리됐다고 합니다. 하루에 100트릴리언 토큰 무료라고 했거든요. 트릴리언을 처리할 정도로 추론 인프라가 갇혀져 있는 겁니다."
-        ],
-        "top_comments": [
-          {
-            "video_id": "n4dU5JjbNHg",
-            "comment_id": "UgzXWHbJhdjoYb3UrtV4AaABAg",
-            "author": "@닉값-p1e",
-            "text": "현제 오픈라우터에서 할인도 해서 매우 싼 가격에 GPT 5.5급 모델을 돌릴 수 있음",
-            "like_count": 11,
-            "reply_count": 0,
-            "published_at": "2026-09-03T09:23:17Z"
-          },
-          {
-            "video_id": "n4dU5JjbNHg",
-            "comment_id": "UgzKe4qsTtQGzm0ZWep4AaABAg",
-            "author": "@yyy0202",
-            "text": "산업스파이들 풀어주니까 이지경 와버린거지",
-            "like_count": 8,
-            "reply_count": 0,
-            "published_at": "2026-09-03T11:46:01Z"
-          },
-          {
-            "video_id": "n4dU5JjbNHg",
-            "comment_id": "UgyB0gsURmTst6CSMRB4AaABAg",
-            "author": "@cliche9660",
-            "text": "결국 중국제제가 중국의 발전을 도모한 셈.. 제제 안했으면 저만큼 칩도 팔아먹었을껄",
-            "like_count": 4,
-            "reply_count": 0,
-            "published_at": "2026-09-03T11:20:55Z"
           }
         ]
       },
@@ -138957,9 +139958,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "이메일, 슬랙 채널, 줌 회의 뒤에 숨는 것은 리더십이 아닙니다. 진정한 리더는 팔로워를 필요로 합니다.",
-          "사람들에게 진정으로 다가가지 않으면, 그들은 당신이 신경 쓴다고 생각하지 않기에 따르지 않을 것입니다.",
-          "동료가 어려움을 겪고 있다면, 당신의 높은 지위를 버리고 사무실을 나와 그들과 함께 앉아 문제 해결의 동반자가 되어주십시오."
+          "Hide behind an email, hide behind a Slack channel, hide behind a [ __ ] Zoom call. That's not leadership. Leaders require followers.",
+          "That's not leadership. Leaders require followers. If you don't show up for people, they're not going to follow because they don't think you care.",
+          "So, if somebody's struggling, get off your [ __ ] high horse, get out of your office, sit with them. [music] Show them that you are there to be a partner in solving problems."
         ],
         "top_comments": [
           {
@@ -139494,9 +140495,9 @@ window.__DASHBOARD_DATA__ = {
           "맞춤 구축 메모리 시스템은 사용자에게 가장 많은 제어 권한을 제공하며, AI가 백그라운드 작업을 처리합니다."
         ],
         "transcript_highlights": [
-          "Here's how to give your AI perfect memory, so you never have to correct it again.",
-          "Here's how to give your AI perfect memory, so you never have to correct it again. Step one, turn on the built-in memory in ChatGPT, Claude, or Gemini, and over time, it learns high-level things like your role and writing style.",
-          "For example, if you prefer three bullet points per slide, the AI should apply that to every presentation it creates. Step three, build your own memory system with ChatGPT Work, Claude Co-work, or Gemini Spark."
+          "AI에 완벽한 기억력을 부여하여 더 이상 수정할 필요 없게 만드는 방법입니다.",
+          "ChatGPT, Claude, Gemini의 내장 메모리 기능을 켜면 AI가 사용자의 역할이나 글쓰기 스타일 같은 고수준 정보를 학습합니다.",
+          "예를 들어, 슬라이드당 글머리 기호 3개를 선호하면 AI가 모든 프레젠테이션에 해당 형식을 적용하도록 할 수 있습니다. ChatGPT Work, Claude Co-work, Gemini Spark로 자신만의 메모리 시스템을 구축하세요."
         ],
         "top_comments": [
           {
@@ -139698,9 +140699,9 @@ window.__DASHBOARD_DATA__ = {
           "AI를 활용하면 소상공인을 위한 브랜딩 자료(가격표, 리뷰 카드, SNS 콘텐츠, 랜딩 페이지)를 초보자도 쉽게 만들 수 있다."
         ],
         "transcript_highlights": [
-          "Claude가 디자인 수정사항을 캔버스에 적용할 수 있으며, 디자인의 완성도는 초기 설계 품질에 따라 크게 달라집니다.",
-          "Clawed Code는 사용자가 기술과 도구에 완전히 접근할 수 있어 거의 모든 작업이 가능합니다. 이는 기존 Claw Design 앱과의 가장 큰 차별점입니다.",
-          "Clawed Code에서는 AI 이미지 생성과 같은 고급 기능이 가능하며, GPT 이미지 2 모델과 OpenAI 플랫폼을 활용하여 사용자가 직접 도구를 구축할 수 있습니다."
+          "And once those fixes come back, you can get Claude to apply them on the canvas. Now, how big a difference this will make very much depends on the quality of the design up front.",
+          "We'd really appreciate it. The second technique is what completely sets this apart from the main Claw Design app, and it's that with Clawed Code, you have full access to skills, to tools. You can pretty much do anything.",
+          "In the examples before, you saw generated images and generated videos. That's not possible in the main claw design app. Here I can ask claw code to build me a small tool that generates AI images with the GPT image 2 model using the open AAI platform."
         ],
         "top_comments": [
           {
@@ -163742,9 +164743,9 @@ window.__DASHBOARD_DATA__ = {
           "Grokbot은 복잡한 AI 에이전트 시스템을 일반 사용자가 쉽게 접근하고 활용할 수 있도록 사용자 친화적인 인터페이스를 제공합니다."
         ],
         "transcript_highlights": [
-          "I kind of cluster it by topics and then I want one bot to look at all these other bots and then pull it together and get me a daily brief, right?",
-          "Now sure the depth of the features here is limited early beta but just this ability to set these I'm a fan. Let's have a look at plugins. Okay we have granola.",
-          "That was pretty simple. Um, and now I could go back out and I see my first routine that this bot number one will run."
+          "이 봇들은 주제별로 클러스터링되어 있으며, 하나의 봇이 이 모든 봇들을 종합하여 일일 브리핑을 생성합니다.",
+          "현재 기능은 제한적인 베타 버전이지만, 이러한 기능들을 설정할 수 있다는 점이 마음에 듭니다. 플러그인을 살펴보면 '그래놀라'가 있습니다.",
+          "매우 간단했습니다. 이제 나가서 첫 번째 루틴이 봇 번호 1에서 실행되는 것을 확인할 수 있습니다."
         ],
         "top_comments": [
           {
@@ -170255,9 +171256,9 @@ window.__DASHBOARD_DATA__ = {
           "새로운 메모리 구조는 AI의 정확도와 효율성을 크게 향상시킨다."
         ],
         "transcript_highlights": [
-          "We have a free trial. Join our 8week AI accelerator and come join us on cloud certification. You're going to find the research paper link down below.",
-          "Last week and short. So it had to go through multiple layers of reasoning. So I had today's call, but we talked about memory heist video.",
-          "Our accelerator is already updated. We were teaching rag and semantic search teaching [music] actively exploring memory of your agents. This is the new thing and it's materials are all updated."
+          "8주 AI 가속 프로그램 무료 체험에 참여하고 클라우드 자격증 취득을 도와드립니다. 관련 연구 논문 링크는 아래에서 확인하세요.",
+          "지난주에는 기억 강탈 비디오에 대한 논의가 있었으며, 이는 여러 추론 단계를 거쳐야 했습니다.",
+          "저희 가속 프로그램은 이미 업데이트되었습니다. RAG, 의미 검색, 그리고 에이전트의 기억을 적극적으로 탐색하는 방법을 다루고 있습니다. 모든 자료가 최신으로 업데이트되었습니다."
         ],
         "top_comments": [
           {
@@ -195792,9 +196793,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "You can use the same concept for a bunch of different transitions like teleporting, time travel, wormholes, mic tosses, outfit changes, like whatever you want. So, there you have it. Share this with a friend who might think this is cool and save it for yourself to try later.",
-          "The camera shoots up like a big jump transition and reveals the second location in one smooth motion. The man does not speak. That last part is kind of important because AI models love to make you randomly talk gibberish for some reason.",
-          "So, uh I've got a trick. All I got to do is this. You can use the same concept for a bunch of different transitions like teleporting, time travel, wormholes, mic tosses, outfit changes, like whatever you want."
+          "이 트랜지션 아이디어는 순간이동, 시간 여행, 웜홀, 마이크 던지기, 옷 갈아입기 등 다양한 전환 효과에 활용될 수 있습니다. 친구와 공유하거나 나중에 직접 시도해 보세요.",
+          "카메라가 위로 점프하듯 움직이며 두 번째 장소를 한 번에 부드럽게 보여주는 전환 효과입니다. AI 모델은 이유 없이 횡설수설하게 만들 수 있으므로, 인물이 말하지 않는 것이 중요합니다.",
+          "마술과 같은 트랜지션 기법으로, 순간이동, 시간 여행, 웜홀, 마이크 던지기, 옷 갈아입기 등 원하는 모든 전환 효과에 적용 가능합니다."
         ],
         "top_comments": [
           {
@@ -262750,9 +263751,9 @@ window.__DASHBOARD_DATA__ = {
           "큰 담론보다 작은 병목 하나를 해결해주는 포장 방식이 클릭으로 이어지기 쉽다."
         ],
         "transcript_highlights": [
-          "We didn't even get any food, but you get the point, right? So, this is how I've been playing with my agents running on this headless mode. And it's even Yeah, that's enough now.",
-          "So all of these agents are spun up using like these uh headless cloud code and codeex instances but we are keeping them warm so they are not kind of exiting the setup.",
-          "Uh but uh yeah, I think I covered everything I wanted. I wanted to do a couple of more flags we can do with headless before we go back to the Minecraft and I want to show you a bit more on that."
+          "음식도 못 받았지만, 요점을 아시겠어요? 그래서 헤드리스 모드에서 실행되는 에이전트와 이렇게 놀고 있습니다. 이것만으로도 충분합니다.",
+          "이 모든 에이전트는 헤드리스 클라우드 코드 및 코드엑스 인스턴스를 사용하여 실행되지만, 종료되지 않도록 계속 활성 상태를 유지합니다.",
+          "헤드리스 모드에서 사용할 수 있는 몇 가지 추가 옵션들을 마인크래프트로 돌아가기 전에 보여드리겠습니다."
         ],
         "top_comments": [
           {
@@ -284838,30 +285839,30 @@ window.__DASHBOARD_DATA__ = {
     ]
   },
   "digest": {
-    "digest_date": "2026-11-28",
-    "generated_at": "2026-11-28T04:42:27+00:00",
-    "summary": "최근 24시간 영상 22개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '너무 다양하게 발전하고있는 로봇 기술 근황;;;'는 조회수 173.8K, 참여율 0.6%로 가장 강하게 반응했습니다.",
-    "creator_takeaway": "'Claude' 주제가 6개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 55.4K회 · 지속률 32.1% / 경쟁사 평균 23.1K회 (격차 +140%)",
-    "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 11/28\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 173.8K뷰 · 참여율 0.6%\n   너무 다양하게 발전하고있는 로봇 기술 근황;;;\n   ↳ 휴머노이드 로봇 등 빠르게 발전하고 있는 현대 로봇 기술의 최신 현황을 소개합니다.\n   https://youtu.be/dCWD1aTnIIs\n\n2. AI 핵심 · [조코딩 JoCoding] 44.0K뷰 · 참여율 0.6%\n   윈도우 잠금을 우회하는 미친 취약점 발견;;;\n   ↳ 윈도우 잠금 화면을 간단히 우회할 수 있는 심각한 보안 취약점이 발견되었습니다.\n   https://youtu.be/xnZKUsY_fC0\n\n3. AI 핵심 · [조코딩 JoCoding] 34.1K뷰 · 참여율 0.7%\n   비밀번호로 함정을 판 사람의 최후\n   ↳ 비밀번호를 이용해 타인을 함정에 빠뜨리려 했던 사용자가 겪게 된 결과를 보여줍니다.\n   https://youtu.be/J8LLTy2yTeQ\n\n4. AI 핵심 · [알린 ALINN] 25.3K뷰 · 참여율 1.1%\n   이래서 다들 클로드 클로드 하는구나.. 새롭게 추가된 클로드 신기능 7가지 활용법\n   ↳ 클로드에 새로 추가된 화이트보드, 데이터 시각화, 커스텀 테마 등 생산성을 높여주는 7가지 핵심 기능을 활용하는 법을 설명합니다.\n   https://youtu.be/4UHg1RTHshU\n\n5. AI 핵심 · [조코딩 JoCoding] 20.7K뷰 · 참여율 0.5%\n   세계 랭킹 선수를 이겨버린 탁구 로봇\n   ↳ 탁구 실력이 비약적으로 발전해 세계 랭킹 선수까지 꺾은 인공지능 로봇의 기술적 성과를 다룹니다.\n   https://youtu.be/oA-N0edEiKg\n\n6. AI 핵심 · [The AI Advantage] 10.2K뷰 · 참여율 2.1%\n   5 Game-Changing Ways to Use AI in 2026\n   ↳ 2026년 AI 트렌드에 맞춰 컨텍스트 샌드위치 기법, AI 에이전트 활용, 화면 기록 도구 제작 등 업무 효율을 극대화하는 5가지 전략을 제시합니다.\n   https://youtu.be/ctv66dKRWnU\n\n7. AI 핵심 · [조코딩 JoCoding] 9.3K뷰 · 참여율 0.6%\n   파이썬 단 900줄로 만든 마인크래프트\n   ↳ 파이썬 언어 900줄이라는 간결한 코드만으로 마인크래프트 게임을 구현한 오픈소스 프로젝트를 소개합니다.\n   https://youtu.be/sFcABicBhDs\n\n8. AI 핵심 · [조코딩 JoCoding] 6.5K뷰 · 참여율 2.3%\n   아이디 하나로 계정 400개를 찾아낸 오픈소스\n   ↳ 특정 아이디를 입력하면 인터넷상의 400여 개 사이트에서 해당 계정 존재 여부를 찾아주는 오픈소스 도구를 설명합니다.\n   https://youtu.be/iudeU2FuW7o\n\n9. AI 핵심 · [성공지식백과] 3.7K뷰 · 참여율 2.4%\n   AI영상 가격 학살자.. 초저가 미친 신모델 MAGI-2 등장.. ㄷㄷ\n   ↳ 기존 대비 6.4배 저렴한 고화질 AI 영상 모델 MAGI-2를 활용해 초저가로 드라마형 광고 영상을 제작하는 전 과정을 실습합니다.\n   https://youtu.be/JGNfebueDJw\n\n10. AI 핵심 · [빌더 조쉬 Builder Josh] 3.0K뷰 · 참여율 0.9%\n   디자이너 한 명이 광고 영상을 월 1,000개 만드는 마케팅 대행사의 AI 스킬 정리법 (콘크리트파머스 최재명 대표님)\n   ↳ 콘크리트파머스가 AI 에이전트와 클로드 CLI를 도입해 대규모 광고 소재를 저비용 고효율로 자동 제작하는 운영 체계와 노하우를 공유합니다.\n   https://youtu.be/dn0beSTdc8k\n\n📈 스마트대디 어제 실적\n조회수 41.4K (↓25% vs 7일 평균) | 구독 +156\n시청 지속률 32.2% | 평균 시청 2분 43초\n경쟁사 평균 23.1K회 대비 내 7일 평균 +140%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-    "video_count": 22,
-    "total_recent_video_count": 30,
+    "digest_date": "2026-11-29",
+    "generated_at": "2026-11-29T03:40:49+00:00",
+    "summary": "최근 24시간 영상 9개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다'는 조회수 118.7K, 참여율 0.7%로 가장 강하게 반응했습니다.",
+    "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 평균 18.0K회 (격차 +182%)",
+    "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 11/29\n\n📊 총 10개 | AI 핵심 7 · 인접 AI 2 · 일반 테크 보충 1\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 11.6K뷰 · 참여율 0.4%\n   AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다\n   ↳ AI 안경 'Even Realities G2'와 반지 'R1'을 활용하여 연애 시뮬레이션 게임을 플레이하며 AI의 조언이 연애 기술 향상에 도움이 되는지 실험했습니다. 실시간 복기 기능을 통해 AI의 판단을 보완하…\n   https://youtu.be/Y7h47GlJ-OY\n\n2. AI 핵심 · [Matt Wolfe] 6.6K뷰 · 참여율 3.7%\n   They're Making Robot Bees Now?\n   ↳ MIT가 개발한 곤충 크기의 마이크로 로봇은 자체 칩과 센서를 탑재하여 외부 카메라 도움 없이도 독립적인 비행과 안정적인 제어가 가능합니다. 이는 초소형 자율 비행 로봇 기술이 실제 환경에서 작동할 수 있는 수준으…\n   https://youtu.be/gUlFwEG_lD0\n\n3. AI 핵심 · [성공지식백과] 2.9K뷰 · 참여율 0.8%\n   AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ\n   ↳ 영상 생성 모델인 MAGI-2는 기존 시댄스 2.5 대비 6.4배 저렴한 비용으로 유사한 고품질 결과물을 생성하며 힉스필드 모델 순위 2위를 기록했습니다. 레퍼런스 이미지를 활용해 복잡한 장면을 구성하면 가성비 있…\n   https://youtu.be/0jI-5p23DG8\n\n4. AI 핵심 · [빌더 조쉬 Builder Josh] 1.8K뷰 · 참여율 0.7%\n   클로드에게도 인수인계서가 필요합니다\n   ↳ 클로드 AI가 업무를 효과적으로 수행하기 위해서는 정확한 맥락과 정보를 제공하는 인수인계 과정이 필수적임을 강조합니다.\n   https://youtu.be/xf1lOoHBfuY\n\n5. AI 핵심 · [빌더 조쉬 Builder Josh] 1.8K뷰 · 참여율 2.4%\n   클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다\n   ↳ 클로드의 4가지 모델(하이쿠, 소넷, 오퍼스, 페이블)을 대상으로 데이터 정리 성능을 비교한 결과, 가장 저렴한 하이쿠 모델만 일부 계산 오류를 범했습니다. 속도와 비용, 정확도 측면에서 모델별로 적합한 업무 영역…\n   https://youtu.be/xQMp0lufvgU\n\n6. AI 핵심 · [빌더 조쉬 Builder Josh] 1.2K뷰 · 참여율 1.9%\n   3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지\n   ↳ 방 치수와 가구 규격을 클로드 코드에 입력하여 17분 만에 3D 방 배치도를 생성하고 13가지 실현 가능한 가구 배치안을 도출했습니다. AI를 활용해 실제 공간의 물리적 제약 조건을 시뮬레이션할 수 있음을 보여줍니…\n   https://youtu.be/uYB6eNOtIXk\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 209뷰 · 참여율 3.8%\n   클로드 코드 코드 모드 — 회의록 40개 정리, 읽는 양 48만→28만 토큰(−42%)\n   ↳ 클로드 코드의 '코드 모드'를 사용하여 다량의 회의록을 분석한 결과, 토큰 사용량을 최대 42%까지 효율적으로 절감하면서도 동일한 분석 정확도를 유지했습니다. 대규모 파일 처리 시 코드 모드가 비용과 처리량 측면에…\n   https://youtu.be/8VXbePevLwI\n\n8. AI 인접 · [안될공학 - IT 테크 신기술] 118.7K뷰 · 참여율 0.7%\n   2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉…\n   ↳ 2027년 낸드플래시 시장은 공정 전환에 따른 비트 공급 증가와 중국발 공급 확대 영향으로 공급과잉이 예상됩니다. 다만 AI 에이전트와 컨텍스트 메모리 기술이 새로운 수요를 창출할 수 있어, 기술 발전과 실제 주문…\n   https://youtu.be/OXqKfzam4E4\n\n9. AI 인접 · [Dan Martell] 17.3K뷰 · 참여율 3.4%\n   Is your job safe from AI? (New Anthropic report)\n   ↳ 앤트로픽의 최신 보고서를 통해 AI 기술 발전이 노동 시장과 직업의 안정성에 미치는 영향과 직무 대체 가능성에 대해 분석했습니다.\n   https://youtu.be/i69jEhIt_YM\n\n10. 테크 보충 · [테크몽 Techmong] 262.8K뷰 · 참여율 0.9%\n   현대차 대신 결국 테슬라를 선택한 이유 [모델 YL]\n   ↳ 기존 하이브리드 차량에서 테슬라 모델 Y로 교체한 이유와 함께, FSD 기능 부재를 보완하기 위한 액세서리 활용 및 편의성 튜닝 경험을 공유했습니다.\n   https://youtu.be/ZC2HFLX7FK8\n\n📈 스마트대디 어제 실적\n조회수 42.3K (↓17% vs 7일 평균) | 구독 +201\n시청 지속률 33.4% | 평균 시청 2분 42초\n경쟁사 평균 18.0K회 대비 내 7일 평균 +182%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+    "video_count": 9,
+    "total_recent_video_count": 12,
     "focus_scope": "ai_priority_then_tech_fill",
-    "average_view_count": 23050.0,
-    "average_engagement_rate": 0.033889248634000384,
-    "average_like_count": 219.0,
-    "average_comment_count": 32.0,
-    "best_video_id": "dCWD1aTnIIs",
+    "average_view_count": 18006.0,
+    "average_engagement_rate": 0.019797203583058268,
+    "average_like_count": 178.0,
+    "average_comment_count": 25.0,
+    "best_video_id": "OXqKfzam4E4",
     "best_topic": "Claude",
     "summary_points": [
-      "가장 겹친 주제는 'Claude'이며 6개 영상, 평균 조회수 6.8K, 평균 참여율 1.8%입니다.",
-      "최고 실적 영상은 '너무 다양하게 발전하고있는 로봇 기술 근황;;;'이며 문제 해결 훅과 빌드 데모 포맷 조합이 강했습니다.",
-      "반복 노출된 툴은 Claude 6회, Notion 2회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+      "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 1.3K, 평균 참여율 2.2%입니다.",
+      "최고 실적 영상은 '2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다'이며 솔직 검증 훅과 뉴스 분석 포맷 조합이 강했습니다.",
+      "반복 노출된 툴은 Claude 4회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
     ],
     "action_chips": [
       "주제: Claude",
-      "훅: 문제 해결",
-      "포맷: 빌드 데모",
-      "기준 채널: 조코딩 JoCoding"
+      "훅: 솔직 검증",
+      "포맷: 뉴스 분석",
+      "기준 채널: 안될공학 - IT 테크 신기술"
     ],
     "title_suggestions": [
       "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
@@ -284875,19 +285876,19 @@ window.__DASHBOARD_DATA__ = {
         "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
         "thumbnail_copy": "Claude 바로 해결",
         "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-        "source_video_id": "4UHg1RTHshU",
-        "source": "이래서 다들 클로드 클로드 하는구나.. 새롭게 추가된 클로드 신기능 7가지 활용법",
-        "my_channel_context": "내 7일 평균 55.4K회 · 지속률 32.1% / 경쟁사 대비 +140%"
+        "source_video_id": "xf1lOoHBfuY",
+        "source": "클로드에게도 인수인계서가 필요합니다",
+        "my_channel_context": "내 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 대비 +182%"
       },
       {
         "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
         "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
         "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-        "thumbnail_copy": "Claude 바로 해결",
+        "thumbnail_copy": "Claude 핵심 3가지",
         "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-        "source_video_id": "ctv66dKRWnU",
-        "source": "5 Game-Changing Ways to Use AI in 2026",
-        "my_channel_context": "내 7일 평균 55.4K회 · 지속률 32.1% / 경쟁사 대비 +140%"
+        "source_video_id": "xQMp0lufvgU",
+        "source": "클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다",
+        "my_channel_context": "내 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 대비 +182%"
       },
       {
         "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
@@ -284895,226 +285896,187 @@ window.__DASHBOARD_DATA__ = {
         "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
         "thumbnail_copy": "Claude 바로 해결",
         "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-        "source_video_id": "dn0beSTdc8k",
-        "source": "디자이너 한 명이 광고 영상을 월 1,000개 만드는 마케팅 대행사의 AI 스킬 정리법 (콘크리트파머스 최재명 대표님)",
-        "my_channel_context": "내 7일 평균 55.4K회 · 지속률 32.1% / 경쟁사 대비 +140%"
+        "source_video_id": "uYB6eNOtIXk",
+        "source": "3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지",
+        "my_channel_context": "내 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 대비 +182%"
       }
     ],
     "topic_clusters": [
       {
         "label": "Claude",
-        "count": 6,
-        "avg_view_count": 6839,
-        "avg_engagement_rate": 0.018043028880218897,
-        "avg_like_count": 89,
-        "avg_comment_count": 7,
+        "count": 4,
+        "avg_view_count": 1254,
+        "avg_engagement_rate": 0.021987446589683386,
+        "avg_like_count": 10,
+        "avg_comment_count": 11,
         "source_titles": [
-          "이래서 다들 클로드 클로드 하는구나.. 새롭게 추가된 클로드 신기능 7가지 활용법",
-          "5 Game-Changing Ways to Use AI in 2026",
-          "디자이너 한 명이 광고 영상을 월 1,000개 만드는 마케팅 대행사의 AI 스킬 정리법 (콘크리트파머스 최재명 대표님)"
+          "클로드에게도 인수인계서가 필요합니다",
+          "클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다",
+          "3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지"
         ],
-        "thumbnail_url": "https://i.ytimg.com/vi/4UHg1RTHshU/hqdefault.jpg",
-        "representative_video_id": "4UHg1RTHshU",
-        "representative_title": "이래서 다들 클로드 클로드 하는구나.. 새롭게 추가된 클로드 신기능 7가지 활용법"
+        "thumbnail_url": "https://i.ytimg.com/vi/xf1lOoHBfuY/hqdefault.jpg",
+        "representative_video_id": "xf1lOoHBfuY",
+        "representative_title": "클로드에게도 인수인계서가 필요합니다"
       },
       {
-        "label": "ChatGPT",
-        "count": 2,
-        "avg_view_count": 3508,
-        "avg_engagement_rate": 0.05418742048443445,
-        "avg_like_count": 162,
-        "avg_comment_count": 4,
-        "source_titles": [
-          "AI just made relationships easier",
-          "Parents need to hear this"
-        ],
-        "thumbnail_url": "https://i.ytimg.com/vi/5VGwCSZ_NEU/hqdefault.jpg",
-        "representative_video_id": "5VGwCSZ_NEU",
-        "representative_title": "AI just made relationships easier"
-      },
-      {
-        "label": "너무",
+        "label": "agents",
         "count": 1,
-        "avg_view_count": 173787,
-        "avg_engagement_rate": 0.006122437236387072,
-        "avg_like_count": 731,
-        "avg_comment_count": 333,
+        "avg_view_count": 118686,
+        "avg_engagement_rate": 0.007085924203360127,
+        "avg_like_count": 710,
+        "avg_comment_count": 131,
         "source_titles": [
-          "너무 다양하게 발전하고있는 로봇 기술 근황;;;"
+          "2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다"
         ],
-        "thumbnail_url": "https://i.ytimg.com/vi/dCWD1aTnIIs/hqdefault.jpg",
-        "representative_video_id": "dCWD1aTnIIs",
-        "representative_title": "너무 다양하게 발전하고있는 로봇 기술 근황;;;"
+        "thumbnail_url": "https://i.ytimg.com/vi/OXqKfzam4E4/hqdefault.jpg",
+        "representative_video_id": "OXqKfzam4E4",
+        "representative_title": "2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다"
       },
       {
-        "label": "AI종말론",
+        "label": "코딩",
         "count": 1,
-        "avg_view_count": 91119,
-        "avg_engagement_rate": 0.009306511265487987,
-        "avg_like_count": 736,
-        "avg_comment_count": 112,
+        "avg_view_count": 17251,
+        "avg_engagement_rate": 0.03425888354298302,
+        "avg_like_count": 575,
+        "avg_comment_count": 16,
         "source_titles": [
-          "\"AI종말론 뒤에 숨은 진짜 소름돋는 이유\""
+          "Is your job safe from AI? (New Anthropic report)"
         ],
-        "thumbnail_url": "https://i.ytimg.com/vi/QCGz2Efj9MY/hqdefault.jpg",
-        "representative_video_id": "QCGz2Efj9MY",
-        "representative_title": "\"AI종말론 뒤에 숨은 진짜 소름돋는 이유\""
+        "thumbnail_url": "https://i.ytimg.com/vi/i69jEhIt_YM/hqdefault.jpg",
+        "representative_video_id": "i69jEhIt_YM",
+        "representative_title": "Is your job safe from AI? (New Anthropic report)"
       },
       {
-        "label": "윈도우",
+        "label": "AI안경",
         "count": 1,
-        "avg_view_count": 43977,
-        "avg_engagement_rate": 0.005775746412897651,
-        "avg_like_count": 232,
-        "avg_comment_count": 22,
+        "avg_view_count": 11603,
+        "avg_engagement_rate": 0.0036197535120227526,
+        "avg_like_count": 36,
+        "avg_comment_count": 6,
         "source_titles": [
-          "윈도우 잠금을 우회하는 미친 취약점 발견;;;"
+          "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다"
         ],
-        "thumbnail_url": "https://i.ytimg.com/vi/xnZKUsY_fC0/hqdefault.jpg",
-        "representative_video_id": "xnZKUsY_fC0",
-        "representative_title": "윈도우 잠금을 우회하는 미친 취약점 발견;;;"
+        "thumbnail_url": "https://i.ytimg.com/vi/Y7h47GlJ-OY/hqdefault.jpg",
+        "representative_video_id": "Y7h47GlJ-OY",
+        "representative_title": "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다"
       },
       {
-        "label": "오늘부터",
+        "label": "Arc",
         "count": 1,
-        "avg_view_count": 42800,
-        "avg_engagement_rate": 0.018714953271028036,
-        "avg_like_count": 759,
-        "avg_comment_count": 42,
+        "avg_view_count": 6640,
+        "avg_engagement_rate": 0.037198795180722895,
+        "avg_like_count": 221,
+        "avg_comment_count": 26,
         "source_titles": [
-          "오늘부터 AI 가짜 전문가 광고들 철퇴맞는다;;"
+          "They're Making Robot Bees Now?"
         ],
-        "thumbnail_url": "https://i.ytimg.com/vi/FjRf86PB9ts/hqdefault.jpg",
-        "representative_video_id": "FjRf86PB9ts",
-        "representative_title": "오늘부터 AI 가짜 전문가 광고들 철퇴맞는다;;"
+        "thumbnail_url": "https://i.ytimg.com/vi/gUlFwEG_lD0/hqdefault.jpg",
+        "representative_video_id": "gUlFwEG_lD0",
+        "representative_title": "They're Making Robot Bees Now?"
       },
       {
-        "label": "비밀번호로",
+        "label": "AI영상",
         "count": 1,
-        "avg_view_count": 34069,
-        "avg_engagement_rate": 0.007249992661950747,
-        "avg_like_count": 223,
-        "avg_comment_count": 24,
+        "avg_view_count": 2853,
+        "avg_engagement_rate": 0.008061689449702068,
+        "avg_like_count": 22,
+        "avg_comment_count": 1,
         "source_titles": [
-          "비밀번호로 함정을 판 사람의 최후"
+          "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ"
         ],
-        "thumbnail_url": "https://i.ytimg.com/vi/J8LLTy2yTeQ/hqdefault.jpg",
-        "representative_video_id": "J8LLTy2yTeQ",
-        "representative_title": "비밀번호로 함정을 판 사람의 최후"
-      },
-      {
-        "label": "AI반도체",
-        "count": 1,
-        "avg_view_count": 24487,
-        "avg_engagement_rate": 0.027198105117000857,
-        "avg_like_count": 584,
-        "avg_comment_count": 82,
-        "source_titles": [
-          "엔비디아 칩 중국에서 발각. 다음 주 \"비상사태\"인 이유"
-        ],
-        "thumbnail_url": "https://i.ytimg.com/vi/h_VrqLeygEM/hqdefault.jpg",
-        "representative_video_id": "h_VrqLeygEM",
-        "representative_title": "엔비디아 칩 중국에서 발각. 다음 주 \"비상사태\"인 이유"
+        "thumbnail_url": "https://i.ytimg.com/vi/0jI-5p23DG8/hqdefault.jpg",
+        "representative_video_id": "0jI-5p23DG8",
+        "representative_title": "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ"
       }
     ],
     "video_highlights": [
       {
-        "video_id": "dCWD1aTnIIs",
-        "channel_name": "조코딩 JoCoding",
-        "title": "너무 다양하게 발전하고있는 로봇 기술 근황;;;",
-        "thumbnail_url": "https://i.ytimg.com/vi/dCWD1aTnIIs/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=dCWD1aTnIIs",
-        "published_at": "2026-11-27T06:00:29Z",
-        "view_count": 173787,
-        "like_count": 731,
-        "comment_count": 333,
-        "engagement_rate": 0.006122437236387072,
-        "topic_cluster": "너무",
-        "summary": "휴머노이드 로봇 등 빠르게 발전하고 있는 현대 로봇 기술의 최신 현황을 소개합니다.",
-        "comment_signal": "순수한 로봇 공학적 탐구인거 맞지?",
-        "hook_type": "문제 해결"
-      },
-      {
-        "video_id": "QCGz2Efj9MY",
-        "channel_name": "월텍남 - 월스트리트 테크남",
-        "title": "\"AI종말론 뒤에 숨은 진짜 소름돋는 이유\"",
-        "thumbnail_url": "https://i.ytimg.com/vi/QCGz2Efj9MY/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=QCGz2Efj9MY",
-        "published_at": "2026-11-27T08:00:34Z",
-        "view_count": 91119,
-        "like_count": 736,
-        "comment_count": 112,
-        "engagement_rate": 0.009306511265487987,
-        "topic_cluster": "AI종말론",
-        "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-        "comment_signal": "다리오가 젠슨황 담그려다 실패했자나",
+        "video_id": "OXqKfzam4E4",
+        "channel_name": "안될공학 - IT 테크 신기술",
+        "title": "2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다",
+        "thumbnail_url": "https://i.ytimg.com/vi/OXqKfzam4E4/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=OXqKfzam4E4",
+        "published_at": "2026-11-28T04:38:48Z",
+        "view_count": 118686,
+        "like_count": 710,
+        "comment_count": 131,
+        "engagement_rate": 0.007085924203360127,
+        "topic_cluster": "agents",
+        "summary": "2027년 낸드플래시 시장은 공정 전환에 따른 비트 공급 증가와 중국발 공급 확대 영향으로 공급과잉이 예상됩니다. 다만 AI 에이전트와 컨텍스트 메모리 기술이 새로…",
+        "comment_signal": "커진 시장만큼 생산량도 커져서 가격이 떨어지면 좋겠네요. 지금 너무 비싸서 뭔가 사기가 망서리게 됩니다.",
         "hook_type": "솔직 검증"
       },
       {
-        "video_id": "xnZKUsY_fC0",
-        "channel_name": "조코딩 JoCoding",
-        "title": "윈도우 잠금을 우회하는 미친 취약점 발견;;;",
-        "thumbnail_url": "https://i.ytimg.com/vi/xnZKUsY_fC0/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=xnZKUsY_fC0",
-        "published_at": "2026-11-27T09:00:31Z",
-        "view_count": 43977,
-        "like_count": 232,
-        "comment_count": 22,
-        "engagement_rate": 0.005775746412897651,
-        "topic_cluster": "윈도우",
-        "summary": "윈도우 잠금 화면을 간단히 우회할 수 있는 심각한 보안 취약점이 발견되었습니다.",
-        "comment_signal": "저게 제로데이인게 더 문제인 것 같은데요 ㅋㅋㅋ",
+        "video_id": "i69jEhIt_YM",
+        "channel_name": "Dan Martell",
+        "title": "Is your job safe from AI? (New Anthropic report)",
+        "thumbnail_url": "https://i.ytimg.com/vi/i69jEhIt_YM/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=i69jEhIt_YM",
+        "published_at": "2026-11-28T15:03:49Z",
+        "view_count": 17251,
+        "like_count": 575,
+        "comment_count": 16,
+        "engagement_rate": 0.03425888354298302,
+        "topic_cluster": "코딩",
+        "summary": "앤트로픽의 최신 보고서를 통해 AI 기술 발전이 노동 시장과 직업의 안정성에 미치는 영향과 직무 대체 가능성에 대해 분석했습니다.",
+        "comment_signal": "LOL. thank for rephrasing what others already said. Great content.",
         "hook_type": "문제 해결"
       },
       {
-        "video_id": "FjRf86PB9ts",
-        "channel_name": "ITSub잇섭",
-        "title": "오늘부터 AI 가짜 전문가 광고들 철퇴맞는다;;",
-        "thumbnail_url": "https://i.ytimg.com/vi/FjRf86PB9ts/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=FjRf86PB9ts",
-        "published_at": "2026-11-27T11:30:31Z",
-        "view_count": 42800,
-        "like_count": 759,
-        "comment_count": 42,
-        "engagement_rate": 0.018714953271028036,
-        "topic_cluster": "오늘부터",
-        "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-        "comment_signal": "81억벌고 1천만원 벌금물고 폐업하고~ ㅎㅎ",
-        "hook_type": "문제 해결"
+        "video_id": "Y7h47GlJ-OY",
+        "channel_name": "조코딩 JoCoding",
+        "title": "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다",
+        "thumbnail_url": "https://i.ytimg.com/vi/Y7h47GlJ-OY/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=Y7h47GlJ-OY",
+        "published_at": "2026-11-28T13:15:33Z",
+        "view_count": 11603,
+        "like_count": 36,
+        "comment_count": 6,
+        "engagement_rate": 0.0036197535120227526,
+        "topic_cluster": "AI안경",
+        "summary": "AI 안경 'Even Realities G2'와 반지 'R1'을 활용하여 연애 시뮬레이션 게임을 플레이하며 AI의 조언이 연애 기술 향상에 도움이 되는지 실험했습니…",
+        "comment_signal": "ai 안경쓰고 ai가 제안하는대로 아바타 소개팅 해보죠 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "hook_type": "실험"
       },
       {
-        "video_id": "J8LLTy2yTeQ",
-        "channel_name": "조코딩 JoCoding",
-        "title": "비밀번호로 함정을 판 사람의 최후",
-        "thumbnail_url": "https://i.ytimg.com/vi/J8LLTy2yTeQ/hqdefault.jpg",
-        "video_url": "https://www.youtube.com/watch?v=J8LLTy2yTeQ",
-        "published_at": "2026-11-27T10:00:35Z",
-        "view_count": 34069,
-        "like_count": 223,
-        "comment_count": 24,
-        "engagement_rate": 0.007249992661950747,
-        "topic_cluster": "비밀번호로",
-        "summary": "비밀번호를 이용해 타인을 함정에 빠뜨리려 했던 사용자가 겪게 된 결과를 보여줍니다.",
-        "comment_signal": "댓글들이 정치병이 아니라 전에 현 대통령이 했던 발언 때문일거에요 아마 제 기억으론 누군가 폰 내놓으라고 하면 부수라고 했나 뺏기지 말라고 했나",
+        "video_id": "gUlFwEG_lD0",
+        "channel_name": "Matt Wolfe",
+        "title": "They're Making Robot Bees Now?",
+        "thumbnail_url": "https://i.ytimg.com/vi/gUlFwEG_lD0/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=gUlFwEG_lD0",
+        "published_at": "2026-11-28T06:28:30Z",
+        "view_count": 6640,
+        "like_count": 221,
+        "comment_count": 26,
+        "engagement_rate": 0.037198795180722895,
+        "topic_cluster": "Arc",
+        "summary": "MIT가 개발한 곤충 크기의 마이크로 로봇은 자체 칩과 센서를 탑재하여 외부 카메라 도움 없이도 독립적인 비행과 안정적인 제어가 가능합니다. 이는 초소형 자율 비행…",
+        "comment_signal": "Robot bees? Black mirror here we come.",
+        "hook_type": "긴급성"
+      },
+      {
+        "video_id": "0jI-5p23DG8",
+        "channel_name": "성공지식백과",
+        "title": "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ",
+        "thumbnail_url": "https://i.ytimg.com/vi/0jI-5p23DG8/hqdefault.jpg",
+        "video_url": "https://www.youtube.com/watch?v=0jI-5p23DG8",
+        "published_at": "2026-11-28T07:11:26Z",
+        "view_count": 2853,
+        "like_count": 22,
+        "comment_count": 1,
+        "engagement_rate": 0.008061689449702068,
+        "topic_cluster": "AI영상",
+        "summary": "영상 생성 모델인 MAGI-2는 기존 시댄스 2.5 대비 6.4배 저렴한 비용으로 유사한 고품질 결과물을 생성하며 힉스필드 모델 순위 2위를 기록했습니다. 레퍼런스…",
+        "comment_signal": "🐋 시댄스 2.5보다 6.4배 싼 신모델 MAGI-2로 외계 고래 드라마 만들기, 힉스필드 블랙프라이데이 할인 중 👉 https://higgsfield.ai/s/magi-…",
         "hook_type": "문제 해결"
       }
     ]
   },
   "my_channel": {
-    "generated_at": "2026-11-28T13:41:25.905339+09:00",
+    "generated_at": "2026-11-29T12:39:23.880531+09:00",
     "channel_name": "스마트대디",
     "period_days": 7,
     "daily": [
-      {
-        "date": "2026-11-22",
-        "views": 60451,
-        "likes": 406,
-        "comments": 29,
-        "subscribers_net": 206,
-        "watch_minutes": 72404,
-        "avg_view_duration_sec": 166.0,
-        "avg_view_percentage": 33.45
-      },
       {
         "date": "2026-11-23",
         "views": 61794,
@@ -285122,18 +286084,18 @@ window.__DASHBOARD_DATA__ = {
         "comments": 32,
         "subscribers_net": 253,
         "watch_minutes": 68143,
-        "avg_view_duration_sec": 165.0,
-        "avg_view_percentage": 30.81
+        "avg_view_duration_sec": 164.0,
+        "avg_view_percentage": 30.8
       },
       {
         "date": "2026-11-24",
-        "views": 57856,
+        "views": 57456,
         "likes": 389,
         "comments": 28,
         "subscribers_net": 179,
-        "watch_minutes": 62816,
+        "watch_minutes": 62468,
         "avg_view_duration_sec": 166.0,
-        "avg_view_percentage": 32.05
+        "avg_view_percentage": 32.08
       },
       {
         "date": "2026-11-25",
@@ -285144,106 +286106,116 @@ window.__DASHBOARD_DATA__ = {
         "watch_minutes": 48802,
         "avg_view_duration_sec": 163.0,
         "avg_view_percentage": 32.17
+      },
+      {
+        "date": "2026-11-26",
+        "views": 42272,
+        "likes": 351,
+        "comments": 17,
+        "subscribers_net": 201,
+        "watch_minutes": 52950,
+        "avg_view_duration_sec": 162.0,
+        "avg_view_percentage": 33.43
       }
     ],
     "video_stats": [
       {
         "video_id": "HXaPZiEfXfQ",
-        "views": 514921,
-        "avg_view_percentage": 34.17,
-        "avg_view_duration_sec": 153.0,
-        "likes": 2826,
-        "comments": 212
+        "views": 457201,
+        "avg_view_percentage": 34.05,
+        "avg_view_duration_sec": 152.0,
+        "likes": 2359,
+        "comments": 171
       },
       {
         "video_id": "kbPYYF72IgY",
-        "views": 299652,
-        "avg_view_percentage": 43.53,
+        "views": 315676,
+        "avg_view_percentage": 43.56,
         "avg_view_duration_sec": 161.0,
-        "likes": 4624,
-        "comments": 429
+        "likes": 4850,
+        "comments": 438
       },
       {
         "video_id": "f9_ER2gbclA",
-        "views": 207242,
-        "avg_view_percentage": 32.91,
+        "views": 209243,
+        "avg_view_percentage": 32.88,
         "avg_view_duration_sec": 206.0,
-        "likes": 618,
+        "likes": 620,
         "comments": 78
       },
       {
         "video_id": "TXIBz9SUHAM",
-        "views": 174529,
-        "avg_view_percentage": 51.99,
+        "views": 174872,
+        "avg_view_percentage": 51.96000000000001,
         "avg_view_duration_sec": 159.0,
-        "likes": 1910,
-        "comments": 406
+        "likes": 1909,
+        "comments": 407
       },
       {
         "video_id": "wLkh7VVBNbg",
-        "views": 147897,
-        "avg_view_percentage": 29.32,
-        "avg_view_duration_sec": 199.0,
-        "likes": 343,
-        "comments": 16
+        "views": 145308,
+        "avg_view_percentage": 29.21,
+        "avg_view_duration_sec": 198.0,
+        "likes": 331,
+        "comments": 15
       },
       {
         "video_id": "s4-n3qQ1BPQ",
-        "views": 129951,
-        "avg_view_percentage": 34.21,
-        "avg_view_duration_sec": 237.0,
-        "likes": 564,
-        "comments": 61
+        "views": 131654,
+        "avg_view_percentage": 34.13,
+        "avg_view_duration_sec": 236.0,
+        "likes": 569,
+        "comments": 62
       },
       {
         "video_id": "uTcTrFGiJ_g",
-        "views": 114904,
-        "avg_view_percentage": 25.319999999999997,
+        "views": 109741,
+        "avg_view_percentage": 25.259999999999998,
         "avg_view_duration_sec": 162.0,
-        "likes": 1590,
-        "comments": 40
+        "likes": 1502,
+        "comments": 38
+      },
+      {
+        "video_id": "IQgz1x3saDQ",
+        "views": 50554,
+        "avg_view_percentage": 34.83,
+        "avg_view_duration_sec": 255.0,
+        "likes": 225,
+        "comments": 38
       },
       {
         "video_id": "Kbf8yqauzF0",
         "views": 49160,
-        "avg_view_percentage": 27.83,
+        "avg_view_percentage": 27.860000000000003,
         "avg_view_duration_sec": 178.0,
-        "likes": 197,
+        "likes": 199,
         "comments": 9
       },
       {
-        "video_id": "IQgz1x3saDQ",
-        "views": 48434,
-        "avg_view_percentage": 35.04,
-        "avg_view_duration_sec": 257.0,
-        "likes": 217,
-        "comments": 37
-      },
-      {
         "video_id": "fYCzQ_NihSA",
-        "views": 22470,
-        "avg_view_percentage": 32.71,
-        "avg_view_duration_sec": 157.0,
-        "likes": 119,
-        "comments": 17
+        "views": 25708,
+        "avg_view_percentage": 32.32,
+        "avg_view_duration_sec": 155.0,
+        "likes": 131,
+        "comments": 18
       }
     ],
     "yesterday": {
-      "date": "2026-11-25",
-      "views": 41446,
-      "likes": 310,
-      "comments": 11,
-      "subscribers_net": 156,
-      "watch_minutes": 48802,
-      "avg_view_duration_sec": 163.0,
-      "avg_view_percentage": 32.17,
-      "engagement_rate": 0.0077
+      "date": "2026-11-26",
+      "views": 42272,
+      "likes": 351,
+      "comments": 17,
+      "subscribers_net": 201,
+      "watch_minutes": 52950,
+      "avg_view_duration_sec": 162.0,
+      "avg_view_percentage": 33.43,
+      "engagement_rate": 0.0087
     },
     "avg_7d": {
-      "views": 55386.75,
-      "likes": 387.75,
-      "comments": 25.0,
-      "subscribers_net": 198.5,
+      "views": 50742.0,
+      "likes": 374.0,
+      "comments": 22.0,
+      "subscribers_net": 197.25,
       "avg_view_percentage": 32.12
     }
   }
