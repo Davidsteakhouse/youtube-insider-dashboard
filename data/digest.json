@@ -1,233 +1,262 @@
 {
-  "digest_date": "2026-11-29",
-  "generated_at": "2026-11-29T03:40:49+00:00",
-  "summary": "최근 24시간 영상 9개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다'는 조회수 118.7K, 참여율 0.7%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 평균 18.0K회 (격차 +182%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 11/29\n\n📊 총 10개 | AI 핵심 7 · 인접 AI 2 · 일반 테크 보충 1\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 11.6K뷰 · 참여율 0.4%\n   AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다\n   ↳ AI 안경 'Even Realities G2'와 반지 'R1'을 활용하여 연애 시뮬레이션 게임을 플레이하며 AI의 조언이 연애 기술 향상에 도움이 되는지 실험했습니다. 실시간 복기 기능을 통해 AI의 판단을 보완하…\n   https://youtu.be/Y7h47GlJ-OY\n\n2. AI 핵심 · [Matt Wolfe] 6.6K뷰 · 참여율 3.7%\n   They're Making Robot Bees Now?\n   ↳ MIT가 개발한 곤충 크기의 마이크로 로봇은 자체 칩과 센서를 탑재하여 외부 카메라 도움 없이도 독립적인 비행과 안정적인 제어가 가능합니다. 이는 초소형 자율 비행 로봇 기술이 실제 환경에서 작동할 수 있는 수준으…\n   https://youtu.be/gUlFwEG_lD0\n\n3. AI 핵심 · [성공지식백과] 2.9K뷰 · 참여율 0.8%\n   AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ\n   ↳ 영상 생성 모델인 MAGI-2는 기존 시댄스 2.5 대비 6.4배 저렴한 비용으로 유사한 고품질 결과물을 생성하며 힉스필드 모델 순위 2위를 기록했습니다. 레퍼런스 이미지를 활용해 복잡한 장면을 구성하면 가성비 있…\n   https://youtu.be/0jI-5p23DG8\n\n4. AI 핵심 · [빌더 조쉬 Builder Josh] 1.8K뷰 · 참여율 0.7%\n   클로드에게도 인수인계서가 필요합니다\n   ↳ 클로드 AI가 업무를 효과적으로 수행하기 위해서는 정확한 맥락과 정보를 제공하는 인수인계 과정이 필수적임을 강조합니다.\n   https://youtu.be/xf1lOoHBfuY\n\n5. AI 핵심 · [빌더 조쉬 Builder Josh] 1.8K뷰 · 참여율 2.4%\n   클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다\n   ↳ 클로드의 4가지 모델(하이쿠, 소넷, 오퍼스, 페이블)을 대상으로 데이터 정리 성능을 비교한 결과, 가장 저렴한 하이쿠 모델만 일부 계산 오류를 범했습니다. 속도와 비용, 정확도 측면에서 모델별로 적합한 업무 영역…\n   https://youtu.be/xQMp0lufvgU\n\n6. AI 핵심 · [빌더 조쉬 Builder Josh] 1.2K뷰 · 참여율 1.9%\n   3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지\n   ↳ 방 치수와 가구 규격을 클로드 코드에 입력하여 17분 만에 3D 방 배치도를 생성하고 13가지 실현 가능한 가구 배치안을 도출했습니다. AI를 활용해 실제 공간의 물리적 제약 조건을 시뮬레이션할 수 있음을 보여줍니…\n   https://youtu.be/uYB6eNOtIXk\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 209뷰 · 참여율 3.8%\n   클로드 코드 코드 모드 — 회의록 40개 정리, 읽는 양 48만→28만 토큰(−42%)\n   ↳ 클로드 코드의 '코드 모드'를 사용하여 다량의 회의록을 분석한 결과, 토큰 사용량을 최대 42%까지 효율적으로 절감하면서도 동일한 분석 정확도를 유지했습니다. 대규모 파일 처리 시 코드 모드가 비용과 처리량 측면에…\n   https://youtu.be/8VXbePevLwI\n\n8. AI 인접 · [안될공학 - IT 테크 신기술] 118.7K뷰 · 참여율 0.7%\n   2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉…\n   ↳ 2027년 낸드플래시 시장은 공정 전환에 따른 비트 공급 증가와 중국발 공급 확대 영향으로 공급과잉이 예상됩니다. 다만 AI 에이전트와 컨텍스트 메모리 기술이 새로운 수요를 창출할 수 있어, 기술 발전과 실제 주문…\n   https://youtu.be/OXqKfzam4E4\n\n9. AI 인접 · [Dan Martell] 17.3K뷰 · 참여율 3.4%\n   Is your job safe from AI? (New Anthropic report)\n   ↳ 앤트로픽의 최신 보고서를 통해 AI 기술 발전이 노동 시장과 직업의 안정성에 미치는 영향과 직무 대체 가능성에 대해 분석했습니다.\n   https://youtu.be/i69jEhIt_YM\n\n10. 테크 보충 · [테크몽 Techmong] 262.8K뷰 · 참여율 0.9%\n   현대차 대신 결국 테슬라를 선택한 이유 [모델 YL]\n   ↳ 기존 하이브리드 차량에서 테슬라 모델 Y로 교체한 이유와 함께, FSD 기능 부재를 보완하기 위한 액세서리 활용 및 편의성 튜닝 경험을 공유했습니다.\n   https://youtu.be/ZC2HFLX7FK8\n\n📈 스마트대디 어제 실적\n조회수 42.3K (↓17% vs 7일 평균) | 구독 +201\n시청 지속률 33.4% | 평균 시청 2분 42초\n경쟁사 평균 18.0K회 대비 내 7일 평균 +182%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 9,
-  "total_recent_video_count": 12,
+  "digest_date": "2026-11-30",
+  "generated_at": "2026-11-30T04:08:52+00:00",
+  "summary": "최근 24시간 영상 13개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 '미국은 순식간에 품절됐다고? 한국에선 못 사는 애플 홈뷰 사봤습니다;;'는 조회수 652.2K, 참여율 0.5%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'ChatGPT' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. 오늘 수집 영상 13개는 주로 '뉴스 분석' 포맷이라, VS 비교·직접 실험 각도는 아직 비어 있습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 51.8K회 · 지속률 33.1% / 경쟁사 평균 58.8K회 (격차 -12%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 11/30\n\n📊 총 10개 | AI 핵심 9 · 인접 AI 1 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 39.5K뷰 · 참여율 0.8%\n   서울로 가는 택배가 굳이 경기도를 들렸다 오는 이유\n   ↳ 택배 물류 시스템의 효율성을 위해 중앙 허브 터미널을 경유하는 과정에서 발생하는 비효율처럼 보이는 경로의 원인을 분석한다.\n   https://youtu.be/fKEz84Vu2vk\n\n2. AI 핵심 · [조코딩 JoCoding] 33.6K뷰 · 참여율 1.0%\n   IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지…\n   ↳ 암호 체계 위협, 오픈AI 투자자 전망, 앤트로픽의 연구 방식 등 최신 IT 업계 이슈와 수능 폐지 논의를 다룬다.\n   https://youtu.be/huYs2GbAZmQ\n\n3. AI 핵심 · [성공지식백과] 10.8K뷰 · 참여율 1.0%\n   압도적 오픈소스 최강자? 엔비디아가 공짜로 풀어버린 AI 도구들.. ㄷㄷ\n   ↳ 엔비디아의 오픈소스 AI 도구들을 소개하며 비용 효율적인 스위치야드 모델 조합, 스킬스펙터를 통한 보안 검사, 오픈쉘을 이용한 에이전트 제어 방법을 설명한다.\n   https://youtu.be/piiOCHzQ63Y\n\n4. AI 핵심 · [알린 ALINN] 9.8K뷰 · 참여율 0.7%\n   AI 개발 속도를 늦춰야 한다고?\n   ↳ AI 기술의 급격한 발전 속도에 대한 사회적 우려와 개발 속도 조절론에 관해 논한다.\n   https://youtu.be/IXqXlaa3ofA\n\n5. AI 핵심 · [빌더 조쉬 Builder Josh] 5.7K뷰 · 참여율 4.3%\n   셋업 플러그인 — 클로드 코드가 내 폴더를 51초 만에 읽고 자동화 7개를 골라 줍니다\n   ↳ 클로드 코드 셋업 플러그인을 사용하여 개발 환경 폴더를 분석하고 보안 검토 및 자동화된 개발 워크플로우를 구성하는 방법을 시연한다.\n   https://youtu.be/FNGsRndatL0\n\n6. AI 핵심 · [tef] 3.5K뷰 · 참여율 3.0%\n   I Made My Own Open World Game Trailer with AI Video Editor\n   ↳ ChatGPT의 캡컷 플러그인을 활용해 간단한 아이디어와 이미지 소스만으로 오픈월드 게임 트레일러를 제작하는 과정을 보여준다.\n   https://youtu.be/N70xp_i-_ec\n\n7. AI 핵심 · [알린 ALINN] 2.8K뷰 · 참여율 1.0%\n   [AI 뉴스] 열흘 만에 개같이 부활한 젠슨 황 ㅋㅋ (클로드 아티팩트, GPT-6.2, Character.AI 파산, 그록 소송, 스페이…\n   ↳ 클로드 아티팩트의 앱 설치, GPT-6.2 모델 업데이트 및 기업들의 AI 서비스 장애와 스페이스X의 우주 데이터센터 등 주요 AI 산업 뉴스를 정리한다.\n   https://youtu.be/7O5CUCSWOug\n\n8. AI 핵심 · [빌더 조쉬 Builder Josh] 1.2K뷰 · 참여율 0.9%\n   클로드 코드한테 대충 그린 게임 그림을 줬더니, 3분 25초 만에 플레이됩니다\n   ↳ 페이블 5.2 모델을 탑재한 클로드 코드를 사용하여 대충 그린 그림을 즉석에서 플레이 가능한 HTML 기반 게임으로 변환하는 과정을 보여준다.\n   https://youtu.be/tQlPenFv3Lc\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 113뷰 · 참여율 0.0%\n   발로 만든 것 같은 광고도 잘 팔릴 수 있습니다\n   ↳ 단순하거나 투박해 보이는 광고 형태라도 마케팅 전략에 따라 높은 판매 성과를 거둘 수 있음을 강조한다.\n   https://youtu.be/Vf-KBTQ3KXU\n\n10. AI 인접 · [ITSub잇섭] 652.2K뷰 · 참여율 0.5%\n   미국은 순식간에 품절됐다고? 한국에선 못 사는 애플 홈뷰 사봤습니다;;\n   ↳ 미국에서 품절 대란을 일으킨 애플 홈뷰의 디자인, 스펙, 스피커 성능 등을 언박싱을 통해 살펴본다.\n   https://youtu.be/xz6vkrd1bcQ\n\n📈 스마트대디 어제 실적\n조회수 66.2K (↑28% vs 7일 평균) | 구독 +305\n시청 지속률 34.8% | 평균 시청 2분 42초\n경쟁사 평균 58.8K회 대비 내 7일 평균 -12%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 13,
+  "total_recent_video_count": 21,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 18006.0,
-  "average_engagement_rate": 0.019797203583058268,
-  "average_like_count": 178.0,
-  "average_comment_count": 25.0,
-  "best_video_id": "OXqKfzam4E4",
-  "best_topic": "Claude",
+  "average_view_count": 58803.0,
+  "average_engagement_rate": 0.016382155878742397,
+  "average_like_count": 317.0,
+  "average_comment_count": 42.0,
+  "best_video_id": "xz6vkrd1bcQ",
+  "best_topic": "ChatGPT",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 1.3K, 평균 참여율 2.2%입니다.",
-    "최고 실적 영상은 '2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다'이며 솔직 검증 훅과 뉴스 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 4회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'ChatGPT'이며 4개 영상, 평균 조회수 1.7K, 평균 참여율 1.4%입니다.",
+    "최고 실적 영상은 '미국은 순식간에 품절됐다고? 한국에선 못 사는 애플 홈뷰 사봤습니다;;'이며 문제 해결 훅과 사례 분석 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 5회, ChatGPT 4회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Claude",
-    "훅: 솔직 검증",
-    "포맷: 뉴스 분석",
-    "기준 채널: 안될공학 - IT 테크 신기술"
+    "주제: ChatGPT",
+    "훅: 문제 해결",
+    "포맷: 사례 분석",
+    "기준 채널: ITSub잇섭"
   ],
   "title_suggestions": [
-    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
+    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
   ],
   "recommendations": [
     {
-      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "xf1lOoHBfuY",
-      "source": "클로드에게도 인수인계서가 필요합니다",
-      "my_channel_context": "내 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 대비 +182%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 핵심 3가지",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "N70xp_i-_ec",
+      "source": "I Made My Own Open World Game Trailer with AI Video Editor",
+      "my_channel_context": "내 7일 평균 51.8K회 · 지속률 33.1% / 경쟁사 대비 -12%"
     },
     {
-      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 핵심 3가지",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "xQMp0lufvgU",
-      "source": "클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다",
-      "my_channel_context": "내 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 대비 +182%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "7O5CUCSWOug",
+      "source": "[AI 뉴스] 열흘 만에 개같이 부활한 젠슨 황 ㅋㅋ (클로드 아티팩트, GPT-6.2, Character.AI 파산, 그록 소송, 스페이스X 우주 데이터센터)",
+      "my_channel_context": "내 7일 평균 51.8K회 · 지속률 33.1% / 경쟁사 대비 -12%"
     },
     {
-      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
+      "title": "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "uYB6eNOtIXk",
-      "source": "3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지",
-      "my_channel_context": "내 7일 평균 50.7K회 · 지속률 32.1% / 경쟁사 대비 +182%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "bUlmvP1ojFI",
+      "source": "엔비디아 작은 로봇들, 어떤 학습이 필요할까?",
+      "my_channel_context": "내 7일 평균 51.8K회 · 지속률 33.1% / 경쟁사 대비 -12%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "Claude",
+      "label": "ChatGPT",
       "count": 4,
-      "avg_view_count": 1254,
-      "avg_engagement_rate": 0.021987446589683386,
-      "avg_like_count": 10,
-      "avg_comment_count": 11,
+      "avg_view_count": 1669,
+      "avg_engagement_rate": 0.013846831206805655,
+      "avg_like_count": 26,
+      "avg_comment_count": 9,
       "source_titles": [
-        "클로드에게도 인수인계서가 필요합니다",
-        "클로드 모델 네 개한테 같은 매출 정리를 시켰더니, 제일 싼 하이쿠만 틀렸습니다",
-        "3D 방 배치도 — 방 치수 한 줄에 17분, 새 침대가 들어가는 배치 13가지"
+        "I Made My Own Open World Game Trailer with AI Video Editor",
+        "[AI 뉴스] 열흘 만에 개같이 부활한 젠슨 황 ㅋㅋ (클로드 아티팩트, GPT-6.2, Character.AI 파산, 그록 소송, 스페이스X 우주 데이터센터)",
+        "엔비디아 작은 로봇들, 어떤 학습이 필요할까?"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/xf1lOoHBfuY/hqdefault.jpg",
-      "representative_video_id": "xf1lOoHBfuY",
-      "representative_title": "클로드에게도 인수인계서가 필요합니다"
+      "thumbnail_url": "https://i.ytimg.com/vi/N70xp_i-_ec/hqdefault.jpg",
+      "representative_video_id": "N70xp_i-_ec",
+      "representative_title": "I Made My Own Open World Game Trailer with AI Video Editor"
+    },
+    {
+      "label": "Claude",
+      "count": 2,
+      "avg_view_count": 3418,
+      "avg_engagement_rate": 0.02581008946695737,
+      "avg_like_count": 85,
+      "avg_comment_count": 42,
+      "source_titles": [
+        "셋업 플러그인 — 클로드 코드가 내 폴더를 51초 만에 읽고 자동화 7개를 골라 줍니다",
+        "클로드 코드한테 대충 그린 게임 그림을 줬더니, 3분 25초 만에 플레이됩니다"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/FNGsRndatL0/hqdefault.jpg",
+      "representative_video_id": "FNGsRndatL0",
+      "representative_title": "셋업 플러그인 — 클로드 코드가 내 폴더를 51초 만에 읽고 자동화 7개를 골라 줍니다"
+    },
+    {
+      "label": "스마트홈",
+      "count": 1,
+      "avg_view_count": 652207,
+      "avg_engagement_rate": 0.004835887992615842,
+      "avg_like_count": 2759,
+      "avg_comment_count": 395,
+      "source_titles": [
+        "미국은 순식간에 품절됐다고? 한국에선 못 사는 애플 홈뷰 사봤습니다;;"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xz6vkrd1bcQ/hqdefault.jpg",
+      "representative_video_id": "xz6vkrd1bcQ",
+      "representative_title": "미국은 순식간에 품절됐다고? 한국에선 못 사는 애플 홈뷰 사봤습니다;;"
+    },
+    {
+      "label": "서울로",
+      "count": 1,
+      "avg_view_count": 39515,
+      "avg_engagement_rate": 0.007541439959509047,
+      "avg_like_count": 282,
+      "avg_comment_count": 16,
+      "source_titles": [
+        "서울로 가는 택배가 굳이 경기도를 들렸다 오는 이유"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fKEz84Vu2vk/hqdefault.jpg",
+      "representative_video_id": "fKEz84Vu2vk",
+      "representative_title": "서울로 가는 택배가 굳이 경기도를 들렸다 오는 이유"
+    },
+    {
+      "label": "IT뉴스",
+      "count": 1,
+      "avg_view_count": 33643,
+      "avg_engagement_rate": 0.009600808489135927,
+      "avg_like_count": 321,
+      "avg_comment_count": 2,
+      "source_titles": [
+        "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/huYs2GbAZmQ/hqdefault.jpg",
+      "representative_video_id": "huYs2GbAZmQ",
+      "representative_title": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등"
     },
     {
       "label": "agents",
       "count": 1,
-      "avg_view_count": 118686,
-      "avg_engagement_rate": 0.007085924203360127,
-      "avg_like_count": 710,
-      "avg_comment_count": 131,
+      "avg_view_count": 10770,
+      "avg_engagement_rate": 0.009749303621169917,
+      "avg_like_count": 100,
+      "avg_comment_count": 5,
       "source_titles": [
-        "2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다"
+        "압도적 오픈소스 최강자? 엔비디아가 공짜로 풀어버린 AI 도구들.. ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/OXqKfzam4E4/hqdefault.jpg",
-      "representative_video_id": "OXqKfzam4E4",
-      "representative_title": "2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다"
+      "thumbnail_url": "https://i.ytimg.com/vi/piiOCHzQ63Y/hqdefault.jpg",
+      "representative_video_id": "piiOCHzQ63Y",
+      "representative_title": "압도적 오픈소스 최강자? 엔비디아가 공짜로 풀어버린 AI 도구들.. ㄷㄷ"
     },
     {
-      "label": "코딩",
+      "label": "개발",
       "count": 1,
-      "avg_view_count": 17251,
-      "avg_engagement_rate": 0.03425888354298302,
-      "avg_like_count": 575,
-      "avg_comment_count": 16,
+      "avg_view_count": 9769,
+      "avg_engagement_rate": 0.0072678882178319176,
+      "avg_like_count": 67,
+      "avg_comment_count": 4,
       "source_titles": [
-        "Is your job safe from AI? (New Anthropic report)"
+        "AI 개발 속도를 늦춰야 한다고?"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/i69jEhIt_YM/hqdefault.jpg",
-      "representative_video_id": "i69jEhIt_YM",
-      "representative_title": "Is your job safe from AI? (New Anthropic report)"
+      "thumbnail_url": "https://i.ytimg.com/vi/IXqXlaa3ofA/hqdefault.jpg",
+      "representative_video_id": "IXqXlaa3ofA",
+      "representative_title": "AI 개발 속도를 늦춰야 한다고?"
     },
     {
-      "label": "AI안경",
+      "label": "What",
       "count": 1,
-      "avg_view_count": 11603,
-      "avg_engagement_rate": 0.0036197535120227526,
-      "avg_like_count": 36,
-      "avg_comment_count": 6,
+      "avg_view_count": 4913,
+      "avg_engagement_rate": 0.06696519438225117,
+      "avg_like_count": 322,
+      "avg_comment_count": 7,
       "source_titles": [
-        "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다"
+        "What would you do with these AI scenarios?"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Y7h47GlJ-OY/hqdefault.jpg",
-      "representative_video_id": "Y7h47GlJ-OY",
-      "representative_title": "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다"
-    },
-    {
-      "label": "Arc",
-      "count": 1,
-      "avg_view_count": 6640,
-      "avg_engagement_rate": 0.037198795180722895,
-      "avg_like_count": 221,
-      "avg_comment_count": 26,
-      "source_titles": [
-        "They're Making Robot Bees Now?"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/gUlFwEG_lD0/hqdefault.jpg",
-      "representative_video_id": "gUlFwEG_lD0",
-      "representative_title": "They're Making Robot Bees Now?"
-    },
-    {
-      "label": "AI영상",
-      "count": 1,
-      "avg_view_count": 2853,
-      "avg_engagement_rate": 0.008061689449702068,
-      "avg_like_count": 22,
-      "avg_comment_count": 1,
-      "source_titles": [
-        "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/0jI-5p23DG8/hqdefault.jpg",
-      "representative_video_id": "0jI-5p23DG8",
-      "representative_title": "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/My0E1AfhMk4/hqdefault.jpg",
+      "representative_video_id": "My0E1AfhMk4",
+      "representative_title": "What would you do with these AI scenarios?"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "OXqKfzam4E4",
-      "channel_name": "안될공학 - IT 테크 신기술",
-      "title": "2027년 낸드 공급과잉 현실화? NVIDIA CMX 본격 출하 분석과 중국 수요 저하 분석낸드 부족은 끝난 걸까? | 2027년 공급과잉 전망, 진짜 원인은 따로 있다",
-      "thumbnail_url": "https://i.ytimg.com/vi/OXqKfzam4E4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=OXqKfzam4E4",
-      "published_at": "2026-11-28T04:38:48Z",
-      "view_count": 118686,
-      "like_count": 710,
-      "comment_count": 131,
-      "engagement_rate": 0.007085924203360127,
-      "topic_cluster": "agents",
-      "summary": "2027년 낸드플래시 시장은 공정 전환에 따른 비트 공급 증가와 중국발 공급 확대 영향으로 공급과잉이 예상됩니다. 다만 AI 에이전트와 컨텍스트 메모리 기술이 새로…",
-      "comment_signal": "커진 시장만큼 생산량도 커져서 가격이 떨어지면 좋겠네요. 지금 너무 비싸서 뭔가 사기가 망서리게 됩니다.",
-      "hook_type": "솔직 검증"
-    },
-    {
-      "video_id": "i69jEhIt_YM",
-      "channel_name": "Dan Martell",
-      "title": "Is your job safe from AI? (New Anthropic report)",
-      "thumbnail_url": "https://i.ytimg.com/vi/i69jEhIt_YM/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=i69jEhIt_YM",
-      "published_at": "2026-11-28T15:03:49Z",
-      "view_count": 17251,
-      "like_count": 575,
-      "comment_count": 16,
-      "engagement_rate": 0.03425888354298302,
-      "topic_cluster": "코딩",
-      "summary": "앤트로픽의 최신 보고서를 통해 AI 기술 발전이 노동 시장과 직업의 안정성에 미치는 영향과 직무 대체 가능성에 대해 분석했습니다.",
-      "comment_signal": "LOL. thank for rephrasing what others already said. Great content.",
+      "video_id": "xz6vkrd1bcQ",
+      "channel_name": "ITSub잇섭",
+      "title": "미국은 순식간에 품절됐다고? 한국에선 못 사는 애플 홈뷰 사봤습니다;;",
+      "thumbnail_url": "https://i.ytimg.com/vi/xz6vkrd1bcQ/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=xz6vkrd1bcQ",
+      "published_at": "2026-11-29T11:00:12Z",
+      "view_count": 652207,
+      "like_count": 2759,
+      "comment_count": 395,
+      "engagement_rate": 0.004835887992615842,
+      "topic_cluster": "스마트홈",
+      "summary": "미국에서 품절 대란을 일으킨 애플 홈뷰의 디자인, 스펙, 스피커 성능 등을 언박싱을 통해 살펴본다.",
+      "comment_signal": "하수 : 영어 공부함 중수 : ai 써서 번역함 족고수 : 영어 잘하는 아내한테 동시 통역시킴",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "Y7h47GlJ-OY",
+      "video_id": "fKEz84Vu2vk",
       "channel_name": "조코딩 JoCoding",
-      "title": "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다",
-      "thumbnail_url": "https://i.ytimg.com/vi/Y7h47GlJ-OY/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=Y7h47GlJ-OY",
-      "published_at": "2026-11-28T13:15:33Z",
-      "view_count": 11603,
-      "like_count": 36,
-      "comment_count": 6,
-      "engagement_rate": 0.0036197535120227526,
-      "topic_cluster": "AI안경",
-      "summary": "AI 안경 'Even Realities G2'와 반지 'R1'을 활용하여 연애 시뮬레이션 게임을 플레이하며 AI의 조언이 연애 기술 향상에 도움이 되는지 실험했습니…",
-      "comment_signal": "ai 안경쓰고 ai가 제안하는대로 아바타 소개팅 해보죠 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "hook_type": "실험"
+      "title": "서울로 가는 택배가 굳이 경기도를 들렸다 오는 이유",
+      "thumbnail_url": "https://i.ytimg.com/vi/fKEz84Vu2vk/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=fKEz84Vu2vk",
+      "published_at": "2026-11-29T05:00:01Z",
+      "view_count": 39515,
+      "like_count": 282,
+      "comment_count": 16,
+      "engagement_rate": 0.007541439959509047,
+      "topic_cluster": "서울로",
+      "summary": "택배 물류 시스템의 효율성을 위해 중앙 허브 터미널을 경유하는 과정에서 발생하는 비효율처럼 보이는 경로의 원인을 분석한다.",
+      "comment_signal": "뭐야 신박한 채널인줄알았는데 조코딩 이라니 ㅋㅋㅋ",
+      "hook_type": "문제 해결"
     },
     {
-      "video_id": "gUlFwEG_lD0",
-      "channel_name": "Matt Wolfe",
-      "title": "They're Making Robot Bees Now?",
-      "thumbnail_url": "https://i.ytimg.com/vi/gUlFwEG_lD0/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=gUlFwEG_lD0",
-      "published_at": "2026-11-28T06:28:30Z",
-      "view_count": 6640,
-      "like_count": 221,
-      "comment_count": 26,
-      "engagement_rate": 0.037198795180722895,
-      "topic_cluster": "Arc",
-      "summary": "MIT가 개발한 곤충 크기의 마이크로 로봇은 자체 칩과 센서를 탑재하여 외부 카메라 도움 없이도 독립적인 비행과 안정적인 제어가 가능합니다. 이는 초소형 자율 비행…",
-      "comment_signal": "Robot bees? Black mirror here we come.",
-      "hook_type": "긴급성"
+      "video_id": "huYs2GbAZmQ",
+      "channel_name": "조코딩 JoCoding",
+      "title": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
+      "thumbnail_url": "https://i.ytimg.com/vi/huYs2GbAZmQ/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=huYs2GbAZmQ",
+      "published_at": "2026-11-29T11:02:31Z",
+      "view_count": 33643,
+      "like_count": 321,
+      "comment_count": 2,
+      "engagement_rate": 0.009600808489135927,
+      "topic_cluster": "IT뉴스",
+      "summary": "암호 체계 위협, 오픈AI 투자자 전망, 앤트로픽의 연구 방식 등 최신 IT 업계 이슈와 수능 폐지 논의를 다룬다.",
+      "comment_signal": "인맥간 무료 거래 시스템으로 전환해야지. 뭐. 화폐가 없어지니까.",
+      "hook_type": "문제 해결"
     },
     {
-      "video_id": "0jI-5p23DG8",
+      "video_id": "piiOCHzQ63Y",
       "channel_name": "성공지식백과",
-      "title": "AI영상 크레딧 아까웠던 분들 필수시청.. 시댄스 2.5 턱밑까지 따라온 6.4배 싼 MAGI-2.. ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/0jI-5p23DG8/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=0jI-5p23DG8",
-      "published_at": "2026-11-28T07:11:26Z",
-      "view_count": 2853,
-      "like_count": 22,
-      "comment_count": 1,
-      "engagement_rate": 0.008061689449702068,
-      "topic_cluster": "AI영상",
-      "summary": "영상 생성 모델인 MAGI-2는 기존 시댄스 2.5 대비 6.4배 저렴한 비용으로 유사한 고품질 결과물을 생성하며 힉스필드 모델 순위 2위를 기록했습니다. 레퍼런스…",
-      "comment_signal": "🐋 시댄스 2.5보다 6.4배 싼 신모델 MAGI-2로 외계 고래 드라마 만들기, 힉스필드 블랙프라이데이 할인 중 👉 https://higgsfield.ai/s/magi-…",
+      "title": "압도적 오픈소스 최강자? 엔비디아가 공짜로 풀어버린 AI 도구들.. ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/piiOCHzQ63Y/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=piiOCHzQ63Y",
+      "published_at": "2026-11-29T21:21:34Z",
+      "view_count": 10770,
+      "like_count": 100,
+      "comment_count": 5,
+      "engagement_rate": 0.009749303621169917,
+      "topic_cluster": "agents",
+      "summary": "엔비디아의 오픈소스 AI 도구들을 소개하며 비용 효율적인 스위치야드 모델 조합, 스킬스펙터를 통한 보안 검사, 오픈쉘을 이용한 에이전트 제어 방법을 설명한다.",
+      "comment_signal": "오홍홍 5099이 있어야 쓰는군뇽ㅋㅋㅋ",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "IXqXlaa3ofA",
+      "channel_name": "알린 ALINN",
+      "title": "AI 개발 속도를 늦춰야 한다고?",
+      "thumbnail_url": "https://i.ytimg.com/vi/IXqXlaa3ofA/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=IXqXlaa3ofA",
+      "published_at": "2026-11-29T05:09:11Z",
+      "view_count": 9769,
+      "like_count": 67,
+      "comment_count": 4,
+      "engagement_rate": 0.0072678882178319176,
+      "topic_cluster": "개발",
+      "summary": "AI 기술의 급격한 발전 속도에 대한 사회적 우려와 개발 속도 조절론에 관해 논한다.",
+      "comment_signal": "인류의 멸망을 받아들여~!!! 그럼 편해져~!!! ㅎㅎㅎㅎ",
       "hook_type": "문제 해결"
     }
   ]
