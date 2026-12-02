@@ -1,28 +1,28 @@
 {
-  "digest_date": "2026-12-01",
-  "generated_at": "2026-12-01T11:43:06+00:00",
-  "summary": "최근 24시간 영상 18개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 'AI가 AI를 만들면 벌어지는 무시무시한 미래'는 조회수 71.6K, 참여율 1.2%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 55.1K회 · 지속률 33.5% / 경쟁사 평균 15.4K회 (격차 +257%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/01\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 50.1K뷰 · 참여율 0.8%\n   AI뉴스 - 암호 체계 무너진다, 오픈AI 초천재의 예측, Opus 5.6, 앤트로픽 타사 연구 방해 논란, MAGI-2, 수능 전형 폐지…\n   ↳ RSA 암호 해독 위협과 오픈AI·앤트로픽 관련 논란 등 최신 AI 산업 소식을 다룬다. 로봇 학습 기술의 발전과 수능 전형 폐지 등 기술적 변화가 가져온 사회적 이슈들을 종합적으로 요약했다.\n   https://youtu.be/4XtYClZfiG8\n\n2. AI 핵심 · [Matt Wolfe] 29.6K뷰 · 참여율 3.3%\n   3D Printing in OPEN SPACE?!\n   ↳ 3D 프린팅 기술과 AI가 결합하여 개방된 공간에서 활용되는 최신 사례와 관련 뉴스들을 공유한다.\n   https://youtu.be/7URsZ4F9BNs\n\n3. AI 핵심 · [Futurepedia] 18.1K뷰 · 참여율 1.7%\n   These 8 New Features Completely Change How You Use Claude\n   ↳ Claude의 아티팩트(Artifacts) 기능에 추가된 8가지 내장 도구를 소개한다. 문서, 프레젠테이션, 시트, 화이트보드 등 기존 업무 소프트웨어를 대체하는 각 도구의 활용법을 설명한다.\n   https://youtu.be/FYlWuZApV8s\n\n4. AI 핵심 · [조코딩 JoCoding] 16.3K뷰 · 참여율 1.7%\n   오픈 AI 출신 초천재가 말하는 AI시대 투자 방법\n   ↳ 오픈AI 출신 투자자가 분석하는 AI 시대의 핵심 투자 전략과 시장 전망을 다룬다.\n   https://youtu.be/ZaBxpnn3ioI\n\n5. AI 핵심 · [조코딩 JoCoding] 7.4K뷰 · 참여율 1.2%\n   🚨 AI가 공개키 암호화를 뚫어냈다??\n   ↳ AI가 암호 체계를 위협할 수 있다는 우려를 바탕으로 RSA 공개키 암호화 방식에 대한 보안적 기술 이슈를 분석한다.\n   https://youtu.be/xfiJxM1-CgY\n\n6. AI 핵심 · [조코딩 JoCoding] 6.7K뷰 · 참여율 1.2%\n   다른 연구를 의도적으로 방해하는 클로드??\n   ↳ AI 모델 앤트로픽의 클로드가 타사 연구를 방해한다는 논란을 다루며 이와 관련된 의혹과 비판적인 시각을 살펴본다.\n   https://youtu.be/aF3-CQwC3Es\n\n7. AI 핵심 · [MattVidPro] 4.8K뷰 · 참여율 2.5%\n   I Had AI Agents Build a Game in 2 Days. Here's Exactly How\n   ↳ AI 에이전트를 활용해 2일 만에 게임을 개발한 실험 과정을 공유한다. 작업 효율을 높이는 Foreman 스킬 활용법과 단계적인 프롬프트 전략, 테스트 피드백 반영 과정을 상세히 설명한다.\n   https://youtu.be/s7PLMG_CKX8\n\n8. AI 핵심 · [성공지식백과] 4.4K뷰 · 참여율 1.8%\n   AI 영상 최대 약점 해결! 목소리 일관성 끝판왕 신모델 Seed Audio 1.5 미쳤습니다.. ㄷㄷ\n   ↳ 드리미나(Dreamina)의 Seed Audio 1.5 모델을 사용하여 기존 AI 영상의 어색한 대사 목소리만 교체하는 방법을 시연한다. 오디오 분리 기술을 통해 배경음과 캐릭터 목소리를 분리하고, 입 모양에 맞춰…\n   https://youtu.be/VFRhpZhgRgk\n\n9. AI 핵심 · [AI Samson] 3.1K뷰 · 참여율 4.9%\n   AI Is Changing FAST (25 Wild New Breakthroughs)\n   ↳ 3분 AI 영상 제작, Krea Motion, 로봇 기술 등 25가지 최신 AI 기술적 혁신과 변화를 다룬다.\n   https://youtu.be/UQe3EIXe22U\n\n10. AI 핵심 · [빌더 조쉬 Builder Josh] 1.3K뷰 · 참여율 2.5%\n   어드바이저 설정 — 오퍼스 조언을 붙였더니 같은 일 비용 1.5배, 시간은 두 배 넘게\n   ↳ Claude Code의 어드바이저 설정을 활용한 업무 효율과 비용을 분석한다. 오퍼스 모델의 조언을 사용할 경우 소넷 단독 사용 대비 비용은 1.5배, 시간은 2배 이상 소요되므로 효율적인 활용법이 필요하다는 결론…\n   https://youtu.be/74Qhy7K7TSM\n\n📈 스마트대디 어제 실적\n조회수 71.1K (↑29% vs 7일 평균) | 구독 +336\n시청 지속률 33.3% | 평균 시청 2분 41초\n경쟁사 평균 15.4K회 대비 내 7일 평균 +257%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 18,
-  "total_recent_video_count": 27,
+  "digest_date": "2026-12-03",
+  "generated_at": "2026-12-02T18:08:49+00:00",
+  "summary": "최근 24시간 영상 19개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ'는 조회수 40.7K, 참여율 1.0%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 평균 6.8K회 (격차 +838%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/03\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 40.7K뷰 · 참여율 1.0%\n   이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ\n   ↳ 클로드(Claude)가 자체 데스크탑 애플리케이션을 새롭게 출시하여 사용자들의 작업 편의성을 높였습니다.\n   https://youtu.be/KSnCwFe1MYw\n\n2. AI 핵심 · [조코딩 JoCoding] 35.3K뷰 · 참여율 1.2%\n   시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장\n   ↳ 기존의 영상 생성 모델인 시댄스(SVD)를 능가하는 성능을 갖춘 새로운 오픈소스 영상 생성 모델이 등장했습니다.\n   https://youtu.be/0BGtaIfgQxg\n\n3. AI 핵심 · [성공지식백과] 26.0K뷰 · 참여율 0.8%\n   갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ\n   ↳ 아마존이 공개한 오픈 웨이트 코딩 모델 '에르고(Ergo)'는 뛰어난 벤치마크 성능과 저렴한 가격을 강점으로 내세우며 클로드 및 GPT-6 아스트라와 경쟁합니다.\n   https://youtu.be/oO7MO1Yf8FM\n\n4. AI 핵심 · [조코딩 JoCoding] 4.7K뷰 · 참여율 1.0%\n   인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ\n   ↳ 인간의 성대 구조를 정밀하게 모사하여 자연스러운 음성을 합성하는 새로운 오픈소스 프로젝트가 공개되었습니다.\n   https://youtu.be/kww1-YtjwBY\n\n5. AI 핵심 · [빌더 조쉬 Builder Josh] 3.4K뷰 · 참여율 2.8%\n   코덱스 플러그인 — 클로드 코드에 깔았더니 정산 코드 실수 3개를 50초 만에 다 찾음\n   ↳ 클로드 코드(Claude Code)에 오픈AI의 코덱스 플러그인을 결합하여 매출 정산 코드 내 오류를 50초 만에 정확히 찾아내는 과정을 실험했습니다.\n   https://youtu.be/e1nxjrwR4Fs\n\n6. AI 핵심 · [성공지식백과] 2.4K뷰 · 참여율 0.9%\n   광고 촬영 외주 주지 마세요.. 대본 몇 줄이면 AI 외국인 모델이 알아서 찍어줍니다.. ㄷㄷ\n   ↳ VEED의 AI 아바타를 활용하면 별도의 촬영이나 모델 섭외 없이 대본 입력만으로 고품질의 외국어 제품 광고 영상을 제작할 수 있습니다.\n   https://youtu.be/xFADE9ha0Y4\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 2.3K뷰 · 참여율 3.6%\n   클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로\n   ↳ 클로드 코드에 디자인 전용 스킬들을 추가한 결과, 웹 페이지 구성 시 이모지 사용이 줄고 실제 사진 활용도가 높아지며 디자인 품질이 개선됨을 확인했습니다.\n   https://youtu.be/g2ZqHy2gmgQ\n\n8. AI 핵심 · [빌더 조쉬 Builder Josh] 1.6K뷰 · 참여율 1.7%\n   클로드 코드 버릴 습관 3가지 — 공식 문서대로 재 보니 서브에이전트는 비용 2배 넘게\n   ↳ 클로드 코드 사용 시 불필요한 프롬프트를 줄이고 효율적인 명령어를 활용하는 것이 비용 절감과 작업 결과 개선에 훨씬 효과적임을 입증했습니다.\n   https://youtu.be/oKzMuT2y3iI\n\n9. AI 핵심 · [The AI Advantage] 1.3K뷰 · 참여율 2.2%\n   Claude Got a Job Running a Vending Machine\n   ↳ AI 도구를 활용해 자판기 운영과 같은 실무 효율을 높이는 구체적인 사례를 소개합니다.\n   https://youtu.be/BSbIEt6G5cg\n\n10. AI 핵심 · [The AI Advantage] 943뷰 · 참여율 1.6%\n   Albania Gave AI a Seat in Government\n   ↳ 알바니아 정부가 행정 시스템에 AI를 도입하여 국가 운영 효율화에 나섰습니다.\n   https://youtu.be/tdFyY3w9ELI\n\n📈 스마트대디 어제 실적\n조회수 55.8K (↓13% vs 7일 평균) | 구독 +225\n시청 지속률 31.0% | 평균 시청 2분 35초\n경쟁사 평균 6.8K회 대비 내 7일 평균 +838%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 19,
+  "total_recent_video_count": 30,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 15418.0,
-  "average_engagement_rate": 0.020994539643989573,
-  "average_like_count": 246.0,
-  "average_comment_count": 25.0,
-  "best_video_id": "sjHe-KFZDTQ",
+  "average_view_count": 6836.0,
+  "average_engagement_rate": 0.024810942595908124,
+  "average_like_count": 84.0,
+  "average_comment_count": 9.0,
+  "best_video_id": "KSnCwFe1MYw",
   "best_topic": "Claude",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 5.0K, 평균 참여율 2.6%입니다.",
-    "최고 실적 영상은 'AI가 AI를 만들면 벌어지는 무시무시한 미래'이며 문제 해결 훅과 뉴스 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 6회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 1.3K, 평균 참여율 4.2%입니다.",
+    "최고 실적 영상은 '이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ'이며 문제 해결 훅과 빌드 데모 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 5회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
     "주제: Claude",
     "훅: 문제 해결",
-    "포맷: 뉴스 분석",
-    "기준 채널: 월텍남 - 월스트리트 테크남"
+    "포맷: 빌드 데모",
+    "기준 채널: 조코딩 JoCoding"
   ],
   "title_suggestions": [
     "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
@@ -36,9 +36,9 @@
       "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
       "thumbnail_copy": "Claude 바로 해결",
       "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "FYlWuZApV8s",
-      "source": "These 8 New Features Completely Change How You Use Claude",
-      "my_channel_context": "내 7일 평균 55.1K회 · 지속률 33.5% / 경쟁사 대비 +257%"
+      "source_video_id": "g2ZqHy2gmgQ",
+      "source": "클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로",
+      "my_channel_context": "내 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 대비 +838%"
     },
     {
       "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
@@ -46,220 +46,216 @@
       "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
       "thumbnail_copy": "Claude 바로 해결",
       "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "74Qhy7K7TSM",
-      "source": "어드바이저 설정 — 오퍼스 조언을 붙였더니 같은 일 비용 1.5배, 시간은 두 배 넘게",
-      "my_channel_context": "내 7일 평균 55.1K회 · 지속률 33.5% / 경쟁사 대비 +257%"
+      "source_video_id": "oKzMuT2y3iI",
+      "source": "클로드 코드 버릴 습관 3가지 — 공식 문서대로 재 보니 서브에이전트는 비용 2배 넘게",
+      "my_channel_context": "내 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 대비 +838%"
     },
     {
       "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
       "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 핵심 3가지",
+      "thumbnail_copy": "Claude 바로 해결",
       "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "iYgel7sZ6k0",
-      "source": "앤트로픽 공식 플러그인 4개 — 깔고 돌려 보니 지난 7일 토큰 42억 개, 97.7%가 캐시",
-      "my_channel_context": "내 7일 평균 55.1K회 · 지속률 33.5% / 경쟁사 대비 +257%"
+      "source_video_id": "BSbIEt6G5cg",
+      "source": "Claude Got a Job Running a Vending Machine",
+      "my_channel_context": "내 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 대비 +838%"
     }
   ],
   "topic_clusters": [
     {
       "label": "Claude",
       "count": 4,
-      "avg_view_count": 5006,
-      "avg_engagement_rate": 0.026199127830508373,
-      "avg_like_count": 81,
-      "avg_comment_count": 10,
+      "avg_view_count": 1287,
+      "avg_engagement_rate": 0.04229318389381106,
+      "avg_like_count": 23,
+      "avg_comment_count": 12,
       "source_titles": [
-        "These 8 New Features Completely Change How You Use Claude",
-        "어드바이저 설정 — 오퍼스 조언을 붙였더니 같은 일 비용 1.5배, 시간은 두 배 넘게",
-        "앤트로픽 공식 플러그인 4개 — 깔고 돌려 보니 지난 7일 토큰 42억 개, 97.7%가 캐시"
+        "클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로",
+        "클로드 코드 버릴 습관 3가지 — 공식 문서대로 재 보니 서브에이전트는 비용 2배 넘게",
+        "Claude Got a Job Running a Vending Machine"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/FYlWuZApV8s/hqdefault.jpg",
-      "representative_video_id": "FYlWuZApV8s",
-      "representative_title": "These 8 New Features Completely Change How You Use Claude"
+      "thumbnail_url": "https://i.ytimg.com/vi/g2ZqHy2gmgQ/hqdefault.jpg",
+      "representative_video_id": "g2ZqHy2gmgQ",
+      "representative_title": "클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로"
     },
     {
-      "label": "AI가",
-      "count": 2,
-      "avg_view_count": 39480,
-      "avg_engagement_rate": 0.012464542764495042,
-      "avg_like_count": 435,
-      "avg_comment_count": 56,
-      "source_titles": [
-        "AI가 AI를 만들면 벌어지는 무시무시한 미래",
-        "🚨 AI가 공개키 암호화를 뚫어냈다??"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/sjHe-KFZDTQ/hqdefault.jpg",
-      "representative_video_id": "sjHe-KFZDTQ",
-      "representative_title": "AI가 AI를 만들면 벌어지는 무시무시한 미래"
-    },
-    {
-      "label": "코딩",
-      "count": 2,
-      "avg_view_count": 20756,
-      "avg_engagement_rate": 0.0460769222941822,
-      "avg_like_count": 786,
-      "avg_comment_count": 51,
-      "source_titles": [
-        "3D Printing in OPEN SPACE?!",
-        "How long can you keep up with me on AI?"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/7URsZ4F9BNs/hqdefault.jpg",
-      "representative_video_id": "7URsZ4F9BNs",
-      "representative_title": "3D Printing in OPEN SPACE?!"
-    },
-    {
-      "label": "ChatGPT",
-      "count": 2,
-      "avg_view_count": 1621,
-      "avg_engagement_rate": 0.028542829643888355,
-      "avg_like_count": 72,
-      "avg_comment_count": 5,
-      "source_titles": [
-        "AI Is Changing FAST (25 Wild New Breakthroughs)",
-        "300원짜리 소재는 미련 없이 끕니다"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/UQe3EIXe22U/hqdefault.jpg",
-      "representative_video_id": "UQe3EIXe22U",
-      "representative_title": "AI Is Changing FAST (25 Wild New Breakthroughs)"
-    },
-    {
-      "label": "반도체",
-      "count": 2,
-      "avg_view_count": 318,
-      "avg_engagement_rate": 0.00205761316872428,
-      "avg_like_count": 1,
-      "avg_comment_count": 0,
-      "source_titles": [
-        "잘 깨지는 유리판에 구멍을 뚫어 AI 칩 받침판으로 쓰는 이유",
-        "게임기 칩이 고장 난 칸을 품은 채 팔리는 이유"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ylFeRpPwu7I/hqdefault.jpg",
-      "representative_video_id": "ylFeRpPwu7I",
-      "representative_title": "잘 깨지는 유리판에 구멍을 뚫어 AI 칩 받침판으로 쓰는 이유"
-    },
-    {
-      "label": "Arc",
+      "label": "이제",
       "count": 1,
-      "avg_view_count": 50727,
-      "avg_engagement_rate": 0.015061012872829065,
-      "avg_like_count": 704,
-      "avg_comment_count": 60,
+      "avg_view_count": 40693,
+      "avg_engagement_rate": 0.009927997444277886,
+      "avg_like_count": 385,
+      "avg_comment_count": 19,
       "source_titles": [
-        "앤트로픽 \"AI개발 멈추자\"에도 15%급등 ㄷㄷ..."
+        "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/a6-S0GJdKFQ/hqdefault.jpg",
-      "representative_video_id": "a6-S0GJdKFQ",
-      "representative_title": "앤트로픽 \"AI개발 멈추자\"에도 15%급등 ㄷㄷ..."
+      "thumbnail_url": "https://i.ytimg.com/vi/KSnCwFe1MYw/hqdefault.jpg",
+      "representative_video_id": "KSnCwFe1MYw",
+      "representative_title": "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ"
+    },
+    {
+      "label": "시댄스를",
+      "count": 1,
+      "avg_view_count": 35256,
+      "avg_engagement_rate": 0.01177104606308146,
+      "avg_like_count": 402,
+      "avg_comment_count": 13,
+      "source_titles": [
+        "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0BGtaIfgQxg/hqdefault.jpg",
+      "representative_video_id": "0BGtaIfgQxg",
+      "representative_title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장"
+    },
+    {
+      "label": "agents",
+      "count": 1,
+      "avg_view_count": 26028,
+      "avg_engagement_rate": 0.008337175349623482,
+      "avg_like_count": 199,
+      "avg_comment_count": 18,
+      "source_titles": [
+        "갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oO7MO1Yf8FM/hqdefault.jpg",
+      "representative_video_id": "oO7MO1Yf8FM",
+      "representative_title": "갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ"
+    },
+    {
+      "label": "엔비디아가",
+      "count": 1,
+      "avg_view_count": 4892,
+      "avg_engagement_rate": 0.011651676206050695,
+      "avg_like_count": 56,
+      "avg_comment_count": 1,
+      "source_titles": [
+        "엔비디아가 물건도 받기 전에 삼성전기에 돈을 내는 이유"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/XyzJFJm1KcA/hqdefault.jpg",
+      "representative_video_id": "XyzJFJm1KcA",
+      "representative_title": "엔비디아가 물건도 받기 전에 삼성전기에 돈을 내는 이유"
+    },
+    {
+      "label": "인간의",
+      "count": 1,
+      "avg_view_count": 4734,
+      "avg_engagement_rate": 0.010139416983523447,
+      "avg_like_count": 46,
+      "avg_comment_count": 2,
+      "source_titles": [
+        "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kww1-YtjwBY/hqdefault.jpg",
+      "representative_video_id": "kww1-YtjwBY",
+      "representative_title": "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ"
     },
     {
       "label": "OpenAI",
       "count": 1,
-      "avg_view_count": 50106,
-      "avg_engagement_rate": 0.007683710533668622,
-      "avg_like_count": 328,
-      "avg_comment_count": 57,
+      "avg_view_count": 3413,
+      "avg_engagement_rate": 0.02754175212423088,
+      "avg_like_count": 47,
+      "avg_comment_count": 47,
       "source_titles": [
-        "AI뉴스 - 암호 체계 무너진다, 오픈AI 초천재의 예측, Opus 5.6, 앤트로픽 타사 연구 방해 논란, MAGI-2, 수능 전형 폐지 등"
+        "코덱스 플러그인 — 클로드 코드에 깔았더니 정산 코드 실수 3개를 50초 만에 다 찾음"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/4XtYClZfiG8/hqdefault.jpg",
-      "representative_video_id": "4XtYClZfiG8",
-      "representative_title": "AI뉴스 - 암호 체계 무너진다, 오픈AI 초천재의 예측, Opus 5.6, 앤트로픽 타사 연구 방해 논란, MAGI-2, 수능 전형 폐지 등"
+      "thumbnail_url": "https://i.ytimg.com/vi/e1nxjrwR4Fs/hqdefault.jpg",
+      "representative_video_id": "e1nxjrwR4Fs",
+      "representative_title": "코덱스 플러그인 — 클로드 코드에 깔았더니 정산 코드 실수 3개를 50초 만에 다 찾음"
     },
     {
-      "label": "오픈",
+      "label": "Grok",
       "count": 1,
-      "avg_view_count": 16346,
-      "avg_engagement_rate": 0.017129572984216322,
-      "avg_like_count": 235,
-      "avg_comment_count": 45,
+      "avg_view_count": 3217,
+      "avg_engagement_rate": 0.08890270438296549,
+      "avg_like_count": 282,
+      "avg_comment_count": 4,
       "source_titles": [
-        "오픈 AI 출신 초천재가 말하는 AI시대 투자 방법"
+        "You NEED to set these Grok Bots up"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ZaBxpnn3ioI/hqdefault.jpg",
-      "representative_video_id": "ZaBxpnn3ioI",
-      "representative_title": "오픈 AI 출신 초천재가 말하는 AI시대 투자 방법"
+      "thumbnail_url": "https://i.ytimg.com/vi/zBjv4LE_XwI/hqdefault.jpg",
+      "representative_video_id": "zBjv4LE_XwI",
+      "representative_title": "You NEED to set these Grok Bots up"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "sjHe-KFZDTQ",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "AI가 AI를 만들면 벌어지는 무시무시한 미래",
-      "thumbnail_url": "https://i.ytimg.com/vi/sjHe-KFZDTQ/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=sjHe-KFZDTQ",
-      "published_at": "2026-12-01T01:18:13Z",
-      "view_count": 71589,
-      "like_count": 790,
-      "comment_count": 101,
-      "engagement_rate": 0.012446046180279093,
-      "topic_cluster": "AI가",
-      "summary": "AI가 스스로 더 고도화된 AI를 생성하는 과정이 가져올 미래의 영향력과 잠재적 위험을 분석한다.",
-      "comment_signal": "인생 오래 살다보니 앤트로픽 같은 자들이 제일 위험하더군요. 무기는 위험하니까 올바르게 쓸 수 있는 자신들만 가져야 한다는 전형적인 선민의식과 오만이 가득한 집단 같아요.",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "a6-S0GJdKFQ",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "앤트로픽 \"AI개발 멈추자\"에도 15%급등 ㄷㄷ...",
-      "thumbnail_url": "https://i.ytimg.com/vi/a6-S0GJdKFQ/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=a6-S0GJdKFQ",
-      "published_at": "2026-11-30T22:20:43Z",
-      "view_count": 50727,
-      "like_count": 704,
-      "comment_count": 60,
-      "engagement_rate": 0.015061012872829065,
-      "topic_cluster": "Arc",
-      "summary": "앤트로픽이 AI 개발 중단 주장에 직면했음에도 주가가 급등한 배경과 시장 반응을 분석한다.",
-      "comment_signal": "쓸데없는 걱정 구글 걱정 …..",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "4XtYClZfiG8",
+      "video_id": "KSnCwFe1MYw",
       "channel_name": "조코딩 JoCoding",
-      "title": "AI뉴스 - 암호 체계 무너진다, 오픈AI 초천재의 예측, Opus 5.6, 앤트로픽 타사 연구 방해 논란, MAGI-2, 수능 전형 폐지 등",
-      "thumbnail_url": "https://i.ytimg.com/vi/4XtYClZfiG8/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=4XtYClZfiG8",
-      "published_at": "2026-11-30T14:16:18Z",
-      "view_count": 50106,
-      "like_count": 328,
-      "comment_count": 57,
-      "engagement_rate": 0.007683710533668622,
-      "topic_cluster": "OpenAI",
-      "summary": "RSA 암호 해독 위협과 오픈AI·앤트로픽 관련 논란 등 최신 AI 산업 소식을 다룬다. 로봇 학습 기술의 발전과 수능 전형 폐지 등 기술적 변화가 가져온 사회적…",
-      "comment_signal": "(속보) 일론 머스크도 여러 사람들로부터 프론티어 AI 연구소가 2048비트 RSA 암호화를 해독했을 가능성이 있다는 소식을 들었다고 밝혔습니다.",
+      "title": "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/KSnCwFe1MYw/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=KSnCwFe1MYw",
+      "published_at": "2026-12-02T06:00:23Z",
+      "view_count": 40693,
+      "like_count": 385,
+      "comment_count": 19,
+      "engagement_rate": 0.009927997444277886,
+      "topic_cluster": "이제",
+      "summary": "클로드(Claude)가 자체 데스크탑 애플리케이션을 새롭게 출시하여 사용자들의 작업 편의성을 높였습니다.",
+      "comment_signal": "일렉트론..?",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "7URsZ4F9BNs",
-      "channel_name": "Matt Wolfe",
-      "title": "3D Printing in OPEN SPACE?!",
-      "thumbnail_url": "https://i.ytimg.com/vi/7URsZ4F9BNs/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=7URsZ4F9BNs",
-      "published_at": "2026-11-30T16:02:33Z",
-      "view_count": 29601,
-      "like_count": 901,
-      "comment_count": 65,
-      "engagement_rate": 0.03263403263403263,
-      "topic_cluster": "코딩",
-      "summary": "3D 프린팅 기술과 AI가 결합하여 개방된 공간에서 활용되는 최신 사례와 관련 뉴스들을 공유한다.",
-      "comment_signal": "Ink for that thing gonna be EXPENSIVE",
+      "video_id": "0BGtaIfgQxg",
+      "channel_name": "조코딩 JoCoding",
+      "title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장",
+      "thumbnail_url": "https://i.ytimg.com/vi/0BGtaIfgQxg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=0BGtaIfgQxg",
+      "published_at": "2026-12-02T09:00:34Z",
+      "view_count": 35256,
+      "like_count": 402,
+      "comment_count": 13,
+      "engagement_rate": 0.01177104606308146,
+      "topic_cluster": "시댄스를",
+      "summary": "기존의 영상 생성 모델인 시댄스(SVD)를 능가하는 성능을 갖춘 새로운 오픈소스 영상 생성 모델이 등장했습니다.",
+      "comment_signal": "유튜브에 마기가 들어찬다",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "FYlWuZApV8s",
-      "channel_name": "Futurepedia",
-      "title": "These 8 New Features Completely Change How You Use Claude",
-      "thumbnail_url": "https://i.ytimg.com/vi/FYlWuZApV8s/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=FYlWuZApV8s",
-      "published_at": "2026-11-30T16:10:54Z",
-      "view_count": 18128,
-      "like_count": 294,
-      "comment_count": 16,
-      "engagement_rate": 0.01710061782877317,
-      "topic_cluster": "Claude",
-      "summary": "Claude의 아티팩트(Artifacts) 기능에 추가된 8가지 내장 도구를 소개한다. 문서, 프레젠테이션, 시트, 화이트보드 등 기존 업무 소프트웨어를 대체하는…",
-      "comment_signal": "caught this right near the top of claude code, way cleaner than most vids up there",
+      "video_id": "oO7MO1Yf8FM",
+      "channel_name": "성공지식백과",
+      "title": "갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/oO7MO1Yf8FM/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=oO7MO1Yf8FM",
+      "published_at": "2026-12-02T03:30:08Z",
+      "view_count": 26028,
+      "like_count": 199,
+      "comment_count": 18,
+      "engagement_rate": 0.008337175349623482,
+      "topic_cluster": "agents",
+      "summary": "아마존이 공개한 오픈 웨이트 코딩 모델 '에르고(Ergo)'는 뛰어난 벤치마크 성능과 저렴한 가격을 강점으로 내세우며 클로드 및 GPT-6 아스트라와 경쟁합니다.",
+      "comment_signal": "그림의 떡 vram 626gb 5090이라도 Ram이 700gb~1tb필요 받는것만 무료 붙여서 쓰면 유료 그렇다고 뛰어난 것도 아님 아쉬움 ㅋ",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "XyzJFJm1KcA",
+      "channel_name": "월텍남 - 월스트리트 테크남",
+      "title": "엔비디아가 물건도 받기 전에 삼성전기에 돈을 내는 이유",
+      "thumbnail_url": "https://i.ytimg.com/vi/XyzJFJm1KcA/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=XyzJFJm1KcA",
+      "published_at": "2026-12-01T23:44:18Z",
+      "view_count": 4892,
+      "like_count": 56,
+      "comment_count": 1,
+      "engagement_rate": 0.011651676206050695,
+      "topic_cluster": "엔비디아가",
+      "summary": "엔비디아가 삼성전기에 기판값을 미리 냈다 저는 AI 칩 병목이 칩 공장보다 그 밑 기판 공장에서 먼저 보인다고 봅니다.",
+      "comment_signal": "엔비디아 너네가 만들지 독자기술로",
+      "hook_type": "수익"
+    },
+    {
+      "video_id": "kww1-YtjwBY",
+      "channel_name": "조코딩 JoCoding",
+      "title": "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/kww1-YtjwBY/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=kww1-YtjwBY",
+      "published_at": "2026-12-02T10:00:08Z",
+      "view_count": 4734,
+      "like_count": 46,
+      "comment_count": 2,
+      "engagement_rate": 0.010139416983523447,
+      "topic_cluster": "인간의",
+      "summary": "인간의 성대 구조를 정밀하게 모사하여 자연스러운 음성을 합성하는 새로운 오픈소스 프로젝트가 공개되었습니다.",
+      "comment_signal": "음 ... 쉰 한개를 하나도 틀리지 않았습니다. 이게맞나?",
       "hook_type": "문제 해결"
     }
   ]
