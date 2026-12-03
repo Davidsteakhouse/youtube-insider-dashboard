@@ -1,261 +1,263 @@
 {
-  "digest_date": "2026-12-03",
-  "generated_at": "2026-12-02T18:08:49+00:00",
-  "summary": "최근 24시간 영상 19개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ'는 조회수 40.7K, 참여율 1.0%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 평균 6.8K회 (격차 +838%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/03\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 40.7K뷰 · 참여율 1.0%\n   이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ\n   ↳ 클로드(Claude)가 자체 데스크탑 애플리케이션을 새롭게 출시하여 사용자들의 작업 편의성을 높였습니다.\n   https://youtu.be/KSnCwFe1MYw\n\n2. AI 핵심 · [조코딩 JoCoding] 35.3K뷰 · 참여율 1.2%\n   시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장\n   ↳ 기존의 영상 생성 모델인 시댄스(SVD)를 능가하는 성능을 갖춘 새로운 오픈소스 영상 생성 모델이 등장했습니다.\n   https://youtu.be/0BGtaIfgQxg\n\n3. AI 핵심 · [성공지식백과] 26.0K뷰 · 참여율 0.8%\n   갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ\n   ↳ 아마존이 공개한 오픈 웨이트 코딩 모델 '에르고(Ergo)'는 뛰어난 벤치마크 성능과 저렴한 가격을 강점으로 내세우며 클로드 및 GPT-6 아스트라와 경쟁합니다.\n   https://youtu.be/oO7MO1Yf8FM\n\n4. AI 핵심 · [조코딩 JoCoding] 4.7K뷰 · 참여율 1.0%\n   인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ\n   ↳ 인간의 성대 구조를 정밀하게 모사하여 자연스러운 음성을 합성하는 새로운 오픈소스 프로젝트가 공개되었습니다.\n   https://youtu.be/kww1-YtjwBY\n\n5. AI 핵심 · [빌더 조쉬 Builder Josh] 3.4K뷰 · 참여율 2.8%\n   코덱스 플러그인 — 클로드 코드에 깔았더니 정산 코드 실수 3개를 50초 만에 다 찾음\n   ↳ 클로드 코드(Claude Code)에 오픈AI의 코덱스 플러그인을 결합하여 매출 정산 코드 내 오류를 50초 만에 정확히 찾아내는 과정을 실험했습니다.\n   https://youtu.be/e1nxjrwR4Fs\n\n6. AI 핵심 · [성공지식백과] 2.4K뷰 · 참여율 0.9%\n   광고 촬영 외주 주지 마세요.. 대본 몇 줄이면 AI 외국인 모델이 알아서 찍어줍니다.. ㄷㄷ\n   ↳ VEED의 AI 아바타를 활용하면 별도의 촬영이나 모델 섭외 없이 대본 입력만으로 고품질의 외국어 제품 광고 영상을 제작할 수 있습니다.\n   https://youtu.be/xFADE9ha0Y4\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 2.3K뷰 · 참여율 3.6%\n   클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로\n   ↳ 클로드 코드에 디자인 전용 스킬들을 추가한 결과, 웹 페이지 구성 시 이모지 사용이 줄고 실제 사진 활용도가 높아지며 디자인 품질이 개선됨을 확인했습니다.\n   https://youtu.be/g2ZqHy2gmgQ\n\n8. AI 핵심 · [빌더 조쉬 Builder Josh] 1.6K뷰 · 참여율 1.7%\n   클로드 코드 버릴 습관 3가지 — 공식 문서대로 재 보니 서브에이전트는 비용 2배 넘게\n   ↳ 클로드 코드 사용 시 불필요한 프롬프트를 줄이고 효율적인 명령어를 활용하는 것이 비용 절감과 작업 결과 개선에 훨씬 효과적임을 입증했습니다.\n   https://youtu.be/oKzMuT2y3iI\n\n9. AI 핵심 · [The AI Advantage] 1.3K뷰 · 참여율 2.2%\n   Claude Got a Job Running a Vending Machine\n   ↳ AI 도구를 활용해 자판기 운영과 같은 실무 효율을 높이는 구체적인 사례를 소개합니다.\n   https://youtu.be/BSbIEt6G5cg\n\n10. AI 핵심 · [The AI Advantage] 943뷰 · 참여율 1.6%\n   Albania Gave AI a Seat in Government\n   ↳ 알바니아 정부가 행정 시스템에 AI를 도입하여 국가 운영 효율화에 나섰습니다.\n   https://youtu.be/tdFyY3w9ELI\n\n📈 스마트대디 어제 실적\n조회수 55.8K (↓13% vs 7일 평균) | 구독 +225\n시청 지속률 31.0% | 평균 시청 2분 35초\n경쟁사 평균 6.8K회 대비 내 7일 평균 +838%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 19,
-  "total_recent_video_count": 30,
+  "digest_date": "2026-12-04",
+  "generated_at": "2026-12-03T22:06:23+00:00",
+  "summary": "최근 24시간 영상 18개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 '저.. 버튜버 데뷔 가능할까요? 성별도 바꿔주는 AI 음성 변조 마이크ㅋㅋㅋ | 요청리뷰'는 조회수 217.3K, 참여율 0.8%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'ChatGPT' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 51.6K회 · 지속률 31.9% / 경쟁사 평균 19.4K회 (격차 +167%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/04\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 41.4K뷰 · 참여율 0.9%\n   현실판 리얼스틸이 가능해진 세상 ㄷㄷ\n   ↳ 현실 세계에서 로봇 기술이 리얼스틸처럼 고도화되는 최신 동향과 휴머노이드 로봇의 발전 가능성을 다룬다.\n   https://youtu.be/gaTZfZZblxI\n\n2. AI 핵심 · [조코딩 JoCoding] 28.8K뷰 · 참여율 1.0%\n   복잡한 장비 없이도 로봇을 학습시키는 방법 등장\n   ↳ 복잡한 외부 장비 없이도 효율적으로 로봇을 학습시킬 수 있는 새로운 AI 기술과 그 방식에 대해 설명한다.\n   https://youtu.be/XysPgNlNkms\n\n3. AI 핵심 · [MattVidPro] 13.8K뷰 · 참여율 3.7%\n   Gemini 4 Live’s Realtime Video Understanding Is Genuinely Wild\n   ↳ Gemini 4 Live의 실시간 비디오 이해 능력을 API와 앱을 통해 직접 테스트하며 실제 활용 사례와 비용을 분석했다.\n   https://youtu.be/IMpOxKCx0zo\n\n4. AI 핵심 · [성공지식백과] 9.7K뷰 · 참여율 1.4%\n   중국 최대기업 알리바바가 작정하고 만든 AI.. Accio Work 미쳤습니다.. ㄷㄷ\n   ↳ 알리바바의 AI 에이전트 'Accio Work'를 활용해 상품 소싱부터 상세 페이지 제작, 광고 영상 생성 및 손익 계산까지 수행하는 이커머스 자동화 과정을 보여준다.\n   https://youtu.be/SljRDv2Coro\n\n5. AI 핵심 · [조코딩 JoCoding] 6.0K뷰 · 참여율 1.2%\n   👀 역사에 이름을 남길 수 있는 마지막 기회!!!!\n   ↳ AI 기술의 발전 과정에서 역사적 변화를 체감할 수 있는 중요한 기술적 난제 해결과 기회에 대해 논한다.\n   https://youtu.be/tLJNTdxo04k\n\n6. AI 핵심 · [빌더 조쉬 Builder Josh] 3.5K뷰 · 참여율 3.0%\n   옵시디언 LLM 위키 — 클로드 코드에 대본 30개 줬더니 문서 78개·링크 1,154개\n   ↳ 분산된 대본들을 '클로드 코드'와 '옵시디언'을 활용해 13분 만에 체계적인 위키 문서와 지식 지도로 구축하는 방법을 소개한다.\n   https://youtu.be/juBeo2bMOCc\n\n7. AI 핵심 · [Matt Wolfe] 2.5K뷰 · 참여율 5.4%\n   These Headphones Can Hear Your Silent Thoughts\n   ↳ 사용자의 미세한 신호나 생각을 감지할 수 있는 차세대 헤드폰 기술 등 AI 분야의 최신 뉴스와 혁신을 다룬다.\n   https://youtu.be/XLluTk3LyKY\n\n8. AI 핵심 · [빌더 조쉬 Builder Josh] 2.4K뷰 · 참여율 2.2%\n   깃허브 인기 클로드 스킬 3개 — 깔기 전·후 같은 부탁, 2개만 달라지고 비용은 6.6배\n   ↳ 깃허브의 인기 클로드 스킬 3종을 적용 전후로 비교 분석한 결과, 작업 순서가 명확한 스킬일수록 소요 시간과 비용 변화가 크게 나타났다.\n   https://youtu.be/pGMmQX0UEdA\n\n9. AI 핵심 · [The AI Automators] 2.1K뷰 · 참여율 3.0%\n   I Built a Fully Local JARVIS That Runs My Software Factory (Here's How)\n   ↳ 개인 PC에서 로컬로 구동되는 음성 비서 Jarvis를 구축하여 3D 모델링 생성 및 소프트웨어 팩토리 제어를 수행하는 기술적 파이프라인과 하드웨어 구성을 설명한다.\n   https://youtu.be/tpFbTmpC4X4\n\n10. AI 핵심 · [알린 ALINN] 1.7K뷰 · 참여율 1.4%\n   AI 영상 시장 파괴자 등장 ㄷㄷ Seedance보다 무려 6배 넘게 저렴한 힉스필드 MAGI-2\n   ↳ 힉스필드 MAGI-2를 활용해 제품 로고, 이미지, 내레이션, 광고 영상까지 제작하는 방법을 소개하며 기존 AI 영상 도구 대비 뛰어난 비용 효율성을 강조한다.\n   https://youtu.be/64pxLQqAyHk\n\n📈 스마트대디 어제 실적\n조회수 37.9K (↓27% vs 7일 평균) | 구독 +145\n시청 지속률 32.5% | 평균 시청 2분 44초\n경쟁사 평균 19.4K회 대비 내 7일 평균 +167%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 18,
+  "total_recent_video_count": 23,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 6836.0,
-  "average_engagement_rate": 0.024810942595908124,
-  "average_like_count": 84.0,
-  "average_comment_count": 9.0,
-  "best_video_id": "KSnCwFe1MYw",
-  "best_topic": "Claude",
+  "average_view_count": 19359.0,
+  "average_engagement_rate": 0.028936298956763917,
+  "average_like_count": 201.0,
+  "average_comment_count": 40.0,
+  "best_video_id": "I-w1dnivanY",
+  "best_topic": "ChatGPT",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 1.3K, 평균 참여율 4.2%입니다.",
-    "최고 실적 영상은 '이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ'이며 문제 해결 훅과 빌드 데모 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 5회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'ChatGPT'이며 3개 영상, 평균 조회수 3.6K, 평균 참여율 5.6%입니다.",
+    "최고 실적 영상은 '저.. 버튜버 데뷔 가능할까요? 성별도 바꿔주는 AI 음성 변조 마이크ㅋㅋㅋ | 요청리뷰'이며 문제 해결 훅과 뉴스 분석 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Notion 4회, ChatGPT 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Claude",
+    "주제: ChatGPT",
     "훅: 문제 해결",
-    "포맷: 빌드 데모",
-    "기준 채널: 조코딩 JoCoding"
+    "포맷: 뉴스 분석",
+    "기준 채널: ITSub잇섭"
   ],
   "title_suggestions": [
-    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
+    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
   ],
   "recommendations": [
     {
-      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "g2ZqHy2gmgQ",
-      "source": "클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로",
-      "my_channel_context": "내 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 대비 +838%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "I2ZZGSctU7U",
+      "source": "End of the year AI Tools ranked",
+      "my_channel_context": "내 7일 평균 51.6K회 · 지속률 31.9% / 경쟁사 대비 +167%"
     },
     {
-      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "oKzMuT2y3iI",
-      "source": "클로드 코드 버릴 습관 3가지 — 공식 문서대로 재 보니 서브에이전트는 비용 2배 넘게",
-      "my_channel_context": "내 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 대비 +838%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "UOJOvFRXkeE",
+      "source": "Should you keep these tasks or delegate them?",
+      "my_channel_context": "내 7일 평균 51.6K회 · 지속률 31.9% / 경쟁사 대비 +167%"
     },
     {
-      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
+      "title": "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "BSbIEt6G5cg",
-      "source": "Claude Got a Job Running a Vending Machine",
-      "my_channel_context": "내 7일 평균 64.1K회 · 지속률 33.1% / 경쟁사 대비 +838%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "ZVJw5jqi8pQ",
+      "source": "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested",
+      "my_channel_context": "내 7일 평균 51.6K회 · 지속률 31.9% / 경쟁사 대비 +167%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "Claude",
-      "count": 4,
-      "avg_view_count": 1287,
-      "avg_engagement_rate": 0.04229318389381106,
-      "avg_like_count": 23,
-      "avg_comment_count": 12,
+      "label": "ChatGPT",
+      "count": 3,
+      "avg_view_count": 3558,
+      "avg_engagement_rate": 0.05612259844191794,
+      "avg_like_count": 222,
+      "avg_comment_count": 14,
       "source_titles": [
-        "클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로",
-        "클로드 코드 버릴 습관 3가지 — 공식 문서대로 재 보니 서브에이전트는 비용 2배 넘게",
-        "Claude Got a Job Running a Vending Machine"
+        "End of the year AI Tools ranked",
+        "Should you keep these tasks or delegate them?",
+        "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/g2ZqHy2gmgQ/hqdefault.jpg",
-      "representative_video_id": "g2ZqHy2gmgQ",
-      "representative_title": "클로드 코드 디자인 스킬 3개 — 깔았더니 이모지·기호 25개가 0개로"
-    },
-    {
-      "label": "이제",
-      "count": 1,
-      "avg_view_count": 40693,
-      "avg_engagement_rate": 0.009927997444277886,
-      "avg_like_count": 385,
-      "avg_comment_count": 19,
-      "source_titles": [
-        "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/KSnCwFe1MYw/hqdefault.jpg",
-      "representative_video_id": "KSnCwFe1MYw",
-      "representative_title": "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ"
-    },
-    {
-      "label": "시댄스를",
-      "count": 1,
-      "avg_view_count": 35256,
-      "avg_engagement_rate": 0.01177104606308146,
-      "avg_like_count": 402,
-      "avg_comment_count": 13,
-      "source_titles": [
-        "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/0BGtaIfgQxg/hqdefault.jpg",
-      "representative_video_id": "0BGtaIfgQxg",
-      "representative_title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장"
+      "thumbnail_url": "https://i.ytimg.com/vi/I2ZZGSctU7U/hqdefault.jpg",
+      "representative_video_id": "I2ZZGSctU7U",
+      "representative_title": "End of the year AI Tools ranked"
     },
     {
       "label": "agents",
-      "count": 1,
-      "avg_view_count": 26028,
-      "avg_engagement_rate": 0.008337175349623482,
-      "avg_like_count": 199,
-      "avg_comment_count": 18,
+      "count": 2,
+      "avg_view_count": 5865,
+      "avg_engagement_rate": 0.02184191662401863,
+      "avg_like_count": 88,
+      "avg_comment_count": 8,
       "source_titles": [
-        "갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ"
+        "중국 최대기업 알리바바가 작정하고 만든 AI.. Accio Work 미쳤습니다.. ㄷㄷ",
+        "I Built a Fully Local JARVIS That Runs My Software Factory (Here's How)"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/oO7MO1Yf8FM/hqdefault.jpg",
-      "representative_video_id": "oO7MO1Yf8FM",
-      "representative_title": "갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/SljRDv2Coro/hqdefault.jpg",
+      "representative_video_id": "SljRDv2Coro",
+      "representative_title": "중국 최대기업 알리바바가 작정하고 만든 AI.. Accio Work 미쳤습니다.. ㄷㄷ"
     },
     {
-      "label": "엔비디아가",
-      "count": 1,
-      "avg_view_count": 4892,
-      "avg_engagement_rate": 0.011651676206050695,
-      "avg_like_count": 56,
-      "avg_comment_count": 1,
+      "label": "Notion",
+      "count": 2,
+      "avg_view_count": 2575,
+      "avg_engagement_rate": 0.0201480524716346,
+      "avg_like_count": 34,
+      "avg_comment_count": 27,
       "source_titles": [
-        "엔비디아가 물건도 받기 전에 삼성전기에 돈을 내는 이유"
+        "옵시디언 LLM 위키 — 클로드 코드에 대본 30개 줬더니 문서 78개·링크 1,154개",
+        "RTK — 클로드 코드에 깔았더니 명령 결과는 90% 줄고, 비용은 그대로였습니다"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/XyzJFJm1KcA/hqdefault.jpg",
-      "representative_video_id": "XyzJFJm1KcA",
-      "representative_title": "엔비디아가 물건도 받기 전에 삼성전기에 돈을 내는 이유"
+      "thumbnail_url": "https://i.ytimg.com/vi/juBeo2bMOCc/hqdefault.jpg",
+      "representative_video_id": "juBeo2bMOCc",
+      "representative_title": "옵시디언 LLM 위키 — 클로드 코드에 대본 30개 줬더니 문서 78개·링크 1,154개"
     },
     {
-      "label": "인간의",
+      "label": "저..",
       "count": 1,
-      "avg_view_count": 4734,
-      "avg_engagement_rate": 0.010139416983523447,
-      "avg_like_count": 46,
+      "avg_view_count": 217259,
+      "avg_engagement_rate": 0.008202191853962322,
+      "avg_like_count": 1361,
+      "avg_comment_count": 421,
+      "source_titles": [
+        "저.. 버튜버 데뷔 가능할까요? 성별도 바꿔주는 AI 음성 변조 마이크ㅋㅋㅋ | 요청리뷰"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I-w1dnivanY/hqdefault.jpg",
+      "representative_video_id": "I-w1dnivanY",
+      "representative_title": "저.. 버튜버 데뷔 가능할까요? 성별도 바꿔주는 AI 음성 변조 마이크ㅋㅋㅋ | 요청리뷰"
+    },
+    {
+      "label": "휴머노이드로봇",
+      "count": 1,
+      "avg_view_count": 41423,
+      "avg_engagement_rate": 0.00866668276078507,
+      "avg_like_count": 321,
+      "avg_comment_count": 38,
+      "source_titles": [
+        "현실판 리얼스틸이 가능해진 세상 ㄷㄷ"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gaTZfZZblxI/hqdefault.jpg",
+      "representative_video_id": "gaTZfZZblxI",
+      "representative_title": "현실판 리얼스틸이 가능해진 세상 ㄷㄷ"
+    },
+    {
+      "label": "복잡한",
+      "count": 1,
+      "avg_view_count": 28771,
+      "avg_engagement_rate": 0.010357651802161898,
+      "avg_like_count": 284,
+      "avg_comment_count": 14,
+      "source_titles": [
+        "복잡한 장비 없이도 로봇을 학습시키는 방법 등장"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/XysPgNlNkms/hqdefault.jpg",
+      "representative_video_id": "XysPgNlNkms",
+      "representative_title": "복잡한 장비 없이도 로봇을 학습시키는 방법 등장"
+    },
+    {
+      "label": "Gemini",
+      "count": 1,
+      "avg_view_count": 13784,
+      "avg_engagement_rate": 0.03685432385374347,
+      "avg_like_count": 436,
+      "avg_comment_count": 72,
+      "source_titles": [
+        "Gemini 4 Live’s Realtime Video Understanding Is Genuinely Wild"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IMpOxKCx0zo/hqdefault.jpg",
+      "representative_video_id": "IMpOxKCx0zo",
+      "representative_title": "Gemini 4 Live’s Realtime Video Understanding Is Genuinely Wild"
+    },
+    {
+      "label": "역사에",
+      "count": 1,
+      "avg_view_count": 6004,
+      "avg_engagement_rate": 0.011825449700199867,
+      "avg_like_count": 69,
       "avg_comment_count": 2,
       "source_titles": [
-        "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ"
+        "👀 역사에 이름을 남길 수 있는 마지막 기회!!!!"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/kww1-YtjwBY/hqdefault.jpg",
-      "representative_video_id": "kww1-YtjwBY",
-      "representative_title": "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ"
-    },
-    {
-      "label": "OpenAI",
-      "count": 1,
-      "avg_view_count": 3413,
-      "avg_engagement_rate": 0.02754175212423088,
-      "avg_like_count": 47,
-      "avg_comment_count": 47,
-      "source_titles": [
-        "코덱스 플러그인 — 클로드 코드에 깔았더니 정산 코드 실수 3개를 50초 만에 다 찾음"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/e1nxjrwR4Fs/hqdefault.jpg",
-      "representative_video_id": "e1nxjrwR4Fs",
-      "representative_title": "코덱스 플러그인 — 클로드 코드에 깔았더니 정산 코드 실수 3개를 50초 만에 다 찾음"
-    },
-    {
-      "label": "Grok",
-      "count": 1,
-      "avg_view_count": 3217,
-      "avg_engagement_rate": 0.08890270438296549,
-      "avg_like_count": 282,
-      "avg_comment_count": 4,
-      "source_titles": [
-        "You NEED to set these Grok Bots up"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/zBjv4LE_XwI/hqdefault.jpg",
-      "representative_video_id": "zBjv4LE_XwI",
-      "representative_title": "You NEED to set these Grok Bots up"
+      "thumbnail_url": "https://i.ytimg.com/vi/tLJNTdxo04k/hqdefault.jpg",
+      "representative_video_id": "tLJNTdxo04k",
+      "representative_title": "👀 역사에 이름을 남길 수 있는 마지막 기회!!!!"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "KSnCwFe1MYw",
-      "channel_name": "조코딩 JoCoding",
-      "title": "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/KSnCwFe1MYw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=KSnCwFe1MYw",
-      "published_at": "2026-12-02T06:00:23Z",
-      "view_count": 40693,
-      "like_count": 385,
-      "comment_count": 19,
-      "engagement_rate": 0.009927997444277886,
-      "topic_cluster": "이제",
-      "summary": "클로드(Claude)가 자체 데스크탑 애플리케이션을 새롭게 출시하여 사용자들의 작업 편의성을 높였습니다.",
-      "comment_signal": "일렉트론..?",
+      "video_id": "I-w1dnivanY",
+      "channel_name": "ITSub잇섭",
+      "title": "저.. 버튜버 데뷔 가능할까요? 성별도 바꿔주는 AI 음성 변조 마이크ㅋㅋㅋ | 요청리뷰",
+      "thumbnail_url": "https://i.ytimg.com/vi/I-w1dnivanY/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=I-w1dnivanY",
+      "published_at": "2026-12-03T11:00:03Z",
+      "view_count": 217259,
+      "like_count": 1361,
+      "comment_count": 421,
+      "engagement_rate": 0.008202191853962322,
+      "topic_cluster": "저..",
+      "summary": "마오노 DM40 Pro 마이크를 리뷰하며 전용 소프트웨어의 AI 음성 변조 기능을 통해 실시간으로 목소리를 변경하는 테스트를 진행했다.",
+      "comment_signal": "0:13 역대급 음지 버튜버ㄷㄷ...",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "0BGtaIfgQxg",
+      "video_id": "gaTZfZZblxI",
       "channel_name": "조코딩 JoCoding",
-      "title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장",
-      "thumbnail_url": "https://i.ytimg.com/vi/0BGtaIfgQxg/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=0BGtaIfgQxg",
-      "published_at": "2026-12-02T09:00:34Z",
-      "view_count": 35256,
-      "like_count": 402,
-      "comment_count": 13,
-      "engagement_rate": 0.01177104606308146,
-      "topic_cluster": "시댄스를",
-      "summary": "기존의 영상 생성 모델인 시댄스(SVD)를 능가하는 성능을 갖춘 새로운 오픈소스 영상 생성 모델이 등장했습니다.",
-      "comment_signal": "유튜브에 마기가 들어찬다",
+      "title": "현실판 리얼스틸이 가능해진 세상 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/gaTZfZZblxI/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=gaTZfZZblxI",
+      "published_at": "2026-12-03T05:00:25Z",
+      "view_count": 41423,
+      "like_count": 321,
+      "comment_count": 38,
+      "engagement_rate": 0.00866668276078507,
+      "topic_cluster": "휴머노이드로봇",
+      "summary": "현실 세계에서 로봇 기술이 리얼스틸처럼 고도화되는 최신 동향과 휴머노이드 로봇의 발전 가능성을 다룬다.",
+      "comment_signal": "오랜만에 리얼스틸 다시보고싶어졌는데 ㄷㄷ 최애영화",
+      "hook_type": "솔직 검증"
+    },
+    {
+      "video_id": "XysPgNlNkms",
+      "channel_name": "조코딩 JoCoding",
+      "title": "복잡한 장비 없이도 로봇을 학습시키는 방법 등장",
+      "thumbnail_url": "https://i.ytimg.com/vi/XysPgNlNkms/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=XysPgNlNkms",
+      "published_at": "2026-12-03T09:00:17Z",
+      "view_count": 28771,
+      "like_count": 284,
+      "comment_count": 14,
+      "engagement_rate": 0.010357651802161898,
+      "topic_cluster": "복잡한",
+      "summary": "복잡한 외부 장비 없이도 효율적으로 로봇을 학습시킬 수 있는 새로운 AI 기술과 그 방식에 대해 설명한다.",
+      "comment_signal": "메타퀘스트 같은거에 핸드트레킹 성능 좋아기젓네",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "oO7MO1Yf8FM",
+      "video_id": "IMpOxKCx0zo",
+      "channel_name": "MattVidPro",
+      "title": "Gemini 4 Live’s Realtime Video Understanding Is Genuinely Wild",
+      "thumbnail_url": "https://i.ytimg.com/vi/IMpOxKCx0zo/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=IMpOxKCx0zo",
+      "published_at": "2026-12-02T23:27:49Z",
+      "view_count": 13784,
+      "like_count": 436,
+      "comment_count": 72,
+      "engagement_rate": 0.03685432385374347,
+      "topic_cluster": "Gemini",
+      "summary": "Gemini 4 Live의 실시간 비디오 이해 능력을 API와 앱을 통해 직접 테스트하며 실제 활용 사례와 비용을 분석했다.",
+      "comment_signal": "This thing needs to be hooked up to real time video games. Let it do a Let's Play.",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "SljRDv2Coro",
       "channel_name": "성공지식백과",
-      "title": "갑자기 뭐냐.. 아마존이 공짜로 풀어버린 신모델 AI 에르고.. ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/oO7MO1Yf8FM/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=oO7MO1Yf8FM",
-      "published_at": "2026-12-02T03:30:08Z",
-      "view_count": 26028,
-      "like_count": 199,
-      "comment_count": 18,
-      "engagement_rate": 0.008337175349623482,
+      "title": "중국 최대기업 알리바바가 작정하고 만든 AI.. Accio Work 미쳤습니다.. ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/SljRDv2Coro/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=SljRDv2Coro",
+      "published_at": "2026-12-03T02:29:23Z",
+      "view_count": 9673,
+      "like_count": 121,
+      "comment_count": 10,
+      "engagement_rate": 0.013542851235397498,
       "topic_cluster": "agents",
-      "summary": "아마존이 공개한 오픈 웨이트 코딩 모델 '에르고(Ergo)'는 뛰어난 벤치마크 성능과 저렴한 가격을 강점으로 내세우며 클로드 및 GPT-6 아스트라와 경쟁합니다.",
-      "comment_signal": "그림의 떡 vram 626gb 5090이라도 Ram이 700gb~1tb필요 받는것만 무료 붙여서 쓰면 유료 그렇다고 뛰어난 것도 아님 아쉬움 ㅋ",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "XyzJFJm1KcA",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "엔비디아가 물건도 받기 전에 삼성전기에 돈을 내는 이유",
-      "thumbnail_url": "https://i.ytimg.com/vi/XyzJFJm1KcA/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=XyzJFJm1KcA",
-      "published_at": "2026-12-01T23:44:18Z",
-      "view_count": 4892,
-      "like_count": 56,
-      "comment_count": 1,
-      "engagement_rate": 0.011651676206050695,
-      "topic_cluster": "엔비디아가",
-      "summary": "엔비디아가 삼성전기에 기판값을 미리 냈다 저는 AI 칩 병목이 칩 공장보다 그 밑 기판 공장에서 먼저 보인다고 봅니다.",
-      "comment_signal": "엔비디아 너네가 만들지 독자기술로",
-      "hook_type": "수익"
-    },
-    {
-      "video_id": "kww1-YtjwBY",
-      "channel_name": "조코딩 JoCoding",
-      "title": "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/kww1-YtjwBY/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=kww1-YtjwBY",
-      "published_at": "2026-12-02T10:00:08Z",
-      "view_count": 4734,
-      "like_count": 46,
-      "comment_count": 2,
-      "engagement_rate": 0.010139416983523447,
-      "topic_cluster": "인간의",
-      "summary": "인간의 성대 구조를 정밀하게 모사하여 자연스러운 음성을 합성하는 새로운 오픈소스 프로젝트가 공개되었습니다.",
-      "comment_signal": "음 ... 쉰 한개를 하나도 틀리지 않았습니다. 이게맞나?",
+      "summary": "알리바바의 AI 에이전트 'Accio Work'를 활용해 상품 소싱부터 상세 페이지 제작, 광고 영상 생성 및 손익 계산까지 수행하는 이커머스 자동화 과정을 보여준…",
+      "comment_signal": "영상 잘봤습니다~ 결제를 어떻게 진행을 해야되나요?",
       "hook_type": "문제 해결"
     }
   ]

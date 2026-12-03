@@ -1,137 +1,147 @@
 {
-  "generated_at": "2026-12-03T03:07:39.135127+09:00",
+  "generated_at": "2026-12-04T07:04:07.177152+09:00",
   "channel_name": "스마트대디",
   "period_days": 7,
   "daily": [
     {
-      "date": "2026-11-27",
-      "views": 65515,
-      "likes": 632,
-      "comments": 40,
-      "subscribers_net": 305,
-      "watch_minutes": 87664,
-      "avg_view_duration_sec": 162.0,
-      "avg_view_percentage": 34.85
-    },
-    {
       "date": "2026-11-28",
-      "views": 71127,
-      "likes": 656,
+      "views": 70486,
+      "likes": 657,
       "comments": 48,
       "subscribers_net": 336,
-      "watch_minutes": 91117,
+      "watch_minutes": 90357,
       "avg_view_duration_sec": 161.0,
-      "avg_view_percentage": 33.34
+      "avg_view_percentage": 33.35
     },
     {
       "date": "2026-11-29",
-      "views": 55805,
+      "views": 55506,
       "likes": 400,
       "comments": 22,
       "subscribers_net": 225,
-      "watch_minutes": 61908,
+      "watch_minutes": 61646,
       "avg_view_duration_sec": 155.0,
       "avg_view_percentage": 31.03
+    },
+    {
+      "date": "2026-11-30",
+      "views": 42650,
+      "likes": 222,
+      "comments": 17,
+      "subscribers_net": 117,
+      "watch_minutes": 47478,
+      "avg_view_duration_sec": 161.0,
+      "avg_view_percentage": 30.85
+    },
+    {
+      "date": "2026-12-01",
+      "views": 37886,
+      "likes": 226,
+      "comments": 13,
+      "subscribers_net": 145,
+      "watch_minutes": 44771,
+      "avg_view_duration_sec": 164.0,
+      "avg_view_percentage": 32.46
     }
   ],
   "video_stats": [
     {
       "video_id": "kbPYYF72IgY",
-      "views": 363192,
-      "avg_view_percentage": 43.82,
+      "views": 378792,
+      "avg_view_percentage": 43.8,
       "avg_view_duration_sec": 162.0,
-      "likes": 5504,
-      "comments": 462
+      "likes": 5559,
+      "comments": 465
     },
     {
       "video_id": "HXaPZiEfXfQ",
-      "views": 362714,
-      "avg_view_percentage": 33.93,
-      "avg_view_duration_sec": 151.0,
-      "likes": 1611,
-      "comments": 116
+      "views": 316366,
+      "avg_view_percentage": 34.26,
+      "avg_view_duration_sec": 153.0,
+      "likes": 1421,
+      "comments": 108
     },
     {
       "video_id": "f9_ER2gbclA",
-      "views": 219446,
-      "avg_view_percentage": 32.81,
-      "avg_view_duration_sec": 206.0,
-      "likes": 643,
-      "comments": 78
+      "views": 225083,
+      "avg_view_percentage": 32.77,
+      "avg_view_duration_sec": 205.0,
+      "likes": 652,
+      "comments": 79
     },
     {
       "video_id": "TXIBz9SUHAM",
-      "views": 175637,
-      "avg_view_percentage": 51.9,
+      "views": 176092,
+      "avg_view_percentage": 51.86999999999999,
       "avg_view_duration_sec": 159.0,
-      "likes": 1911,
+      "likes": 1910,
       "comments": 407
     },
     {
       "video_id": "wLkh7VVBNbg",
-      "views": 140671,
-      "avg_view_percentage": 29.049999999999997,
-      "avg_view_duration_sec": 197.0,
-      "likes": 302,
-      "comments": 14
+      "views": 149927,
+      "avg_view_percentage": 28.970000000000002,
+      "avg_view_duration_sec": 196.0,
+      "likes": 307,
+      "comments": 16
     },
     {
       "video_id": "s4-n3qQ1BPQ",
-      "views": 135762,
-      "avg_view_percentage": 33.99,
+      "views": 137489,
+      "avg_view_percentage": 33.98,
       "avg_view_duration_sec": 235.0,
-      "likes": 587,
+      "likes": 595,
       "comments": 63
     },
     {
       "video_id": "uTcTrFGiJ_g",
-      "views": 90926,
-      "avg_view_percentage": 25.429999999999996,
-      "avg_view_duration_sec": 163.0,
-      "likes": 1245,
-      "comments": 30
+      "views": 91764,
+      "avg_view_percentage": 25.34,
+      "avg_view_duration_sec": 162.0,
+      "likes": 1250,
+      "comments": 31
     },
     {
       "video_id": "IQgz1x3saDQ",
-      "views": 55835,
-      "avg_view_percentage": 34.28,
-      "avg_view_duration_sec": 251.0,
-      "likes": 234,
+      "views": 57809,
+      "avg_view_percentage": 34.1,
+      "avg_view_duration_sec": 250.0,
+      "likes": 238,
       "comments": 38
     },
     {
       "video_id": "Kbf8yqauzF0",
-      "views": 46595,
-      "avg_view_percentage": 27.889999999999997,
+      "views": 48044,
+      "avg_view_percentage": 27.9,
       "avg_view_duration_sec": 178.0,
-      "likes": 195,
-      "comments": 9
+      "likes": 199,
+      "comments": 8
     },
     {
       "video_id": "SeELujGzKz8",
-      "views": 40305,
-      "avg_view_percentage": 27.940000000000005,
-      "avg_view_duration_sec": 135.0,
-      "likes": 511,
-      "comments": 51
+      "views": 45987,
+      "avg_view_percentage": 27.43,
+      "avg_view_duration_sec": 133.0,
+      "likes": 568,
+      "comments": 57
     }
   ],
   "yesterday": {
-    "date": "2026-11-29",
-    "views": 55805,
-    "likes": 400,
-    "comments": 22,
-    "subscribers_net": 225,
-    "watch_minutes": 61908,
-    "avg_view_duration_sec": 155.0,
-    "avg_view_percentage": 31.03,
-    "engagement_rate": 0.0076
+    "date": "2026-12-01",
+    "views": 37886,
+    "likes": 226,
+    "comments": 13,
+    "subscribers_net": 145,
+    "watch_minutes": 44771,
+    "avg_view_duration_sec": 164.0,
+    "avg_view_percentage": 32.46,
+    "engagement_rate": 0.0063
   },
   "avg_7d": {
-    "views": 64149.0,
-    "likes": 562.67,
-    "comments": 36.67,
-    "subscribers_net": 288.67,
-    "avg_view_percentage": 33.07
+    "views": 51632.0,
+    "likes": 376.25,
+    "comments": 25.0,
+    "subscribers_net": 205.75,
+    "avg_view_percentage": 31.92
   }
 }
