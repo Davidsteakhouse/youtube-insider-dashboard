@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:04:07.177152+09:00",
+  "generated_at": "2026-12-04T20:30:51.264833+09:00",
   "channel_name": "스마트대디",
   "period_days": 7,
   "daily": [
@@ -47,7 +47,7 @@
   "video_stats": [
     {
       "video_id": "kbPYYF72IgY",
-      "views": 378792,
+      "views": 378686,
       "avg_view_percentage": 43.8,
       "avg_view_duration_sec": 162.0,
       "likes": 5559,
@@ -55,7 +55,7 @@
     },
     {
       "video_id": "HXaPZiEfXfQ",
-      "views": 316366,
+      "views": 316335,
       "avg_view_percentage": 34.26,
       "avg_view_duration_sec": 153.0,
       "likes": 1421,
@@ -63,7 +63,7 @@
     },
     {
       "video_id": "f9_ER2gbclA",
-      "views": 225083,
+      "views": 225066,
       "avg_view_percentage": 32.77,
       "avg_view_duration_sec": 205.0,
       "likes": 652,
@@ -71,7 +71,7 @@
     },
     {
       "video_id": "TXIBz9SUHAM",
-      "views": 176092,
+      "views": 176089,
       "avg_view_percentage": 51.86999999999999,
       "avg_view_duration_sec": 159.0,
       "likes": 1910,
@@ -79,7 +79,7 @@
     },
     {
       "video_id": "wLkh7VVBNbg",
-      "views": 149927,
+      "views": 149907,
       "avg_view_percentage": 28.970000000000002,
       "avg_view_duration_sec": 196.0,
       "likes": 307,
@@ -87,7 +87,7 @@
     },
     {
       "video_id": "s4-n3qQ1BPQ",
-      "views": 137489,
+      "views": 137479,
       "avg_view_percentage": 33.98,
       "avg_view_duration_sec": 235.0,
       "likes": 595,
@@ -95,7 +95,7 @@
     },
     {
       "video_id": "uTcTrFGiJ_g",
-      "views": 91764,
+      "views": 91766,
       "avg_view_percentage": 25.34,
       "avg_view_duration_sec": 162.0,
       "likes": 1250,
@@ -103,7 +103,7 @@
     },
     {
       "video_id": "IQgz1x3saDQ",
-      "views": 57809,
+      "views": 57802,
       "avg_view_percentage": 34.1,
       "avg_view_duration_sec": 250.0,
       "likes": 238,
@@ -111,7 +111,7 @@
     },
     {
       "video_id": "Kbf8yqauzF0",
-      "views": 48044,
+      "views": 48045,
       "avg_view_percentage": 27.9,
       "avg_view_duration_sec": 178.0,
       "likes": 199,
@@ -119,7 +119,7 @@
     },
     {
       "video_id": "SeELujGzKz8",
-      "views": 45987,
+      "views": 45919,
       "avg_view_percentage": 27.43,
       "avg_view_duration_sec": 133.0,
       "likes": 568,
