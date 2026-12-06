@@ -1,251 +1,208 @@
 {
-  "digest_date": "2026-12-05",
-  "generated_at": "2026-12-05T04:15:22+00:00",
-  "summary": "최근 24시간 영상 13개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 '17년 잠든 비트코인은 왜 움직였을까… AI가 RSA를 풀 수 있다는 의심, 무엇이 확인됐고 무엇이 아직 아닌가'는 조회수 148.4K, 참여율 1.0%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'ChatGPT' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 43.4K회 · 지속률 31.7% / 경쟁사 평균 25.4K회 (격차 +71%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/05\n\n📊 총 10개 | AI 핵심 9 · 인접 AI 1 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Matt Wolfe] 53.2K뷰 · 참여율 2.0%\n   AI News: Did AI Just Break The Entire Internet?\n   ↳ 암호 보안 위협에 대한 NSA의 경고와 비트코인 급락 등 최신 AI 및 기술 뉴스를 종합적으로 정리했다. 또한 구글의 제미나이 4 라이브 모델과 필로우포트 등 새로운 AI 도구들을 테스트하고 주요 기술 기업들의 동…\n   https://youtu.be/vWbrjkqwXkQ\n\n2. AI 핵심 · [조코딩 JoCoding] 42.0K뷰 · 참여율 0.7%\n   오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ\n   ↳ 오픈소스 소프트웨어를 무분별하게 신뢰할 경우 발생할 수 있는 악성코드 감염 및 보안 취험성에 대해 경고한다.\n   https://youtu.be/yx2eWVLkq-Y\n\n3. AI 핵심 · [The AI Advantage] 23.4K뷰 · 참여율 2.1%\n   How Smart People Are Using ChatGPT Dots (5 Real Examples)\n   ↳ 챗GPT 닷(Dots) 기능을 활용해 우선순위 메일 정리, 일정 관리, 목표 추적 등 실무 효율을 높이는 5가지 구체적인 활용법을 소개한다.\n   https://youtu.be/jAz1aVwKWzM\n\n4. AI 핵심 · [조코딩 JoCoding] 15.4K뷰 · 참여율 1.0%\n   수능 전형 폐지한다는 카이스트...뭘 하려고???\n   ↳ 카이스트의 수능 전형 폐지 움직임과 이를 통해 추진하려는 창업 중심의 혁신적인 교육 방향성을 분석했다.\n   https://youtu.be/ihQkmb62jns\n\n5. AI 핵심 · [조코딩 JoCoding] 9.0K뷰 · 참여율 1.0%\n   내가 주인공인 TV 등장하나??\n   ↳ 사용자가 콘텐츠의 주인공이 될 수 있는 차세대 AI 기반 TV 기술 및 구글의 관련 서비스 도입 가능성을 다뤘다.\n   https://youtu.be/bHWPltUmOKM\n\n6. AI 핵심 · [성공지식백과] 7.5K뷰 · 참여율 0.7%\n   AI가 비트코인까지 뚫었다.. ㄷㄷ\n   ↳ 미국 정부와 주요 AI 기업들이 양자컴퓨터의 암호 해독 위험을 경고하자 비트코인이 급락한 배경을 분석하고, 향후 양자내성암호로의 전환 필요성을 설명했다.\n   https://youtu.be/GsN0ao8D10c\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 6.0K뷰 · 참여율 4.9%\n   휴머나이저·마케팅 스킬·아키파이 — 클로드가 쓴 글의 AI 티 6곳을 찾아 지워 줍니다\n   ↳ 클로드 코드(Claude Code)에 휴머나이저, 마케팅 스킬, 아키파이 등 3가지 무료 스킬을 도입하여 AI가 작성한 글의 자연스러움을 높이고 코드를 시각화하는 방법을 시연했다.\n   https://youtu.be/FIZ2G3iNacQ\n\n8. AI 핵심 · [AI 머니] 5.9K뷰 · 참여율 1.7%\n   0원으로 AI 영상 무제한 만드는 법\n   ↳ 무료 도구인 로레모션(LoreMotion)과 업스케일러(Upscaler.video)를 사용하여 비용 없이 무제한으로 고품질 AI 영상을 제작하는 프로세스를 안내한다.\n   https://youtu.be/F6vIsKB5sGg\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 2.1K뷰 · 참여율 2.6%\n   클로드 코드 예약 앱 — 큰일을 통째로 맡겼더니 11분 49초 만에 화면 3개·테스트 51개 통과\n   ↳ 클로드 코드에게 필라테스 예약 앱 개발을 일임한 결과, 11분 49초 만에 1,902줄의 코드와 51개의 자동 테스트를 통과하는 수준 높은 앱 개발 성과를 확인했다.\n   https://youtu.be/WnFyqKuMpwU\n\n10. AI 인접 · [안될공학 - IT 테크 신기술] 148.4K뷰 · 참여율 1.0%\n   17년 잠든 비트코인은 왜 움직였을까… AI가 RSA를 풀 수 있다는 의심, 무엇이 확인됐고 무엇이 아직 아닌가\n   ↳ 비트코인 지갑의 대규모 이동과 AI의 암호 해독 가능성 논란을 다루며, 앤트로픽의 격자 암호 논문과 양자컴퓨터의 실제 위협 수준을 과학적으로 검증했다.\n   https://youtu.be/ohkAUNYVUXM\n\n📈 스마트대디 어제 실적\n조회수 37.5K (↓14% vs 7일 평균) | 구독 +115\n시청 지속률 32.3% | 평균 시청 2분 50초\n경쟁사 평균 25.4K회 대비 내 7일 평균 +71%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 13,
-  "total_recent_video_count": 17,
+  "digest_date": "2026-12-06",
+  "generated_at": "2026-12-06T03:51:31+00:00",
+  "summary": "최근 24시간 영상 6개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '저의 출근길 필수템이 된 통화품질 미친 이어폰'는 조회수 157.5K, 참여율 1.2%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Claude' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 39.4K회 · 지속률 32.2% / 경쟁사 평균 30.5K회 (격차 +29%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/06\n\n📊 총 10개 | AI 핵심 4 · 인접 AI 2 · 일반 테크 보충 4\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Matt Wolfe] 7.4K뷰 · 참여율 2.6%\n   Did AI Just Break EVERYTHING??\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/MnpZBhxzFss\n\n2. AI 핵심 · [AI 머니] 3.0K뷰 · 참여율 1.4%\n   무료 AI 영상 툴 4개, 돌려 쓰면 사실상 무제한\n   ↳ Mello Studio, Infinall, ZSky AI, LoreMotion 등 4가지 무료 AI 영상 제작 도구를 교차 사용해 유료 플랜 없이 사실상 무제한으로 영상을 만드는 방법을 공유한다.\n   https://youtu.be/DMsHZmzUUzI\n\n3. AI 핵심 · [빌더 조쉬 Builder Josh] 1.1K뷰 · 참여율 3.9%\n   인스타그램 에이전트 스킬 — 릴스 아이디어 한 줄에 훅 3개를 점수 매겨 골라 줍니다\n   ↳ 클로드 코드에 '인스타그램 에이전트 스킬'을 적용하여 릴스 아이디어의 훅을 자동으로 생성하고 평가받는 과정을 비교 실험한다. 도구 사용 시 더욱 체계적인 장면 구성과 캡션 검증이 가능함을 확인했다.\n   https://youtu.be/G0VTxlv_6EY\n\n4. AI 핵심 · [빌더 조쉬 Builder Josh] 496뷰 · 참여율 3.4%\n   스펙 킷 — 같은 부탁에 질문 4개부터 묻고 테스트 48개까지, 빠지던 기능 6개를 챙겨 만듭니다\n   ↳ 개발 도구인 '스펙 킷'을 클로드 코드에 연동해 작업 전 요구사항을 상세히 질문하고 테스트하는 과정을 실험한다. 단순 작업보다 시간은 더 소요되지만 복잡한 프로젝트에서는 누락된 기능 없이 높은 완성도의 결과물을 얻…\n   https://youtu.be/RPcycw1ElGY\n\n5. AI 인접 · [주연 ZUYONI] 157.5K뷰 · 참여율 1.2%\n   저의 출근길 필수템이 된 통화품질 미친 이어폰\n   ↳ 앤커의 오픈형 이어폰 '에어로클립 2'와 커널형 '리버티 버즈 2'를 리뷰하며 상황별 착용 편의성과 뛰어난 통화 품질을 검증한다.\n   https://youtu.be/O-0NWyLwr1g\n\n6. AI 인접 · [Dan Martell] 13.6K뷰 · 참여율 5.5%\n   3 Prompts that find you money\n   ↳ AI 프롬프트 3가지를 활용하여 실제로 돈을 벌 수 있는 방법을 구체적인 사례와 함께 소개하며, 특히 수익성 높은 고객을 찾는 프롬프트의 효과를 강조합니다.\n   https://youtu.be/og7Pdm7k0YM\n\n7. 테크 보충 · [ITSub잇섭] 970.3K뷰 · 참여율 0.5%\n   4만원에 이걸 살 수 있다고요?? 요즘 유행(?) 한다는 토스 단말기 마개조하기 ㅋㅋ\n   ↳ 저렴한 중고 토스 프론트 단말기에 안드로이드 기반 OS를 설치하는 개조 과정을 다루며, 이를 통해 다양한 활용이 가능한 소형 터치 기기로 재탄생시키는 방법을 공유한다.\n   https://youtu.be/fuVU8H27f28\n\n8. 테크 보충 · [월텍남 - 월스트리트 테크남] 4.6K뷰 · 참여율 0.6%\n   테슬라가 사이버트럭 외판을 접을 때 자국을 줄이는 법\n   ↳ 테슬라 사이버트럭의 독특한 외관을 구현하기 위해 금속판을 접고 가공하는 전용 장비와 제조 공정의 특징을 살펴본다.\n   https://youtu.be/jV6bgbCm5-w\n\n9. 테크 보충 · [월텍남 - 월스트리트 테크남] 4.4K뷰 · 참여율 1.4%\n   돌 속 실리콘을 컴퓨터 칩으로 만드는 과정\n   ↳ 규소 성분이 포함된 원석에서부터 컴퓨터 칩의 핵심 재료인 웨이퍼를 정제하고 결정화하는 전체 제조 공정을 설명한다.\n   https://youtu.be/mmUvnYQSfw0\n\n10. 테크 보충 · [월텍남 - 월스트리트 테크남] 2.7K뷰 · 참여율 0.7%\n   끓는 액체 속에서도 돌아가는 서버의 냉각 방식\n   ↳ 데이터센터의 효율적인 서버 냉각을 위해 칩에 직접 액체를 접촉시키는 차세대 '액침 냉각' 기술의 원리와 특징을 다룬다.\n   https://youtu.be/glANJnmTvVw\n\n📈 스마트대디 어제 실적\n조회수 40.0K (↑1% vs 7일 평균) | 구독 +132\n시청 지속률 33.3% | 평균 시청 2분 43초\n경쟁사 평균 30.5K회 대비 내 7일 평균 +29%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 6,
+  "total_recent_video_count": 11,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 25418.0,
-  "average_engagement_rate": 0.027676566923647134,
-  "average_like_count": 331.0,
-  "average_comment_count": 47.0,
-  "best_video_id": "ohkAUNYVUXM",
-  "best_topic": "ChatGPT",
+  "average_view_count": 30512.0,
+  "average_engagement_rate": 0.0302040402174108,
+  "average_like_count": 353.0,
+  "average_comment_count": 131.0,
+  "best_video_id": "O-0NWyLwr1g",
+  "best_topic": "Claude",
   "summary_points": [
-    "가장 겹친 주제는 'ChatGPT'이며 2개 영상, 평균 조회수 14.2K, 평균 참여율 3.9%입니다.",
-    "최고 실적 영상은 '17년 잠든 비트코인은 왜 움직였을까… AI가 RSA를 풀 수 있다는 의심, 무엇이 확인됐고 무엇이 아직 아닌가'이며 문제 해결 훅과 뉴스 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 ChatGPT 3회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Claude'이며 2개 영상, 평균 조회수 783, 평균 참여율 3.7%입니다.",
+    "최고 실적 영상은 '저의 출근길 필수템이 된 통화품질 미친 이어폰'이며 문제 해결 훅과 비교 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 2회, Notion 2회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: ChatGPT",
+    "주제: Claude",
     "훅: 문제 해결",
-    "포맷: 뉴스 분석",
-    "기준 채널: 안될공학 - IT 테크 신기술"
+    "포맷: 비교",
+    "기준 채널: 주연 ZUYONI"
   ],
   "title_suggestions": [
-    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
-    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
-    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
+    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
   ],
   "recommendations": [
     {
-      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "jAz1aVwKWzM",
-      "source": "How Smart People Are Using ChatGPT Dots (5 Real Examples)",
-      "my_channel_context": "내 7일 평균 43.4K회 · 지속률 31.7% / 경쟁사 대비 +71%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "G0VTxlv_6EY",
+      "source": "인스타그램 에이전트 스킬 — 릴스 아이디어 한 줄에 훅 3개를 점수 매겨 골라 줍니다",
+      "my_channel_context": "내 7일 평균 39.4K회 · 지속률 32.2% / 경쟁사 대비 +29%"
     },
     {
-      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "_VC8gi9UBIw",
-      "source": "What Is A Man's Greatest Flex",
-      "my_channel_context": "내 7일 평균 43.4K회 · 지속률 31.7% / 경쟁사 대비 +71%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 핵심 3가지",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "RPcycw1ElGY",
+      "source": "스펙 킷 — 같은 부탁에 질문 4개부터 묻고 테스트 48개까지, 빠지던 기능 6개를 챙겨 만듭니다",
+      "my_channel_context": "내 7일 평균 39.4K회 · 지속률 32.2% / 경쟁사 대비 +29%"
     }
   ],
   "topic_clusters": [
     {
+      "label": "Claude",
+      "count": 2,
+      "avg_view_count": 783,
+      "avg_engagement_rate": 0.03676326499849261,
+      "avg_like_count": 14,
+      "avg_comment_count": 16,
+      "source_titles": [
+        "인스타그램 에이전트 스킬 — 릴스 아이디어 한 줄에 훅 3개를 점수 매겨 골라 줍니다",
+        "스펙 킷 — 같은 부탁에 질문 4개부터 묻고 테스트 48개까지, 빠지던 기능 6개를 챙겨 만듭니다"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/G0VTxlv_6EY/hqdefault.jpg",
+      "representative_video_id": "G0VTxlv_6EY",
+      "representative_title": "인스타그램 에이전트 스킬 — 릴스 아이디어 한 줄에 훅 3개를 점수 매겨 골라 줍니다"
+    },
+    {
+      "label": "저의",
+      "count": 1,
+      "avg_view_count": 157491,
+      "avg_engagement_rate": 0.011791149970474504,
+      "avg_like_count": 1116,
+      "avg_comment_count": 741,
+      "source_titles": [
+        "저의 출근길 필수템이 된 통화품질 미친 이어폰"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/O-0NWyLwr1g/hqdefault.jpg",
+      "representative_video_id": "O-0NWyLwr1g",
+      "representative_title": "저의 출근길 필수템이 된 통화품질 미친 이어폰"
+    },
+    {
       "label": "ChatGPT",
-      "count": 2,
-      "avg_view_count": 14156,
-      "avg_engagement_rate": 0.039180337985842494,
-      "avg_like_count": 368,
-      "avg_comment_count": 16,
-      "source_titles": [
-        "How Smart People Are Using ChatGPT Dots (5 Real Examples)",
-        "What Is A Man's Greatest Flex"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/jAz1aVwKWzM/hqdefault.jpg",
-      "representative_video_id": "jAz1aVwKWzM",
-      "representative_title": "How Smart People Are Using ChatGPT Dots (5 Real Examples)"
-    },
-    {
-      "label": "Notion",
-      "count": 2,
-      "avg_view_count": 4050,
-      "avg_engagement_rate": 0.037330310468261504,
-      "avg_like_count": 114,
-      "avg_comment_count": 59,
-      "source_titles": [
-        "휴머나이저·마케팅 스킬·아키파이 — 클로드가 쓴 글의 AI 티 6곳을 찾아 지워 줍니다",
-        "클로드 코드 예약 앱 — 큰일을 통째로 맡겼더니 11분 49초 만에 화면 3개·테스트 51개 통과"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/FIZ2G3iNacQ/hqdefault.jpg",
-      "representative_video_id": "FIZ2G3iNacQ",
-      "representative_title": "휴머나이저·마케팅 스킬·아키파이 — 클로드가 쓴 글의 AI 티 6곳을 찾아 지워 줍니다"
-    },
-    {
-      "label": "17년",
       "count": 1,
-      "avg_view_count": 148441,
-      "avg_engagement_rate": 0.009653667113533323,
-      "avg_like_count": 1166,
-      "avg_comment_count": 267,
+      "avg_view_count": 13571,
+      "avg_engagement_rate": 0.05497015695232481,
+      "avg_like_count": 743,
+      "avg_comment_count": 3,
       "source_titles": [
-        "17년 잠든 비트코인은 왜 움직였을까… AI가 RSA를 풀 수 있다는 의심, 무엇이 확인됐고 무엇이 아직 아닌가"
+        "3 Prompts that find you money"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ohkAUNYVUXM/hqdefault.jpg",
-      "representative_video_id": "ohkAUNYVUXM",
-      "representative_title": "17년 잠든 비트코인은 왜 움직였을까… AI가 RSA를 풀 수 있다는 의심, 무엇이 확인됐고 무엇이 아직 아닌가"
+      "thumbnail_url": "https://i.ytimg.com/vi/og7Pdm7k0YM/hqdefault.jpg",
+      "representative_video_id": "og7Pdm7k0YM",
+      "representative_title": "3 Prompts that find you money"
     },
     {
-      "label": "OpenAI",
+      "label": "monetization",
       "count": 1,
-      "avg_view_count": 53190,
-      "avg_engagement_rate": 0.019533746944914457,
-      "avg_like_count": 950,
-      "avg_comment_count": 89,
-      "source_titles": [
-        "AI News: Did AI Just Break The Entire Internet?"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/vWbrjkqwXkQ/hqdefault.jpg",
-      "representative_video_id": "vWbrjkqwXkQ",
-      "representative_title": "AI News: Did AI Just Break The Entire Internet?"
-    },
-    {
-      "label": "오픈소스를",
-      "count": 1,
-      "avg_view_count": 42040,
-      "avg_engagement_rate": 0.006588962892483349,
-      "avg_like_count": 261,
-      "avg_comment_count": 16,
-      "source_titles": [
-        "오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/yx2eWVLkq-Y/hqdefault.jpg",
-      "representative_video_id": "yx2eWVLkq-Y",
-      "representative_title": "오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ"
-    },
-    {
-      "label": "수능",
-      "count": 1,
-      "avg_view_count": 15417,
-      "avg_engagement_rate": 0.010053836673801648,
-      "avg_like_count": 129,
-      "avg_comment_count": 26,
-      "source_titles": [
-        "수능 전형 폐지한다는 카이스트...뭘 하려고???"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ihQkmb62jns/hqdefault.jpg",
-      "representative_video_id": "ihQkmb62jns",
-      "representative_title": "수능 전형 폐지한다는 카이스트...뭘 하려고???"
-    },
-    {
-      "label": "코딩",
-      "count": 1,
-      "avg_view_count": 11301,
-      "avg_engagement_rate": 0.04999557561277763,
-      "avg_like_count": 555,
-      "avg_comment_count": 10,
-      "source_titles": [
-        "3 AI Tools to make $1M"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/W8yQlc83Eh8/hqdefault.jpg",
-      "representative_video_id": "W8yQlc83Eh8",
-      "representative_title": "3 AI Tools to make $1M"
-    },
-    {
-      "label": "내가",
-      "count": 1,
-      "avg_view_count": 9026,
-      "avg_engagement_rate": 0.009971194327498338,
-      "avg_like_count": 82,
+      "avg_view_count": 7400,
+      "avg_engagement_rate": 0.026486486486486487,
+      "avg_like_count": 188,
       "avg_comment_count": 8,
       "source_titles": [
-        "내가 주인공인 TV 등장하나??"
+        "Did AI Just Break EVERYTHING??"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/bHWPltUmOKM/hqdefault.jpg",
-      "representative_video_id": "bHWPltUmOKM",
-      "representative_title": "내가 주인공인 TV 등장하나??"
+      "thumbnail_url": "https://i.ytimg.com/vi/MnpZBhxzFss/hqdefault.jpg",
+      "representative_video_id": "MnpZBhxzFss",
+      "representative_title": "Did AI Just Break EVERYTHING??"
+    },
+    {
+      "label": "무료툴",
+      "count": 1,
+      "avg_view_count": 3045,
+      "avg_engagement_rate": 0.01444991789819376,
+      "avg_like_count": 43,
+      "avg_comment_count": 1,
+      "source_titles": [
+        "무료 AI 영상 툴 4개, 돌려 쓰면 사실상 무제한"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/DMsHZmzUUzI/hqdefault.jpg",
+      "representative_video_id": "DMsHZmzUUzI",
+      "representative_title": "무료 AI 영상 툴 4개, 돌려 쓰면 사실상 무제한"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "ohkAUNYVUXM",
-      "channel_name": "안될공학 - IT 테크 신기술",
-      "title": "17년 잠든 비트코인은 왜 움직였을까… AI가 RSA를 풀 수 있다는 의심, 무엇이 확인됐고 무엇이 아직 아닌가",
-      "thumbnail_url": "https://i.ytimg.com/vi/ohkAUNYVUXM/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=ohkAUNYVUXM",
-      "published_at": "2026-12-04T07:30:01Z",
-      "view_count": 148441,
-      "like_count": 1166,
-      "comment_count": 267,
-      "engagement_rate": 0.009653667113533323,
-      "topic_cluster": "17년",
-      "summary": "비트코인 지갑의 대규모 이동과 AI의 암호 해독 가능성 논란을 다루며, 앤트로픽의 격자 암호 논문과 양자컴퓨터의 실제 위협 수준을 과학적으로 검증했다.",
-      "comment_signal": "연구의 실질내용보다 AI가 수학을 맨날 저렇게 들쑤시고 다니면 홀더들이 정신나갈듯.",
+      "video_id": "O-0NWyLwr1g",
+      "channel_name": "주연 ZUYONI",
+      "title": "저의 출근길 필수템이 된 통화품질 미친 이어폰",
+      "thumbnail_url": "https://i.ytimg.com/vi/O-0NWyLwr1g/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=O-0NWyLwr1g",
+      "published_at": "2026-12-05T04:00:02Z",
+      "view_count": 157491,
+      "like_count": 1116,
+      "comment_count": 741,
+      "engagement_rate": 0.011791149970474504,
+      "topic_cluster": "저의",
+      "summary": "앤커의 오픈형 이어폰 '에어로클립 2'와 커널형 '리버티 버즈 2'를 리뷰하며 상황별 착용 편의성과 뛰어난 통화 품질을 검증한다.",
+      "comment_signal": "여러분을 위한 선물도 가져왔습니다 얼른 댓글 남기고 참여하세요!!🙌🙌 이벤트 링크 :https://forms.gle/3D5VxxK5CxD36TMT6 앤커 리버티 버즈2 (…",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "vWbrjkqwXkQ",
-      "channel_name": "Matt Wolfe",
-      "title": "AI News: Did AI Just Break The Entire Internet?",
-      "thumbnail_url": "https://i.ytimg.com/vi/vWbrjkqwXkQ/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
-      "published_at": "2026-12-04T20:20:12Z",
-      "view_count": 53190,
-      "like_count": 950,
-      "comment_count": 89,
-      "engagement_rate": 0.019533746944914457,
-      "topic_cluster": "OpenAI",
-      "summary": "암호 보안 위협에 대한 NSA의 경고와 비트코인 급락 등 최신 AI 및 기술 뉴스를 종합적으로 정리했다. 또한 구글의 제미나이 4 라이브 모델과 필로우포트 등 새로…",
-      "comment_signal": "Thanks for the balanced rundown of the encryption story. You didn't oversell it as \"AI broke th…",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "yx2eWVLkq-Y",
-      "channel_name": "조코딩 JoCoding",
-      "title": "오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/yx2eWVLkq-Y/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=yx2eWVLkq-Y",
-      "published_at": "2026-12-04T07:00:24Z",
-      "view_count": 42040,
-      "like_count": 261,
-      "comment_count": 16,
-      "engagement_rate": 0.006588962892483349,
-      "topic_cluster": "오픈소스를",
-      "summary": "오픈소스 소프트웨어를 무분별하게 신뢰할 경우 발생할 수 있는 악성코드 감염 및 보안 취험성에 대해 경고한다.",
-      "comment_signal": "다들 알고있었지만 암묵적으로 모른척하던 문제 결국 터지는거지 ㅋ",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "jAz1aVwKWzM",
-      "channel_name": "The AI Advantage",
-      "title": "How Smart People Are Using ChatGPT Dots (5 Real Examples)",
-      "thumbnail_url": "https://i.ytimg.com/vi/jAz1aVwKWzM/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
-      "published_at": "2026-12-04T16:49:55Z",
-      "view_count": 23399,
-      "like_count": 457,
-      "comment_count": 29,
-      "engagement_rate": 0.020770118381127398,
+      "video_id": "og7Pdm7k0YM",
+      "channel_name": "Dan Martell",
+      "title": "3 Prompts that find you money",
+      "thumbnail_url": "https://i.ytimg.com/vi/og7Pdm7k0YM/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=og7Pdm7k0YM",
+      "published_at": "2026-12-05T15:04:23Z",
+      "view_count": 13571,
+      "like_count": 743,
+      "comment_count": 3,
+      "engagement_rate": 0.05497015695232481,
       "topic_cluster": "ChatGPT",
-      "summary": "챗GPT 닷(Dots) 기능을 활용해 우선순위 메일 정리, 일정 관리, 목표 추적 등 실무 효율을 높이는 5가지 구체적인 활용법을 소개한다.",
-      "comment_signal": "For Plus users too! Yay!",
+      "summary": "AI 프롬프트 3가지를 활용하여 실제로 돈을 벌 수 있는 방법을 구체적인 사례와 함께 소개하며, 특히 수익성 높은 고객을 찾는 프롬프트의 효과를 강조합니다.",
+      "comment_signal": "🔥🔥🔥",
+      "hook_type": "성과 약속"
+    },
+    {
+      "video_id": "MnpZBhxzFss",
+      "channel_name": "Matt Wolfe",
+      "title": "Did AI Just Break EVERYTHING??",
+      "thumbnail_url": "https://i.ytimg.com/vi/MnpZBhxzFss/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=MnpZBhxzFss",
+      "published_at": "2026-12-05T14:15:12Z",
+      "view_count": 7400,
+      "like_count": 188,
+      "comment_count": 8,
+      "engagement_rate": 0.026486486486486487,
+      "topic_cluster": "monetization",
+      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
+      "comment_signal": "It's all just stock market manipulation.",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "ihQkmb62jns",
-      "channel_name": "조코딩 JoCoding",
-      "title": "수능 전형 폐지한다는 카이스트...뭘 하려고???",
-      "thumbnail_url": "https://i.ytimg.com/vi/ihQkmb62jns/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=ihQkmb62jns",
-      "published_at": "2026-12-04T09:00:37Z",
-      "view_count": 15417,
-      "like_count": 129,
-      "comment_count": 26,
-      "engagement_rate": 0.010053836673801648,
-      "topic_cluster": "수능",
-      "summary": "카이스트의 수능 전형 폐지 움직임과 이를 통해 추진하려는 창업 중심의 혁신적인 교육 방향성을 분석했다.",
-      "comment_signal": "창업도 딸깍~",
+      "video_id": "DMsHZmzUUzI",
+      "channel_name": "AI 머니",
+      "title": "무료 AI 영상 툴 4개, 돌려 쓰면 사실상 무제한",
+      "thumbnail_url": "https://i.ytimg.com/vi/DMsHZmzUUzI/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=DMsHZmzUUzI",
+      "published_at": "2026-12-05T11:45:18Z",
+      "view_count": 3045,
+      "like_count": 43,
+      "comment_count": 1,
+      "engagement_rate": 0.01444991789819376,
+      "topic_cluster": "무료툴",
+      "summary": "Mello Studio, Infinall, ZSky AI, LoreMotion 등 4가지 무료 AI 영상 제작 도구를 교차 사용해 유료 플랜 없이 사실상 무제한으로…",
+      "comment_signal": "영상에서 쓴 무료 사이트 (2026년 12월 5일 기준, 무료 조건은 바뀔 수 있어요) 1. Mello Studio → https://app.melloai.art/ 2.…",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "G0VTxlv_6EY",
+      "channel_name": "빌더 조쉬 Builder Josh",
+      "title": "인스타그램 에이전트 스킬 — 릴스 아이디어 한 줄에 훅 3개를 점수 매겨 골라 줍니다",
+      "thumbnail_url": "https://i.ytimg.com/vi/G0VTxlv_6EY/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=G0VTxlv_6EY",
+      "published_at": "2026-12-05T07:26:13Z",
+      "view_count": 1070,
+      "like_count": 20,
+      "comment_count": 22,
+      "engagement_rate": 0.03925233644859813,
+      "topic_cluster": "Claude",
+      "summary": "클로드 코드에 '인스타그램 에이전트 스킬'을 적용하여 릴스 아이디어의 훅을 자동으로 생성하고 평가받는 과정을 비교 실험한다. 도구 사용 시 더욱 체계적인 장면 구성…",
+      "comment_signal": "릴스감사합니다",
       "hook_type": "문제 해결"
     }
   ]
