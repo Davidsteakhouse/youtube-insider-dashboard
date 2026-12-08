@@ -1,262 +1,264 @@
 {
-  "digest_date": "2026-12-07",
-  "generated_at": "2026-12-07T04:11:25+00:00",
-  "summary": "최근 24시간 영상 10개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '말뿐인 우려라더니… 구글 크롬 내년 3월 차단 예고 | 바이낸스 콜드월렛 옮긴다 | AI가 암호 약점, P-256이 깨졌다는 말의 진짜 의미'는 조회수 119.3K, 참여율 1.0%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 40.3K회 · 지속률 33.5% / 경쟁사 평균 18.6K회 (격차 +117%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/07\n\n📊 총 10개 | AI 핵심 7 · 인접 AI 3 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 33.7K뷰 · 참여율 1.0%\n   IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Grokt…\n   ↳ 디자이너 AI, 암호학 위기, Qwen4-35B-A3B 등 최신 IT 기술 뉴스와 AI 모델 동향을 종합적으로 전달합니다.\n   https://youtu.be/quVcVuLR42I\n\n2. AI 핵심 · [MattVidPro] 6.5K뷰 · 참여율 2.8%\n   Open Source Natural Speech Models: Haru VS Sophon\n   ↳ Haru 4B와 Sophon Realtime 4B라는 두 가지 로컬 오픈소스 음성 AI 모델의 성능을 비교하고, 실시간 대화 및 끼어들기 처리 능력을 실험했습니다.\n   https://youtu.be/nBPzJZGrrxY\n\n3. AI 핵심 · [빌더 조쉬 Builder Josh] 2.2K뷰 · 참여율 0.7%\n   고도 엔진 게임 저장소 — 클로드 코드가 5분 39초 만에 코인 먹는 3D 게임 완성\n   ↳ 고도 엔진과 클로드 코드를 활용해 지형 도구와 물리 엔진을 조합하여 5분여 만에 적을 피하고 코인을 획득하는 3D 미니 게임을 완성했습니다.\n   https://youtu.be/-DAzhec8ZJU\n\n4. AI 핵심 · [빌더 조쉬 Builder Josh] 1.9K뷰 · 참여율 2.1%\n   리애니메이트 — 모션 영상을 56프레임 맞춰 보며 고칠 수 있는 코드로 다시 만들어 줍니다\n   ↳ 클로드 코드의 리애니메이트 스킬을 활용해 기존 모션 영상의 프레임을 정밀 분석하고 HTML 코드로 재현하여 원본과 유사한 결과물을 생성했습니다.\n   https://youtu.be/MadQHOMw0iM\n\n5. AI 핵심 · [성공지식백과] 1.5K뷰 · 참여율 0.9%\n   AI 드라마 판도 뒤집혔다.. 대본 한 장으로 1화 통째 자동생성.. ㄷㄷ\n   ↳ 힉스필드 쇼츠 드라마 스튜디오를 이용해 대본 한 장으로 캐릭터 생성, 영상 제작, 자동 편집까지 진행하여 AI 숏드라마를 제작하는 과정을 소개합니다.\n   https://youtu.be/BeDOQgJsQFw\n\n6. AI 핵심 · [빌더 조쉬 Builder Josh] 248뷰 · 참여율 0.0%\n   오토클립 — 14분 영상 하나를 6분 26초 만에 자막 달린 세로 쇼츠 5개로\n   ↳ 클로드 코드와 오픈소스 오토클립 도구를 사용하여 긴 영상에서 주요 구간을 추출하고, 한국어 자막이 포함된 세로형 쇼츠 5개를 자동으로 제작했습니다.\n   https://youtu.be/rXpajYgJb24\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 188뷰 · 참여율 4.3%\n   무료 편집 도구 5개 — 클로드 코드가 2분 30초 영상을 자막·효과음 넣은 29초 쇼츠로\n   ↳ 다양한 오픈소스 편집 도구를 클로드 코드와 결합하여 기존 영상을 29초 분량의 자막 및 효과음이 포함된 세로 쇼츠로 편집하는 과정을 보여줍니다.\n   https://youtu.be/_gIOH8U3vwo\n\n8. AI 인접 · [안될공학 - IT 테크 신기술] 119.3K뷰 · 참여율 1.0%\n   말뿐인 우려라더니… 구글 크롬 내년 3월 차단 예고 | 바이낸스 콜드월렛 옮긴다 | AI가 암호 약점, P-256이 깨졌다는 말의 진짜 의미\n   ↳ 구글의 크롬 인증서 차단 예고와 암호화 기술의 약점 발견 등 최신 보안 이슈를 짚어보고, 이들이 비트코인 및 금융 시장에 미칠 영향을 분석했습니다.\n   https://youtu.be/AE2nE5lKf2E\n\n9. AI 인접 · [Dan Martell] 12.4K뷰 · 참여율 3.6%\n   AI just killed Virtual Assistants\n   ↳ AI 기술의 발전으로 인해 기존의 가상 비서 서비스가 설 자리를 잃고 변화하고 있음을 보여줍니다.\n   https://youtu.be/dfhvdYvgV5k\n\n10. AI 인접 · [Dan Martell] 7.7K뷰 · 참여율 6.8%\n   You won't get replaced by AI (if you build these skills)\n   ↳ AI가 인간의 업무를 대체하는 시대에 살아남기 위해 인간이 갖추어야 할 핵심 역량과 성장 방향을 제시합니다.\n   https://youtu.be/4xdU8spRc_A\n\n📈 스마트대디 어제 실적\n조회수 46.8K (↑16% vs 7일 평균) | 구독 +176\n시청 지속률 35.9% | 평균 시청 2분 50초\n경쟁사 평균 18.6K회 대비 내 7일 평균 +117%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 10,
-  "total_recent_video_count": 14,
+  "digest_date": "2026-12-08",
+  "generated_at": "2026-12-08T08:10:11+00:00",
+  "summary": "최근 24시간 영상 23개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 'The NEW Google Gemini is Insane (Master it in 15 Minutes)'는 조회수 197.9K, 참여율 1.7%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'ChatGPT' 주제가 6개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 평균 21.5K회 (격차 +115%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/08\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Jeff Su] 197.9K뷰 · 참여율 1.7%\n   The NEW Google Gemini is Insane (Master it in 15 Minutes)\n   ↳ Google Gemini의 기능을 확장하는 Antigravity 도구 활용법과 일상 업무에 적합한 모델 설정, 내장 스킬 및 개인정보 보호 설정 방법을 다룬다. 사용자는 이를 통해 기존 챗봇의 한계를 극복하고 효율…\n   https://youtu.be/4U6uNznuO98\n\n2. AI 핵심 · [AI Explained] 88.7K뷰 · 참여율 2.2%\n   The NSA Steps In, as US Govt Grasps Seriousness of AI\n   ↳ NSA가 AI 모델의 보안을 위해 규제를 검토하고 오픈AI와 앤트로픽 등 주요 연구소가 대응하는 상황을 다룬다. AI가 암호학에 미치는 위험과 인류가 기술의 통제권을 유지하기 위한 업계의 논의를 분석한다.\n   https://youtu.be/S402tNrNeg4\n\n3. AI 핵심 · [조코딩 JoCoding] 46.2K뷰 · 참여율 1.0%\n   AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4,…\n   ↳ 최신 AI 뉴스인 디자인 특화 모델, 암호학 위기 대응 성명, Qwen4 및 Gemini 4 시리즈, 그리고 다양한 멀티모달 생성 도구들을 소개한다. 기술적 발전과 시장 동향을 통해 전반적인 AI 생태계의 변화를…\n   https://youtu.be/xwLdWewSymg\n\n4. AI 핵심 · [성공지식백과] 15.5K뷰 · 참여율 1.2%\n   그냥 미친 역대급 오픈소스 신모델 큐웬 4.. 알리바바가 공짜로 풀어버렸습니다.. ㄷㄷ\n   ↳ 알리바바가 공개한 오픈소스 모델 Qwen4-35B-A3B는 고가의 장비 없이도 일반 게이밍 노트북에서 클로드 오퍼스급 성능을 발휘한다. MoE 구조와 효율적인 양자화 기술을 적용하여 로컬 환경에서 무료로 고성능 A…\n   https://youtu.be/2MoNzCKovc0\n\n5. AI 핵심 · [MattVidPro] 8.6K뷰 · 참여율 3.2%\n   Alibaba Drops HappyWan, New AI Video Model vs Seedance 2.5\n   ↳ 알리바바의 새로운 영상 생성 모델 HappyWan과 Seedance 2.5를 직접 비교하며, 다양한 프롬프트를 통해 각 모델의 성능과 비용 효율성을 테스트했다. 실제 실험 결과, 여러 측면에서 HappyWan이 더…\n   https://youtu.be/B2e6hsOx9Yc\n\n6. AI 핵심 · [Matt Wolfe] 6.2K뷰 · 참여율 3.3%\n   Real Steel in Real Life!\n   ↳ 로봇 공학과 AI 기술의 최신 발전 소식을 전하며, 특히 실제 현실에 적용된 고급 AI 기술의 사례와 관련 도구들을 소개한다.\n   https://youtu.be/F3-3L9NtaeY\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 2.2K뷰 · 참여율 3.2%\n   애니메이션 저장소 — 클로드 코드가 34분 22초 만에 연필 스케치·반 고흐 붓질·픽셀 애니메이션 3편\n   ↳ 클로드 코드에 오픈소스 라이브러리를 연동하여 사람의 개입 없이 연필 스케치, 반 고흐 스타일, 픽셀 애니메이션 등 8초짜리 영상 3편을 완성했다. AI가 직접 ffmpeg 렌더러를 작성하며 기술적 한계를 해결하는…\n   https://youtu.be/y0EciJvcFJA\n\n8. AI 핵심 · [The AI Advantage] 1.4K뷰 · 참여율 2.1%\n   ChatGPT Dots Is My Deal Radar\n   ↳ ChatGPT의 Dots 기능을 활용하여 업무 시간을 절약하고 효율적인 목표 관리를 실현하는 AI 활용 전략을 제안한다.\n   https://youtu.be/8p5M9oNLMgo\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 1.1K뷰 · 참여율 0.6%\n   ECC — 깔기만 하면 그대로, 이름을 부르니 막힌 곳 2곳이 1곳으로\n   ↳ 클로드 코드의 확장 도구인 ECC를 도입하여 코딩 및 테스트 과정을 구조화하는 방법을 다룬다. ECC를 사용할 경우 테스트 케이스 증가와 코드 검토 효율성은 높아지지만, 작업 완료 시간은 다소 증가하는 결과를 확인…\n   https://youtu.be/OcsT59c4QyE\n\n10. AI 핵심 · [The AI Advantage] 1.0K뷰 · 참여율 2.1%\n   The Prompt for Anything You're Waiting On\n   ↳ AI를 활용하여 막연한 대기 시간이나 작업 정체 현상을 극복하고, 적절한 프롬프트 설계를 통해 즉각적인 성과를 내는 효율적인 업무 방식을 공유한다.\n   https://youtu.be/j_enzdnZFmw\n\n📈 스마트대디 어제 실적\n조회수 61.4K (↑33% vs 7일 평균) | 구독 +196\n시청 지속률 35.2% | 평균 시청 2분 48초\n경쟁사 평균 21.5K회 대비 내 7일 평균 +115%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 23,
+  "total_recent_video_count": 26,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 18559.0,
-  "average_engagement_rate": 0.023066716720002912,
-  "average_like_count": 251.0,
-  "average_comment_count": 19.0,
-  "best_video_id": "AE2nE5lKf2E",
-  "best_topic": "Claude",
+  "average_view_count": 21453.0,
+  "average_engagement_rate": 0.025916651581582763,
+  "average_like_count": 400.0,
+  "average_comment_count": 40.0,
+  "best_video_id": "4U6uNznuO98",
+  "best_topic": "ChatGPT",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 3개 영상, 평균 조회수 775, 평균 참여율 2.1%입니다.",
-    "최고 실적 영상은 '말뿐인 우려라더니… 구글 크롬 내년 3월 차단 예고 | 바이낸스 콜드월렛 옮긴다 | AI가 암호 약점, P-256이 깨졌다는 말의 진짜 의미'이며 솔직 검증 훅과 워크플로우 튜토리얼 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Notion 4회, Claude 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'ChatGPT'이며 6개 영상, 평균 조회수 49.1K, 평균 참여율 2.7%입니다.",
+    "최고 실적 영상은 'The NEW Google Gemini is Insane (Master it in 15 Minutes)'이며 문제 해결 훅과 워크플로우 튜토리얼 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 7회, ChatGPT 6회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Claude",
-    "훅: 솔직 검증",
+    "주제: ChatGPT",
+    "훅: 문제 해결",
     "포맷: 워크플로우 튜토리얼",
-    "기준 채널: 안될공학 - IT 테크 신기술"
+    "기준 채널: Jeff Su"
   ],
   "title_suggestions": [
-    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
+    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
   ],
   "recommendations": [
     {
-      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "MadQHOMw0iM",
-      "source": "리애니메이트 — 모션 영상을 56프레임 맞춰 보며 고칠 수 있는 코드로 다시 만들어 줍니다",
-      "my_channel_context": "내 7일 평균 40.3K회 · 지속률 33.5% / 경쟁사 대비 +117%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "4U6uNznuO98",
+      "source": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+      "my_channel_context": "내 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 대비 +115%"
     },
     {
-      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "rXpajYgJb24",
-      "source": "오토클립 — 14분 영상 하나를 6분 26초 만에 자막 달린 세로 쇼츠 5개로",
-      "my_channel_context": "내 7일 평균 40.3K회 · 지속률 33.5% / 경쟁사 대비 +117%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 지금 봐야 함",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "S402tNrNeg4",
+      "source": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "my_channel_context": "내 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 대비 +115%"
     },
     {
-      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
+      "title": "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "_gIOH8U3vwo",
-      "source": "무료 편집 도구 5개 — 클로드 코드가 2분 30초 영상을 자막·효과음 넣은 29초 쇼츠로",
-      "my_channel_context": "내 7일 평균 40.3K회 · 지속률 33.5% / 경쟁사 대비 +117%"
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "ngRlq-VJ_zY",
+      "source": "Ranking the best use cases for AI in business",
+      "my_channel_context": "내 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 대비 +115%"
     }
   ],
   "topic_clusters": [
     {
+      "label": "ChatGPT",
+      "count": 6,
+      "avg_view_count": 49127,
+      "avg_engagement_rate": 0.0265904007224189,
+      "avg_like_count": 849,
+      "avg_comment_count": 101,
+      "source_titles": [
+        "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+        "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+        "Ranking the best use cases for AI in business"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4U6uNznuO98/hqdefault.jpg",
+      "representative_video_id": "4U6uNznuO98",
+      "representative_title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)"
+    },
+    {
       "label": "Claude",
-      "count": 3,
-      "avg_view_count": 775,
-      "avg_engagement_rate": 0.021246544055775935,
+      "count": 6,
+      "avg_view_count": 16709,
+      "avg_engagement_rate": 0.025008559907119626,
+      "avg_like_count": 410,
+      "avg_comment_count": 14,
+      "source_titles": [
+        "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+        "GrokBot can run your whole business",
+        "그냥 미친 역대급 오픈소스 신모델 큐웬 4.. 알리바바가 공짜로 풀어버렸습니다.. ㄷㄷ"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xwLdWewSymg/hqdefault.jpg",
+      "representative_video_id": "xwLdWewSymg",
+      "representative_title": "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등"
+    },
+    {
+      "label": "엔비디아",
+      "count": 1,
+      "avg_view_count": 57752,
+      "avg_engagement_rate": 0.015428037124255438,
+      "avg_like_count": 794,
+      "avg_comment_count": 97,
+      "source_titles": [
+        "엔비디아 회계부정 이슈까지 또?!.. 15분으로 이슈 다 정리합니다."
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IWIvX0vkUE8/hqdefault.jpg",
+      "representative_video_id": "IWIvX0vkUE8",
+      "representative_title": "엔비디아 회계부정 이슈까지 또?!.. 15분으로 이슈 다 정리합니다."
+    },
+    {
+      "label": "세계를",
+      "count": 1,
+      "avg_view_count": 14531,
+      "avg_engagement_rate": 0.0184433280572569,
+      "avg_like_count": 237,
+      "avg_comment_count": 31,
+      "source_titles": [
+        "세계를 위협하는 AI..\"수장들은 벙커로.. 우리는 생필품 준비하라고?\""
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/66zRRJeFo9s/hqdefault.jpg",
+      "representative_video_id": "66zRRJeFo9s",
+      "representative_title": "세계를 위협하는 AI..\"수장들은 벙커로.. 우리는 생필품 준비하라고?\""
+    },
+    {
+      "label": "monetization",
+      "count": 1,
+      "avg_view_count": 8647,
+      "avg_engagement_rate": 0.03249681970625651,
+      "avg_like_count": 239,
+      "avg_comment_count": 42,
+      "source_titles": [
+        "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/B2e6hsOx9Yc/hqdefault.jpg",
+      "representative_video_id": "B2e6hsOx9Yc",
+      "representative_title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5"
+    },
+    {
+      "label": "수익화",
+      "count": 1,
+      "avg_view_count": 6150,
+      "avg_engagement_rate": 0.032682926829268294,
+      "avg_like_count": 180,
+      "avg_comment_count": 21,
+      "source_titles": [
+        "Real Steel in Real Life!"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/F3-3L9NtaeY/hqdefault.jpg",
+      "representative_video_id": "F3-3L9NtaeY",
+      "representative_title": "Real Steel in Real Life!"
+    },
+    {
+      "label": "AI제조",
+      "count": 1,
+      "avg_view_count": 3562,
+      "avg_engagement_rate": 0.0039303761931499155,
       "avg_like_count": 10,
-      "avg_comment_count": 6,
-      "source_titles": [
-        "리애니메이트 — 모션 영상을 56프레임 맞춰 보며 고칠 수 있는 코드로 다시 만들어 줍니다",
-        "오토클립 — 14분 영상 하나를 6분 26초 만에 자막 달린 세로 쇼츠 5개로",
-        "무료 편집 도구 5개 — 클로드 코드가 2분 30초 영상을 자막·효과음 넣은 29초 쇼츠로"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/MadQHOMw0iM/hqdefault.jpg",
-      "representative_video_id": "MadQHOMw0iM",
-      "representative_title": "리애니메이트 — 모션 영상을 56프레임 맞춰 보며 고칠 수 있는 코드로 다시 만들어 줍니다"
-    },
-    {
-      "label": "말뿐인",
-      "count": 1,
-      "avg_view_count": 119323,
-      "avg_engagement_rate": 0.009612564216454497,
-      "avg_like_count": 1022,
-      "avg_comment_count": 125,
-      "source_titles": [
-        "말뿐인 우려라더니… 구글 크롬 내년 3월 차단 예고 | 바이낸스 콜드월렛 옮긴다 | AI가 암호 약점, P-256이 깨졌다는 말의 진짜 의미"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/AE2nE5lKf2E/hqdefault.jpg",
-      "representative_video_id": "AE2nE5lKf2E",
-      "representative_title": "말뿐인 우려라더니… 구글 크롬 내년 3월 차단 예고 | 바이낸스 콜드월렛 옮긴다 | AI가 암호 약점, P-256이 깨졌다는 말의 진짜 의미"
-    },
-    {
-      "label": "Gemini",
-      "count": 1,
-      "avg_view_count": 33652,
-      "avg_engagement_rate": 0.009806252228693689,
-      "avg_like_count": 327,
-      "avg_comment_count": 3,
-      "source_titles": [
-        "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/quVcVuLR42I/hqdefault.jpg",
-      "representative_video_id": "quVcVuLR42I",
-      "representative_title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등"
-    },
-    {
-      "label": "just",
-      "count": 1,
-      "avg_view_count": 12423,
-      "avg_engagement_rate": 0.035740159381791835,
-      "avg_like_count": 439,
-      "avg_comment_count": 5,
-      "source_titles": [
-        "AI just killed Virtual Assistants"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/dfhvdYvgV5k/hqdefault.jpg",
-      "representative_video_id": "dfhvdYvgV5k",
-      "representative_title": "AI just killed Virtual Assistants"
-    },
-    {
-      "label": "미래직업",
-      "count": 1,
-      "avg_view_count": 7713,
-      "avg_engagement_rate": 0.06780759756255672,
-      "avg_like_count": 517,
-      "avg_comment_count": 6,
-      "source_titles": [
-        "You won't get replaced by AI (if you build these skills)"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/4xdU8spRc_A/hqdefault.jpg",
-      "representative_video_id": "4xdU8spRc_A",
-      "representative_title": "You won't get replaced by AI (if you build these skills)"
-    },
-    {
-      "label": "에이전트",
-      "count": 1,
-      "avg_view_count": 6474,
-      "avg_engagement_rate": 0.02842137781896818,
-      "avg_like_count": 157,
-      "avg_comment_count": 27,
-      "source_titles": [
-        "Open Source Natural Speech Models: Haru VS Sophon"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/nBPzJZGrrxY/hqdefault.jpg",
-      "representative_video_id": "nBPzJZGrrxY",
-      "representative_title": "Open Source Natural Speech Models: Haru VS Sophon"
-    },
-    {
-      "label": "Notion",
-      "count": 1,
-      "avg_view_count": 2177,
-      "avg_engagement_rate": 0.006890215893431328,
-      "avg_like_count": 11,
       "avg_comment_count": 4,
       "source_titles": [
-        "고도 엔진 게임 저장소 — 클로드 코드가 5분 39초 만에 코인 먹는 3D 게임 완성"
+        "테슬라 모델 Y의 뒤쪽 하부가 금형에서 한 덩어리로 나오는 과정"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/-DAzhec8ZJU/hqdefault.jpg",
-      "representative_video_id": "-DAzhec8ZJU",
-      "representative_title": "고도 엔진 게임 저장소 — 클로드 코드가 5분 39초 만에 코인 먹는 3D 게임 완성"
+      "thumbnail_url": "https://i.ytimg.com/vi/aKKbvEuIbe0/hqdefault.jpg",
+      "representative_video_id": "aKKbvEuIbe0",
+      "representative_title": "테슬라 모델 Y의 뒤쪽 하부가 금형에서 한 덩어리로 나오는 과정"
     },
     {
-      "label": "MCP",
+      "label": "반도체",
       "count": 1,
-      "avg_view_count": 1503,
-      "avg_engagement_rate": 0.008649367930805056,
-      "avg_like_count": 10,
-      "avg_comment_count": 3,
+      "avg_view_count": 2190,
+      "avg_engagement_rate": 0.005936073059360731,
+      "avg_like_count": 13,
+      "avg_comment_count": 0,
       "source_titles": [
-        "AI 드라마 판도 뒤집혔다.. 대본 한 장으로 1화 통째 자동생성.. ㄷㄷ"
+        "SK하이닉스가 메모리에서 열만 통과하는 길을 만든 이유"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/BeDOQgJsQFw/hqdefault.jpg",
-      "representative_video_id": "BeDOQgJsQFw",
-      "representative_title": "AI 드라마 판도 뒤집혔다.. 대본 한 장으로 1화 통째 자동생성.. ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/ZLBRBbJckeM/hqdefault.jpg",
+      "representative_video_id": "ZLBRBbJckeM",
+      "representative_title": "SK하이닉스가 메모리에서 열만 통과하는 길을 만든 이유"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "AE2nE5lKf2E",
-      "channel_name": "안될공학 - IT 테크 신기술",
-      "title": "말뿐인 우려라더니… 구글 크롬 내년 3월 차단 예고 | 바이낸스 콜드월렛 옮긴다 | AI가 암호 약점, P-256이 깨졌다는 말의 진짜 의미",
-      "thumbnail_url": "https://i.ytimg.com/vi/AE2nE5lKf2E/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=AE2nE5lKf2E",
-      "published_at": "2026-12-06T08:56:43Z",
-      "view_count": 119323,
-      "like_count": 1022,
-      "comment_count": 125,
-      "engagement_rate": 0.009612564216454497,
-      "topic_cluster": "말뿐인",
-      "summary": "구글의 크롬 인증서 차단 예고와 암호화 기술의 약점 발견 등 최신 보안 이슈를 짚어보고, 이들이 비트코인 및 금융 시장에 미칠 영향을 분석했습니다.",
-      "comment_signal": "안녕하세요, 패치입니다! 이번 영상은 녹음 장비 문제로 중간중간 소리가 좀 고르지 않습니다. 듣는 데 불편을 드려 죄송합니다 🙏 처음부터 다시 찍을까 진짜 고민했는데요.…",
-      "hook_type": "솔직 검증"
-    },
-    {
-      "video_id": "quVcVuLR42I",
-      "channel_name": "조코딩 JoCoding",
-      "title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
-      "thumbnail_url": "https://i.ytimg.com/vi/quVcVuLR42I/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=quVcVuLR42I",
-      "published_at": "2026-12-06T11:39:34Z",
-      "view_count": 33652,
-      "like_count": 327,
-      "comment_count": 3,
-      "engagement_rate": 0.009806252228693689,
-      "topic_cluster": "Gemini",
-      "summary": "디자이너 AI, 암호학 위기, Qwen4-35B-A3B 등 최신 IT 기술 뉴스와 AI 모델 동향을 종합적으로 전달합니다.",
-      "comment_signal": "억양이 수도권 표준 으로 사투리 토리말 읽기만 전혀 아님 ~ 사투리 한참 멀었음",
+      "video_id": "4U6uNznuO98",
+      "channel_name": "Jeff Su",
+      "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
+      "thumbnail_url": "https://i.ytimg.com/vi/4U6uNznuO98/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=4U6uNznuO98",
+      "published_at": "2026-12-07T13:00:33Z",
+      "view_count": 197857,
+      "like_count": 3173,
+      "comment_count": 282,
+      "engagement_rate": 0.017462106470834998,
+      "topic_cluster": "ChatGPT",
+      "summary": "Google Gemini의 기능을 확장하는 Antigravity 도구 활용법과 일상 업무에 적합한 모델 설정, 내장 스킬 및 개인정보 보호 설정 방법을 다룬다. 사…",
+      "comment_signal": "This is the kind of content the internet needs.",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "dfhvdYvgV5k",
-      "channel_name": "Dan Martell",
-      "title": "AI just killed Virtual Assistants",
-      "thumbnail_url": "https://i.ytimg.com/vi/dfhvdYvgV5k/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=dfhvdYvgV5k",
-      "published_at": "2026-12-06T15:03:24Z",
-      "view_count": 12423,
-      "like_count": 439,
-      "comment_count": 5,
-      "engagement_rate": 0.035740159381791835,
-      "topic_cluster": "just",
-      "summary": "AI 기술의 발전으로 인해 기존의 가상 비서 서비스가 설 자리를 잃고 변화하고 있음을 보여줍니다.",
-      "comment_signal": "The step that makes this work is the feedback loop: every edit you make on a draft becomes the…",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "4xdU8spRc_A",
-      "channel_name": "Dan Martell",
-      "title": "You won't get replaced by AI (if you build these skills)",
-      "thumbnail_url": "https://i.ytimg.com/vi/4xdU8spRc_A/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=4xdU8spRc_A",
-      "published_at": "2026-12-06T21:02:03Z",
-      "view_count": 7713,
-      "like_count": 517,
-      "comment_count": 6,
-      "engagement_rate": 0.06780759756255672,
-      "topic_cluster": "미래직업",
-      "summary": "AI가 인간의 업무를 대체하는 시대에 살아남기 위해 인간이 갖추어야 할 핵심 역량과 성장 방향을 제시합니다.",
-      "comment_signal": "Thank you Dan, This is your special energy & some old school paper board. Love it brothah !!",
+      "video_id": "S402tNrNeg4",
+      "channel_name": "AI Explained",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "thumbnail_url": "https://i.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "published_at": "2026-12-07T15:40:40Z",
+      "view_count": 88714,
+      "like_count": 1638,
+      "comment_count": 324,
+      "engagement_rate": 0.02211601325608134,
+      "topic_cluster": "ChatGPT",
+      "summary": "NSA가 AI 모델의 보안을 위해 규제를 검토하고 오픈AI와 앤트로픽 등 주요 연구소가 대응하는 상황을 다룬다. AI가 암호학에 미치는 위험과 인류가 기술의 통제권…",
+      "comment_signal": "5 years ago \"People must remain in control of the future\" as a headline was a sci-fi trope in a…",
       "hook_type": "강한 주장"
     },
     {
-      "video_id": "nBPzJZGrrxY",
-      "channel_name": "MattVidPro",
-      "title": "Open Source Natural Speech Models: Haru VS Sophon",
-      "thumbnail_url": "https://i.ytimg.com/vi/nBPzJZGrrxY/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=nBPzJZGrrxY",
-      "published_at": "2026-12-06T17:30:49Z",
-      "view_count": 6474,
-      "like_count": 157,
-      "comment_count": 27,
-      "engagement_rate": 0.02842137781896818,
-      "topic_cluster": "에이전트",
-      "summary": "Haru 4B와 Sophon Realtime 4B라는 두 가지 로컬 오픈소스 음성 AI 모델의 성능을 비교하고, 실시간 대화 및 끼어들기 처리 능력을 실험했습니다.",
-      "comment_signal": "matt sounding like the ai here",
-      "hook_type": "비교"
+      "video_id": "IWIvX0vkUE8",
+      "channel_name": "월텍남 - 월스트리트 테크남",
+      "title": "엔비디아 회계부정 이슈까지 또?!.. 15분으로 이슈 다 정리합니다.",
+      "thumbnail_url": "https://i.ytimg.com/vi/IWIvX0vkUE8/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=IWIvX0vkUE8",
+      "published_at": "2026-12-07T23:24:55Z",
+      "view_count": 57752,
+      "like_count": 794,
+      "comment_count": 97,
+      "engagement_rate": 0.015428037124255438,
+      "topic_cluster": "엔비디아",
+      "summary": "엔비디아 회계 부정 이슈 가능성과 주가 전망을 15분 안에 정리하며, 시장의 우려와 향후 전망을 분석합니다.",
+      "comment_signal": "ㅋㅋ 늘 걱정하지 말라는 롱 포지션 ~ 좋습니다 쭈욱 밀고 가즈아 ~",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "xwLdWewSymg",
+      "channel_name": "조코딩 JoCoding",
+      "title": "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+      "thumbnail_url": "https://i.ytimg.com/vi/xwLdWewSymg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=xwLdWewSymg",
+      "published_at": "2026-12-07T13:00:07Z",
+      "view_count": 46201,
+      "like_count": 448,
+      "comment_count": 19,
+      "engagement_rate": 0.01010800632020952,
+      "topic_cluster": "Claude",
+      "summary": "최신 AI 뉴스인 디자인 특화 모델, 암호학 위기 대응 성명, Qwen4 및 Gemini 4 시리즈, 그리고 다양한 멀티모달 생성 도구들을 소개한다. 기술적 발전과…",
+      "comment_signal": "현시점 국내 유튜브 채널 중 제일 유익함",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "H8ezCVwm-C4",
+      "channel_name": "Dan Martell",
+      "title": "GrokBot can run your whole business",
+      "thumbnail_url": "https://i.ytimg.com/vi/H8ezCVwm-C4/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=H8ezCVwm-C4",
+      "published_at": "2026-12-07T15:06:47Z",
+      "view_count": 36989,
+      "like_count": 1843,
+      "comment_count": 21,
+      "engagement_rate": 0.05039336018816405,
+      "topic_cluster": "Claude",
+      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
+      "comment_signal": "Im thinking of using Duet instead of grok, thoughts? My entire biz runs on claude.",
+      "hook_type": "문제 해결"
     }
   ]
 }
