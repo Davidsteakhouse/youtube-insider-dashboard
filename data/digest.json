@@ -1,263 +1,251 @@
 {
-  "digest_date": "2026-12-08",
-  "generated_at": "2026-12-08T08:10:11+00:00",
-  "summary": "최근 24시간 영상 23개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 'The NEW Google Gemini is Insane (Master it in 15 Minutes)'는 조회수 197.9K, 참여율 1.7%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'ChatGPT' 주제가 6개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 평균 21.5K회 (격차 +115%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/08\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Jeff Su] 197.9K뷰 · 참여율 1.7%\n   The NEW Google Gemini is Insane (Master it in 15 Minutes)\n   ↳ Google Gemini의 기능을 확장하는 Antigravity 도구 활용법과 일상 업무에 적합한 모델 설정, 내장 스킬 및 개인정보 보호 설정 방법을 다룬다. 사용자는 이를 통해 기존 챗봇의 한계를 극복하고 효율…\n   https://youtu.be/4U6uNznuO98\n\n2. AI 핵심 · [AI Explained] 88.7K뷰 · 참여율 2.2%\n   The NSA Steps In, as US Govt Grasps Seriousness of AI\n   ↳ NSA가 AI 모델의 보안을 위해 규제를 검토하고 오픈AI와 앤트로픽 등 주요 연구소가 대응하는 상황을 다룬다. AI가 암호학에 미치는 위험과 인류가 기술의 통제권을 유지하기 위한 업계의 논의를 분석한다.\n   https://youtu.be/S402tNrNeg4\n\n3. AI 핵심 · [조코딩 JoCoding] 46.2K뷰 · 참여율 1.0%\n   AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4,…\n   ↳ 최신 AI 뉴스인 디자인 특화 모델, 암호학 위기 대응 성명, Qwen4 및 Gemini 4 시리즈, 그리고 다양한 멀티모달 생성 도구들을 소개한다. 기술적 발전과 시장 동향을 통해 전반적인 AI 생태계의 변화를…\n   https://youtu.be/xwLdWewSymg\n\n4. AI 핵심 · [성공지식백과] 15.5K뷰 · 참여율 1.2%\n   그냥 미친 역대급 오픈소스 신모델 큐웬 4.. 알리바바가 공짜로 풀어버렸습니다.. ㄷㄷ\n   ↳ 알리바바가 공개한 오픈소스 모델 Qwen4-35B-A3B는 고가의 장비 없이도 일반 게이밍 노트북에서 클로드 오퍼스급 성능을 발휘한다. MoE 구조와 효율적인 양자화 기술을 적용하여 로컬 환경에서 무료로 고성능 A…\n   https://youtu.be/2MoNzCKovc0\n\n5. AI 핵심 · [MattVidPro] 8.6K뷰 · 참여율 3.2%\n   Alibaba Drops HappyWan, New AI Video Model vs Seedance 2.5\n   ↳ 알리바바의 새로운 영상 생성 모델 HappyWan과 Seedance 2.5를 직접 비교하며, 다양한 프롬프트를 통해 각 모델의 성능과 비용 효율성을 테스트했다. 실제 실험 결과, 여러 측면에서 HappyWan이 더…\n   https://youtu.be/B2e6hsOx9Yc\n\n6. AI 핵심 · [Matt Wolfe] 6.2K뷰 · 참여율 3.3%\n   Real Steel in Real Life!\n   ↳ 로봇 공학과 AI 기술의 최신 발전 소식을 전하며, 특히 실제 현실에 적용된 고급 AI 기술의 사례와 관련 도구들을 소개한다.\n   https://youtu.be/F3-3L9NtaeY\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 2.2K뷰 · 참여율 3.2%\n   애니메이션 저장소 — 클로드 코드가 34분 22초 만에 연필 스케치·반 고흐 붓질·픽셀 애니메이션 3편\n   ↳ 클로드 코드에 오픈소스 라이브러리를 연동하여 사람의 개입 없이 연필 스케치, 반 고흐 스타일, 픽셀 애니메이션 등 8초짜리 영상 3편을 완성했다. AI가 직접 ffmpeg 렌더러를 작성하며 기술적 한계를 해결하는…\n   https://youtu.be/y0EciJvcFJA\n\n8. AI 핵심 · [The AI Advantage] 1.4K뷰 · 참여율 2.1%\n   ChatGPT Dots Is My Deal Radar\n   ↳ ChatGPT의 Dots 기능을 활용하여 업무 시간을 절약하고 효율적인 목표 관리를 실현하는 AI 활용 전략을 제안한다.\n   https://youtu.be/8p5M9oNLMgo\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 1.1K뷰 · 참여율 0.6%\n   ECC — 깔기만 하면 그대로, 이름을 부르니 막힌 곳 2곳이 1곳으로\n   ↳ 클로드 코드의 확장 도구인 ECC를 도입하여 코딩 및 테스트 과정을 구조화하는 방법을 다룬다. ECC를 사용할 경우 테스트 케이스 증가와 코드 검토 효율성은 높아지지만, 작업 완료 시간은 다소 증가하는 결과를 확인…\n   https://youtu.be/OcsT59c4QyE\n\n10. AI 핵심 · [The AI Advantage] 1.0K뷰 · 참여율 2.1%\n   The Prompt for Anything You're Waiting On\n   ↳ AI를 활용하여 막연한 대기 시간이나 작업 정체 현상을 극복하고, 적절한 프롬프트 설계를 통해 즉각적인 성과를 내는 효율적인 업무 방식을 공유한다.\n   https://youtu.be/j_enzdnZFmw\n\n📈 스마트대디 어제 실적\n조회수 61.4K (↑33% vs 7일 평균) | 구독 +196\n시청 지속률 35.2% | 평균 시청 2분 48초\n경쟁사 평균 21.5K회 대비 내 7일 평균 +115%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 23,
-  "total_recent_video_count": 26,
+  "digest_date": "2026-12-09",
+  "generated_at": "2026-12-09T07:38:15+00:00",
+  "summary": "최근 24시간 영상 15개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '이거 정말 위험합니다.. 현대 기아차가 시속 80km까지만 멈추는 이유 [크루즈 긴급제동]'는 조회수 192.0K, 참여율 1.6%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Claude' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 48.2K회 · 지속률 34.1% / 경쟁사 평균 30.1K회 (격차 +60%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/09\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 39.8K뷰 · 참여율 1.0%\n   EBS가 일냈다, 전 국민 AI 무료! I EBS AI이솦 총정리\n   ↳ EBS의 AI 학습 플랫폼 'AI이솦'이 리뉴얼되어 사용자 역량 진단, 맞춤형 학습 콘텐츠, 코딩 및 AI 실습 기능을 무료로 제공한다.\n   https://youtu.be/dxWkSlGhonw\n\n2. AI 핵심 · [조코딩 JoCoding] 18.0K뷰 · 참여율 0.7%\n   👮‍♂️🚨 AI 협박하면 경찰이 잡으러 온다 ㄷㄷ\n   ↳ AI를 활용한 협박이나 위협 행위가 법적인 처벌 대상이 될 수 있음을 경고하는 내용을 담고 있다.\n   https://youtu.be/ZwPlpD-bK9A\n\n3. AI 핵심 · [성공지식백과] 13.9K뷰 · 참여율 2.5%\n   구글 나노바나나 3 미쳤습니다.. 이미지 생성 판도 뒤집힘 ㄷㄷ\n   ↳ 구글의 새 이미지 모델 '나노바나나 3'는 SVG 코드 기반의 그림자 생성과 레이어 분리 편집 기능을 지원하며, 물리적 현실을 반영한 자연스러운 이미지 수정이 가능하다.\n   https://youtu.be/IxHNk8dn-Y0\n\n4. AI 핵심 · [조코딩 JoCoding] 6.4K뷰 · 참여율 0.7%\n   심상치 않은 손가락 무빙을 보여주는 옵티머스\n   ↳ 휴머노이드 로봇 옵티머스의 향상된 손가락 움직임과 정교한 제어 능력을 다루고 있다.\n   https://youtu.be/-knHcHMLCbo\n\n5. AI 핵심 · [조코딩 JoCoding] 5.7K뷰 · 참여율 0.8%\n   인기가요 1등까지 수상해버린 AI\n   ↳ AI가 생성한 음악이 실제 음악 방송인 '인기가요'에서 1위를 차지한 사례를 통해 생성형 AI의 음악적 성과를 조명한다.\n   https://youtu.be/4jwYvxVHnTQ\n\n6. AI 핵심 · [성공지식백과] 3.9K뷰 · 참여율 2.1%\n   명령어 한 줄로 AI 완전탈옥시키는 미친 오픈소스.. ㄷㄷ #Heretic #AI탈옥 #오픈소스 #로컬LLM\n   ↳ 오픈소스 도구 'Heretic'은 AI 모델의 거절 기능을 제거하여 사용자가 원하는 답변을 더 자유롭게 얻을 수 있도록 돕는 탈옥 툴이다.\n   https://youtu.be/-AmSXN2nibk\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 2.9K뷰 · 참여율 0.4%\n   프롬프트마다 AI 모델을 실시간으로 골라 주는 LLM 라우터를 만든 이유 (라이너 김진우 대표님)\n   ↳ 라이너의 LLM 라우터 API는 프롬프트의 복잡도에 따라 최적의 AI 모델을 실시간으로 선택하여 토큰 비용을 약 50~60% 절감하는 기술이다.\n   https://youtu.be/HIQl4ZKfQgE\n\n8. AI 핵심 · [조코딩 JoCoding] 2.3K뷰 · 참여율 1.6%\n   클로드 사용량까지 따라잡은 구글 근황 ㄷㄷ\n   ↳ 구글의 AI 모델이 클로드와의 경쟁에서 사용량과 성능 면에서 대등하게 따라잡고 있는 최신 현황을 분석한다.\n   https://youtu.be/lhQtNUOCnu0\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 2.1K뷰 · 참여율 2.1%\n   클로드 코드 고수 프롬프트 — 같은 등대 장면, 한 줄은 13가지 중 6가지만 맞췄습니다\n   ↳ 클로드 코드 활용 시, 단순 명령보다 구체적인 제약 사항과 기준을 포함한 '고수 프롬프트'를 사용할 때 목표한 코드 결과물을 훨씬 정확하게 도출할 수 있다.\n   https://youtu.be/j4GlKkwraq4\n\n10. AI 핵심 · [빌더 조쉬 Builder Josh] 877뷰 · 참여율 1.7%\n   클로드 역할 프롬프트 — 뛰어난 회계사야 한 줄, 15번 돌려 보니 정답을 가른 건 모델이었습니다\n   ↳ AI에게 역할이나 도구를 지정하는 프롬프트보다 모델 자체의 성능이 정답률에 더 큰 영향을 미친다는 점을 테스트를 통해 확인했다.\n   https://youtu.be/SIrSq4FlVVo\n\n📈 스마트대디 어제 실적\n조회수 45.5K (↓6% vs 7일 평균) | 구독 +95\n시청 지속률 32.2% | 평균 시청 2분 44초\n경쟁사 평균 30.1K회 대비 내 7일 평균 +60%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 15,
+  "total_recent_video_count": 19,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 21453.0,
-  "average_engagement_rate": 0.025916651581582763,
-  "average_like_count": 400.0,
-  "average_comment_count": 40.0,
-  "best_video_id": "4U6uNznuO98",
-  "best_topic": "ChatGPT",
+  "average_view_count": 30134.0,
+  "average_engagement_rate": 0.01495932934462711,
+  "average_like_count": 305.0,
+  "average_comment_count": 71.0,
+  "best_video_id": "MVIDO49x1Aw",
+  "best_topic": "Claude",
   "summary_points": [
-    "가장 겹친 주제는 'ChatGPT'이며 6개 영상, 평균 조회수 49.1K, 평균 참여율 2.7%입니다.",
-    "최고 실적 영상은 'The NEW Google Gemini is Insane (Master it in 15 Minutes)'이며 문제 해결 훅과 워크플로우 튜토리얼 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 7회, ChatGPT 6회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Claude'이며 2개 영상, 평균 조회수 2.2K, 평균 참여율 1.9%입니다.",
+    "최고 실적 영상은 '이거 정말 위험합니다.. 현대 기아차가 시속 80km까지만 멈추는 이유 [크루즈 긴급제동]'이며 긴급성 훅과 비교 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Notion 3회, Claude 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: ChatGPT",
-    "훅: 문제 해결",
-    "포맷: 워크플로우 튜토리얼",
-    "기준 채널: Jeff Su"
+    "주제: Claude",
+    "훅: 긴급성",
+    "포맷: 비교",
+    "기준 채널: 테크몽 Techmong"
   ],
   "title_suggestions": [
-    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
-    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
-    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
+    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
   ],
   "recommendations": [
     {
-      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "4U6uNznuO98",
-      "source": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
-      "my_channel_context": "내 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 대비 +115%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "lhQtNUOCnu0",
+      "source": "클로드 사용량까지 따라잡은 구글 근황 ㄷㄷ",
+      "my_channel_context": "내 7일 평균 48.2K회 · 지속률 34.1% / 경쟁사 대비 +60%"
     },
     {
-      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 지금 봐야 함",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "S402tNrNeg4",
-      "source": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "my_channel_context": "내 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 대비 +115%"
-    },
-    {
-      "title": "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "ngRlq-VJ_zY",
-      "source": "Ranking the best use cases for AI in business",
-      "my_channel_context": "내 7일 평균 46.1K회 · 지속률 34.2% / 경쟁사 대비 +115%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "j4GlKkwraq4",
+      "source": "클로드 코드 고수 프롬프트 — 같은 등대 장면, 한 줄은 13가지 중 6가지만 맞췄습니다",
+      "my_channel_context": "내 7일 평균 48.2K회 · 지속률 34.1% / 경쟁사 대비 +60%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "ChatGPT",
-      "count": 6,
-      "avg_view_count": 49127,
-      "avg_engagement_rate": 0.0265904007224189,
-      "avg_like_count": 849,
-      "avg_comment_count": 101,
+      "label": "Claude",
+      "count": 2,
+      "avg_view_count": 2220,
+      "avg_engagement_rate": 0.01861004814270676,
+      "avg_like_count": 26,
+      "avg_comment_count": 15,
       "source_titles": [
-        "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
-        "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-        "Ranking the best use cases for AI in business"
+        "클로드 사용량까지 따라잡은 구글 근황 ㄷㄷ",
+        "클로드 코드 고수 프롬프트 — 같은 등대 장면, 한 줄은 13가지 중 6가지만 맞췄습니다"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/4U6uNznuO98/hqdefault.jpg",
-      "representative_video_id": "4U6uNznuO98",
-      "representative_title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)"
+      "thumbnail_url": "https://i.ytimg.com/vi/lhQtNUOCnu0/hqdefault.jpg",
+      "representative_video_id": "lhQtNUOCnu0",
+      "representative_title": "클로드 사용량까지 따라잡은 구글 근황 ㄷㄷ"
     },
     {
-      "label": "Claude",
-      "count": 6,
-      "avg_view_count": 16709,
-      "avg_engagement_rate": 0.025008559907119626,
-      "avg_like_count": 410,
+      "label": "Notion",
+      "count": 2,
+      "avg_view_count": 460,
+      "avg_engagement_rate": 0.03236140522343487,
+      "avg_like_count": 6,
+      "avg_comment_count": 2,
+      "source_titles": [
+        "클로드 역할 프롬프트 — 뛰어난 회계사야 한 줄, 15번 돌려 보니 정답을 가른 건 모델이었습니다",
+        "시네마틱 스킬 — 클로드 코드 혼자 27분 걸린 60초 다큐가 13분으로"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SIrSq4FlVVo/hqdefault.jpg",
+      "representative_video_id": "SIrSq4FlVVo",
+      "representative_title": "클로드 역할 프롬프트 — 뛰어난 회계사야 한 줄, 15번 돌려 보니 정답을 가른 건 모델이었습니다"
+    },
+    {
+      "label": "자동차",
+      "count": 1,
+      "avg_view_count": 191991,
+      "avg_engagement_rate": 0.016490356318785777,
+      "avg_like_count": 2384,
+      "avg_comment_count": 782,
+      "source_titles": [
+        "이거 정말 위험합니다.. 현대 기아차가 시속 80km까지만 멈추는 이유 [크루즈 긴급제동]"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MVIDO49x1Aw/hqdefault.jpg",
+      "representative_video_id": "MVIDO49x1Aw",
+      "representative_title": "이거 정말 위험합니다.. 현대 기아차가 시속 80km까지만 멈추는 이유 [크루즈 긴급제동]"
+    },
+    {
+      "label": "실제로",
+      "count": 1,
+      "avg_view_count": 137016,
+      "avg_engagement_rate": 0.007531967069539324,
+      "avg_like_count": 902,
+      "avg_comment_count": 130,
+      "source_titles": [
+        "실제로 돌려보니 미쳤습니다... 용량만 보고 사면 후회 | 맥북 프로·RTX 스파크에 Qwen4 올려보니 갈린 메모리 대역폭 전쟁 | 퀄컴 HBC 개발 왜?"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bcksryORmow/hqdefault.jpg",
+      "representative_video_id": "bcksryORmow",
+      "representative_title": "실제로 돌려보니 미쳤습니다... 용량만 보고 사면 후회 | 맥북 프로·RTX 스파크에 Qwen4 올려보니 갈린 메모리 대역폭 전쟁 | 퀄컴 HBC 개발 왜?"
+    },
+    {
+      "label": "AI교육",
+      "count": 1,
+      "avg_view_count": 39764,
+      "avg_engagement_rate": 0.009581531033095262,
+      "avg_like_count": 356,
+      "avg_comment_count": 25,
+      "source_titles": [
+        "EBS가 일냈다, 전 국민 AI 무료! I EBS AI이솦 총정리"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/dxWkSlGhonw/hqdefault.jpg",
+      "representative_video_id": "dxWkSlGhonw",
+      "representative_title": "EBS가 일냈다, 전 국민 AI 무료! I EBS AI이솦 총정리"
+    },
+    {
+      "label": "메모리",
+      "count": 1,
+      "avg_view_count": 26255,
+      "avg_engagement_rate": 0.011502570938868787,
+      "avg_like_count": 288,
       "avg_comment_count": 14,
       "source_titles": [
-        "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
-        "GrokBot can run your whole business",
-        "그냥 미친 역대급 오픈소스 신모델 큐웬 4.. 알리바바가 공짜로 풀어버렸습니다.. ㄷㄷ"
+        "AI 메모리 스토리지 경쟁이 완전 바뀝니다... KV 캐시가 HBM에서 밀려나 다시 계산되는 이유 | 메모리·스토리지 회사가 AI 계산값 보관을 놓고 경쟁하는 이유"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/xwLdWewSymg/hqdefault.jpg",
-      "representative_video_id": "xwLdWewSymg",
-      "representative_title": "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등"
+      "thumbnail_url": "https://i.ytimg.com/vi/hFy1HrokNzw/hqdefault.jpg",
+      "representative_video_id": "hFy1HrokNzw",
+      "representative_title": "AI 메모리 스토리지 경쟁이 완전 바뀝니다... KV 캐시가 HBM에서 밀려나 다시 계산되는 이유 | 메모리·스토리지 회사가 AI 계산값 보관을 놓고 경쟁하는 이유"
     },
     {
-      "label": "엔비디아",
+      "label": "협박하면",
       "count": 1,
-      "avg_view_count": 57752,
-      "avg_engagement_rate": 0.015428037124255438,
-      "avg_like_count": 794,
-      "avg_comment_count": 97,
+      "avg_view_count": 18019,
+      "avg_engagement_rate": 0.007270103779344026,
+      "avg_like_count": 109,
+      "avg_comment_count": 22,
       "source_titles": [
-        "엔비디아 회계부정 이슈까지 또?!.. 15분으로 이슈 다 정리합니다."
+        "👮‍♂️🚨 AI 협박하면 경찰이 잡으러 온다 ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/IWIvX0vkUE8/hqdefault.jpg",
-      "representative_video_id": "IWIvX0vkUE8",
-      "representative_title": "엔비디아 회계부정 이슈까지 또?!.. 15분으로 이슈 다 정리합니다."
+      "thumbnail_url": "https://i.ytimg.com/vi/ZwPlpD-bK9A/hqdefault.jpg",
+      "representative_video_id": "ZwPlpD-bK9A",
+      "representative_title": "👮‍♂️🚨 AI 협박하면 경찰이 잡으러 온다 ㄷㄷ"
     },
     {
-      "label": "세계를",
+      "label": "Gemini",
       "count": 1,
-      "avg_view_count": 14531,
-      "avg_engagement_rate": 0.0184433280572569,
-      "avg_like_count": 237,
-      "avg_comment_count": 31,
-      "source_titles": [
-        "세계를 위협하는 AI..\"수장들은 벙커로.. 우리는 생필품 준비하라고?\""
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/66zRRJeFo9s/hqdefault.jpg",
-      "representative_video_id": "66zRRJeFo9s",
-      "representative_title": "세계를 위협하는 AI..\"수장들은 벙커로.. 우리는 생필품 준비하라고?\""
-    },
-    {
-      "label": "monetization",
-      "count": 1,
-      "avg_view_count": 8647,
-      "avg_engagement_rate": 0.03249681970625651,
-      "avg_like_count": 239,
+      "avg_view_count": 13914,
+      "avg_engagement_rate": 0.024795170332039672,
+      "avg_like_count": 303,
       "avg_comment_count": 42,
       "source_titles": [
-        "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5"
+        "구글 나노바나나 3 미쳤습니다.. 이미지 생성 판도 뒤집힘   ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/B2e6hsOx9Yc/hqdefault.jpg",
-      "representative_video_id": "B2e6hsOx9Yc",
-      "representative_title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5"
-    },
-    {
-      "label": "수익화",
-      "count": 1,
-      "avg_view_count": 6150,
-      "avg_engagement_rate": 0.032682926829268294,
-      "avg_like_count": 180,
-      "avg_comment_count": 21,
-      "source_titles": [
-        "Real Steel in Real Life!"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/F3-3L9NtaeY/hqdefault.jpg",
-      "representative_video_id": "F3-3L9NtaeY",
-      "representative_title": "Real Steel in Real Life!"
-    },
-    {
-      "label": "AI제조",
-      "count": 1,
-      "avg_view_count": 3562,
-      "avg_engagement_rate": 0.0039303761931499155,
-      "avg_like_count": 10,
-      "avg_comment_count": 4,
-      "source_titles": [
-        "테슬라 모델 Y의 뒤쪽 하부가 금형에서 한 덩어리로 나오는 과정"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/aKKbvEuIbe0/hqdefault.jpg",
-      "representative_video_id": "aKKbvEuIbe0",
-      "representative_title": "테슬라 모델 Y의 뒤쪽 하부가 금형에서 한 덩어리로 나오는 과정"
-    },
-    {
-      "label": "반도체",
-      "count": 1,
-      "avg_view_count": 2190,
-      "avg_engagement_rate": 0.005936073059360731,
-      "avg_like_count": 13,
-      "avg_comment_count": 0,
-      "source_titles": [
-        "SK하이닉스가 메모리에서 열만 통과하는 길을 만든 이유"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ZLBRBbJckeM/hqdefault.jpg",
-      "representative_video_id": "ZLBRBbJckeM",
-      "representative_title": "SK하이닉스가 메모리에서 열만 통과하는 길을 만든 이유"
+      "thumbnail_url": "https://i.ytimg.com/vi/IxHNk8dn-Y0/hqdefault.jpg",
+      "representative_video_id": "IxHNk8dn-Y0",
+      "representative_title": "구글 나노바나나 3 미쳤습니다.. 이미지 생성 판도 뒤집힘   ㄷㄷ"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "4U6uNznuO98",
-      "channel_name": "Jeff Su",
-      "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
-      "thumbnail_url": "https://i.ytimg.com/vi/4U6uNznuO98/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=4U6uNznuO98",
-      "published_at": "2026-12-07T13:00:33Z",
-      "view_count": 197857,
-      "like_count": 3173,
-      "comment_count": 282,
-      "engagement_rate": 0.017462106470834998,
-      "topic_cluster": "ChatGPT",
-      "summary": "Google Gemini의 기능을 확장하는 Antigravity 도구 활용법과 일상 업무에 적합한 모델 설정, 내장 스킬 및 개인정보 보호 설정 방법을 다룬다. 사…",
-      "comment_signal": "This is the kind of content the internet needs.",
-      "hook_type": "문제 해결"
+      "video_id": "MVIDO49x1Aw",
+      "channel_name": "테크몽 Techmong",
+      "title": "이거 정말 위험합니다.. 현대 기아차가 시속 80km까지만 멈추는 이유 [크루즈 긴급제동]",
+      "thumbnail_url": "https://i.ytimg.com/vi/MVIDO49x1Aw/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=MVIDO49x1Aw",
+      "published_at": "2026-12-08T11:00:07Z",
+      "view_count": 191991,
+      "like_count": 2384,
+      "comment_count": 782,
+      "engagement_rate": 0.016490356318785777,
+      "topic_cluster": "자동차",
+      "summary": "현대·기아차의 크루즈 긴급제동 시스템이 특정 속도 이상에서 작동하지 않는 안전 평가 기준과 테슬라와의 차이점을 분석했다.",
+      "comment_signal": "결국 최소한의 시험만 통과하면 된다는 마인드가 이 참사를 불러 온 듯.",
+      "hook_type": "긴급성"
     },
     {
-      "video_id": "S402tNrNeg4",
-      "channel_name": "AI Explained",
-      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "thumbnail_url": "https://i.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "published_at": "2026-12-07T15:40:40Z",
-      "view_count": 88714,
-      "like_count": 1638,
-      "comment_count": 324,
-      "engagement_rate": 0.02211601325608134,
-      "topic_cluster": "ChatGPT",
-      "summary": "NSA가 AI 모델의 보안을 위해 규제를 검토하고 오픈AI와 앤트로픽 등 주요 연구소가 대응하는 상황을 다룬다. AI가 암호학에 미치는 위험과 인류가 기술의 통제권…",
-      "comment_signal": "5 years ago \"People must remain in control of the future\" as a headline was a sci-fi trope in a…",
-      "hook_type": "강한 주장"
+      "video_id": "bcksryORmow",
+      "channel_name": "안될공학 - IT 테크 신기술",
+      "title": "실제로 돌려보니 미쳤습니다... 용량만 보고 사면 후회 | 맥북 프로·RTX 스파크에 Qwen4 올려보니 갈린 메모리 대역폭 전쟁 | 퀄컴 HBC 개발 왜?",
+      "thumbnail_url": "https://i.ytimg.com/vi/bcksryORmow/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=bcksryORmow",
+      "published_at": "2026-12-08T10:16:42Z",
+      "view_count": 137016,
+      "like_count": 902,
+      "comment_count": 130,
+      "engagement_rate": 0.007531967069539324,
+      "topic_cluster": "실제로",
+      "summary": "Qwen4-35B-A3B 모델을 통해 메모리 대역폭이 로컬 AI 성능에 미치는 영향을 비교하며, 램 용량뿐만 아니라 하드웨어 대역폭 사양이 중요함을 강조한다.",
+      "comment_signal": "가장 큰 병목은 제 통장 같습니다....",
+      "hook_type": "솔직 검증"
     },
     {
-      "video_id": "IWIvX0vkUE8",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "엔비디아 회계부정 이슈까지 또?!.. 15분으로 이슈 다 정리합니다.",
-      "thumbnail_url": "https://i.ytimg.com/vi/IWIvX0vkUE8/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=IWIvX0vkUE8",
-      "published_at": "2026-12-07T23:24:55Z",
-      "view_count": 57752,
-      "like_count": 794,
-      "comment_count": 97,
-      "engagement_rate": 0.015428037124255438,
-      "topic_cluster": "엔비디아",
-      "summary": "엔비디아 회계 부정 이슈 가능성과 주가 전망을 15분 안에 정리하며, 시장의 우려와 향후 전망을 분석합니다.",
-      "comment_signal": "ㅋㅋ 늘 걱정하지 말라는 롱 포지션 ~ 좋습니다 쭈욱 밀고 가즈아 ~",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "xwLdWewSymg",
+      "video_id": "dxWkSlGhonw",
       "channel_name": "조코딩 JoCoding",
-      "title": "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
-      "thumbnail_url": "https://i.ytimg.com/vi/xwLdWewSymg/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=xwLdWewSymg",
-      "published_at": "2026-12-07T13:00:07Z",
-      "view_count": 46201,
-      "like_count": 448,
-      "comment_count": 19,
-      "engagement_rate": 0.01010800632020952,
-      "topic_cluster": "Claude",
-      "summary": "최신 AI 뉴스인 디자인 특화 모델, 암호학 위기 대응 성명, Qwen4 및 Gemini 4 시리즈, 그리고 다양한 멀티모달 생성 도구들을 소개한다. 기술적 발전과…",
-      "comment_signal": "현시점 국내 유튜브 채널 중 제일 유익함",
+      "title": "EBS가 일냈다, 전 국민 AI 무료! I EBS AI이솦 총정리",
+      "thumbnail_url": "https://i.ytimg.com/vi/dxWkSlGhonw/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=dxWkSlGhonw",
+      "published_at": "2026-12-08T11:15:35Z",
+      "view_count": 39764,
+      "like_count": 356,
+      "comment_count": 25,
+      "engagement_rate": 0.009581531033095262,
+      "topic_cluster": "AI교육",
+      "summary": "EBS의 AI 학습 플랫폼 'AI이솦'이 리뉴얼되어 사용자 역량 진단, 맞춤형 학습 콘텐츠, 코딩 및 AI 실습 기능을 무료로 제공한다.",
+      "comment_signal": "수신료의 가치는 EBS만 노력하는듯",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "H8ezCVwm-C4",
-      "channel_name": "Dan Martell",
-      "title": "GrokBot can run your whole business",
-      "thumbnail_url": "https://i.ytimg.com/vi/H8ezCVwm-C4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=H8ezCVwm-C4",
-      "published_at": "2026-12-07T15:06:47Z",
-      "view_count": 36989,
-      "like_count": 1843,
-      "comment_count": 21,
-      "engagement_rate": 0.05039336018816405,
-      "topic_cluster": "Claude",
-      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "Im thinking of using Duet instead of grok, thoughts? My entire biz runs on claude.",
+      "video_id": "hFy1HrokNzw",
+      "channel_name": "안될공학 - IT 테크 신기술",
+      "title": "AI 메모리 스토리지 경쟁이 완전 바뀝니다... KV 캐시가 HBM에서 밀려나 다시 계산되는 이유 | 메모리·스토리지 회사가 AI 계산값 보관을 놓고 경쟁하는 이유",
+      "thumbnail_url": "https://i.ytimg.com/vi/hFy1HrokNzw/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=hFy1HrokNzw",
+      "published_at": "2026-12-09T02:30:21Z",
+      "view_count": 26255,
+      "like_count": 288,
+      "comment_count": 14,
+      "engagement_rate": 0.011502570938868787,
+      "topic_cluster": "메모리",
+      "summary": "AI의 KV 캐시를 HBM에서 더 저렴한 스토리지로 계층화하여 저장하는 기술을 통해, 반복 질문 시 응답 속도를 효율적으로 개선하는 메모리 솔루션을 다룬다.",
+      "comment_signal": "좋은 내용 잘 보고 있습니다. 유익한 영상 올려주셔서 정말 고맙습니다!",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "ZwPlpD-bK9A",
+      "channel_name": "조코딩 JoCoding",
+      "title": "👮‍♂️🚨 AI 협박하면 경찰이 잡으러 온다 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/ZwPlpD-bK9A/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=ZwPlpD-bK9A",
+      "published_at": "2026-12-08T09:00:07Z",
+      "view_count": 18019,
+      "like_count": 109,
+      "comment_count": 22,
+      "engagement_rate": 0.007270103779344026,
+      "topic_cluster": "협박하면",
+      "summary": "AI를 활용한 협박이나 위협 행위가 법적인 처벌 대상이 될 수 있음을 경고하는 내용을 담고 있다.",
+      "comment_signal": "앤트로픽이 제일 염병이 심한 듯",
       "hook_type": "문제 해결"
     }
   ]
