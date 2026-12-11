@@ -1,262 +1,251 @@
 {
-  "digest_date": "2026-12-10",
-  "generated_at": "2026-12-10T11:15:36+00:00",
-  "summary": "최근 24시간 영상 15개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 'Sneaky AI Breakthroughs Everybody Missed'는 조회수 63.3K, 참여율 2.2%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 47.1K회 · 지속률 33.8% / 경쟁사 평균 15.0K회 (격차 +213%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/10\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Matt Wolfe] 63.3K뷰 · 참여율 2.2%\n   Sneaky AI Breakthroughs Everybody Missed\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/Bf2pAcn394M\n\n2. AI 핵심 · [Matt Wolfe] 33.5K뷰 · 참여율 2.0%\n   Honest review of the \"most realistic\" AI ever...\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/tFy9VPSs1Xw\n\n3. AI 핵심 · [Futurepedia] 28.9K뷰 · 참여율 1.3%\n   AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT\n   ↳ Claude, Gemini, ChatGPT 세 가지 AI 모델로 동일한 5가지 모션 그래픽 과제를 수행하여, 프롬프트만으로 얼마나 효과적으로 3D 애니메이션을 생성하는지 비교 분석합니다.\n   https://youtu.be/5ZipC9Qd5Ns\n\n4. AI 핵심 · [성공지식백과] 20.8K뷰 · 참여율 1.5%\n   구글 나노바나나 3로 3D 웹사이트 통째로 뽑는 미친 오픈소스.. ㄷㄷ\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/QggjeDfqSQQ\n\n5. AI 핵심 · [AI Samson] 14.9K뷰 · 참여율 2.6%\n   Nano Banana 3 is FINALLY Here: Full-Testing Realism + Restrictions\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/XzWHbeyDPZ0\n\n6. AI 핵심 · [조코딩 JoCoding] 11.5K뷰 · 참여율 1.9%\n   100만토큰 컨택스트 지원하는 오픈소스 모델...무검열도 된다??\n   ↳ 100만 토큰의 압도적인 컨택스트를 지원하는 오픈소스 AI 모델 Qwen1.5-72B-Chat의 성능과 무검열 가능성을 실험하고, 기존 모델들과 비교합니다.\n   https://youtu.be/gmDJF1nI29k\n\n7. AI 핵심 · [조코딩 JoCoding] 6.3K뷰 · 참여율 1.3%\n   어떤 AI가 가장 사업을 잘 할까?\n   ↳ 다양한 AI 에이전트(GPT-4o, Claude 3 Opus, Gemini Pro)를 활용하여 실제 사업을 구체화하고 수익을 창출하는 과정을 비교 실험하며, 어떤 AI가 사업가에게 가장 효율적인 도구인지 검증합니다.\n   https://youtu.be/LNPv0J4osN0\n\n8. AI 핵심 · [조코딩 JoCoding] 1.1K뷰 · 참여율 1.3%\n   이젠 VR용 영상도 생성이 가능하다??\n   ↳ AI 기술 발전으로 VR 환경에 최적화된 3D 영상을 생성하는 가능성을 탐구하고, 실제 시연을 통해 그 잠재력을 보여줍니다.\n   https://youtu.be/b1al8vVeYvk\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 674뷰 · 참여율 5.3%\n   깔아 둘 스킬 5개 — 클로드 코드에 그중 AI 검색 스킬을 깔았더니 홈페이지 20점이 55점으로\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/o_ZTYeL54sY\n\n10. AI 핵심 · [조코딩 JoCoding] 229뷰 · 참여율 0.4%\n   일론머스크가 만든 사람처럼 게임하는 AI ㄷㄷ\n   ↳ 일론 머스크가 개발한 AI가 사람처럼 게임하는 장면을 보여주며, AI 발전의 놀라운 가능성을 전달하는 영상입니다.\n   https://youtu.be/pjbaIiJoK84\n\n📈 스마트대디 어제 실적\n조회수 35.7K (↓24% vs 7일 평균) | 구독 +71\n시청 지속률 31.9% | 평균 시청 2분 47초\n경쟁사 평균 15.0K회 대비 내 7일 평균 +213%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 15,
-  "total_recent_video_count": 22,
+  "digest_date": "2026-12-11",
+  "generated_at": "2026-12-11T12:01:00+00:00",
+  "summary": "최근 24시간 영상 13개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Gemini'입니다. 특히 '오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ'는 조회수 334.1K, 참여율 0.7%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Gemini' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.\n[내 채널] 7일 평균 44.8K회 · 지속률 32.8% / 경쟁사 평균 47.7K회 (격차 -6%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/11\n\n📊 총 10개 | AI 핵심 9 · 인접 AI 1 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 16.1K뷰 · 참여율 2.8%\n   앤트로픽이 공개한 LLM 성능 높여주는 오픈소스\n   ↳ 앤트로픽이 공개한 새로운 오픈소스 LLM 모델(Claude 3)의 성능을 기존 GPT 모델 및 다른 오픈소스 모델과 비교하며, 특히 RAG 시스템에서의 활용 가능성을 중심으로 설명합니다.\n   https://youtu.be/nOI1jhW8bl0\n\n2. AI 핵심 · [조코딩 JoCoding] 4.5K뷰 · 참여율 2.6%\n   모든걸 벡터 SVG로 바꿔주는 오픈소스\n   ↳ AI 기반 오픈소스 벡터 변환 도구인 Vectorizer를 사용하여 일반 이미지(JPG, PNG)를 고품질 SVG 벡터 파일로 변환하는 과정을 실험하고, 기존 방식과의 결과물을 비교 분석합니다.\n   https://youtu.be/fze72TGdx6I\n\n3. AI 핵심 · [조코딩 JoCoding] 3.5K뷰 · 참여율 3.3%\n   좋은 웹사이트 디자인을 그대로 가져올 수 있는 스킬 공개 ㄷㄷ\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/rgd5nzDMbto\n\n4. AI 핵심 · [AI Samson] 1.9K뷰 · 참여율 4.5%\n   This NEW AI Video is BETTER and Cheaper! (Full-Testing)\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/Ue8Nvnoxrcs\n\n5. AI 핵심 · [The AI Automators] 1.6K뷰 · 참여율 1.3%\n   Nano Banana 3 Is Here, And It's a Beast!\n   ↳ 이 영상은 agents 이슈를 실전 데모 형식으로 압축해서, 지금 왜 중요하고 어떻게 활용할 수 있는지 보여줍니다.\n   https://youtu.be/8hFG7TYoEl4\n\n6. AI 핵심 · [조코딩 JoCoding] 1.6K뷰 · 참여율 1.3%\n   사람이 쓴 논문을 AI가 파묘하고있다 ㄷㄷ\n   ↳ AI가 인간이 쓴 논문을 검증하는 수준까지 발전했으며, 특히 Perplexity AI가 특정 논문의 내용을 인간처럼 요약하고 분석하는 능력이 뛰어나다는 것을 보여주며, 이러한 AI 발전이 연구 및 검증 방식에 혁신…\n   https://youtu.be/25vwSgyYZJg\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 917뷰 · 참여율 2.4%\n   제미나이 태스크 — 유료 비서 기능이 한국도 무료, 한 문장이면 끝까지 해 놓는다고 합니다\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/2Ai-dp2FxjU\n\n8. AI 핵심 · [조코딩 JoCoding] 336뷰 · 참여율 10.1%\n   당장 준비하세요. 3년 뒤 세상은 이렇게 바뀝니다 | EBS 넥스트 비전, AI 사피엔스 총정리\n   ↳ EBS가 세계적인 AI 석학 14인의 강연과 다큐멘터리를 집대성하여 AGI의 등장 시점, 미래 교육 및 일자리 변화, AI와의 관계, 통제 가능성 등 AI 시대의 핵심 쟁점과 전망을 총정리합니다.\n   https://youtu.be/TjPl2P_8OQ4\n\n9. AI 핵심 · [동테크] 92뷰 · 참여율 10.9%\n   음성 편집은 캡컷에서 전부 해결됩니다 | Seed Audio 1.5\n   ↳ 캡컷 PC의 Seed Audio 1.5를 활용하여 AI 효과음, 내레이션, 배경음악까지 한 번에 제작하는 방법을 시연하며, 프롬프트 작성 팁과 실제 적용 사례를 보여준다.\n   https://youtu.be/eCNS8pCzcyI\n\n10. AI 인접 · [ITSub잇섭] 334.1K뷰 · 참여율 0.7%\n   오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ\n   ↳ *해당 제품은 엠바고 전 '젠틀몬스터'에서 제공받았습니다.\n   https://youtu.be/rFAlD5tloP0\n\n📈 스마트대디 어제 실적\n조회수 37.8K (↓16% vs 7일 평균) | 구독 +90\n시청 지속률 31.9% | 평균 시청 2분 42초\n경쟁사 평균 47.7K회 대비 내 7일 평균 -6%\n\n💡 VS 각도: Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 13,
+  "total_recent_video_count": 16,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 15021.0,
-  "average_engagement_rate": 0.030326350320693942,
-  "average_like_count": 297.0,
+  "average_view_count": 47653.0,
+  "average_engagement_rate": 0.0374477837420948,
+  "average_like_count": 369.0,
   "average_comment_count": 32.0,
-  "best_video_id": "Bf2pAcn394M",
-  "best_topic": "Claude",
+  "best_video_id": "rFAlD5tloP0",
+  "best_topic": "Gemini",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 10.7K, 평균 참여율 2.7%입니다.",
-    "최고 실적 영상은 'Sneaky AI Breakthroughs Everybody Missed'이며 문제 해결 훅과 사례 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 5회, Gemini 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Gemini'이며 2개 영상, 평균 조회수 99.5K, 평균 참여율 1.4%입니다.",
+    "최고 실적 영상은 '오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ'이며 긴급성 훅과 뉴스 분석 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Gemini 4회, Claude 2회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Claude",
-    "훅: 문제 해결",
-    "포맷: 사례 분석",
-    "기준 채널: Matt Wolfe"
+    "주제: Gemini",
+    "훅: 긴급성",
+    "포맷: 뉴스 분석",
+    "기준 채널: ITSub잇섭"
   ],
   "title_suggestions": [
-    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
+    "Gemini vs ChatGPT, 직장인이 1주일 써보니 이렇게 달랐다",
+    "구글 AI 직접 실험 결과 — 이게 진짜 되네? 안되네?",
+    "Gemini 써봤더니... 광고 말고 진짜 솔직 비교"
   ],
   "recommendations": [
     {
-      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+      "title": "Gemini vs ChatGPT, 직장인이 1주일 써보니 이렇게 달랐다",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "QggjeDfqSQQ",
-      "source": "구글 나노바나나 3로 3D 웹사이트 통째로 뽑는 미친 오픈소스.. ㄷㄷ",
-      "my_channel_context": "내 7일 평균 47.1K회 · 지속률 33.8% / 경쟁사 대비 +213%"
+      "angle": "'Gemini'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Gemini 바로 해결",
+      "reason": "Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.",
+      "source_video_id": "VdKqEnwIqOM",
+      "source": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
+      "my_channel_context": "내 7일 평균 44.8K회 · 지속률 32.8% / 경쟁사 대비 -6%"
     },
     {
-      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-      "hook": "첫 15초에 '이번 업데이트에서 진짜 써볼 만한 것만 추려준다'는 약속을 분명하게 주는 구조",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "XzWHbeyDPZ0",
-      "source": "Nano Banana 3 is FINALLY Here: Full-Testing Realism + Restrictions",
-      "my_channel_context": "내 7일 평균 47.1K회 · 지속률 33.8% / 경쟁사 대비 +213%"
-    },
-    {
-      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
+      "title": "구글 AI 직접 실험 결과 — 이게 진짜 되네? 안되네?",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "LNPv0J4osN0",
-      "source": "어떤 AI가 가장 사업을 잘 할까?",
-      "my_channel_context": "내 7일 평균 47.1K회 · 지속률 33.8% / 경쟁사 대비 +213%"
+      "angle": "'Gemini'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Gemini 바로 해결",
+      "reason": "Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.",
+      "source_video_id": "2Ai-dp2FxjU",
+      "source": "제미나이 태스크 — 유료 비서 기능이 한국도 무료, 한 문장이면 끝까지 해 놓는다고 합니다",
+      "my_channel_context": "내 7일 평균 44.8K회 · 지속률 32.8% / 경쟁사 대비 -6%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "Claude",
-      "count": 4,
-      "avg_view_count": 10657,
-      "avg_engagement_rate": 0.026771577088765784,
-      "avg_like_count": 185,
-      "avg_comment_count": 17,
-      "source_titles": [
-        "구글 나노바나나 3로 3D 웹사이트 통째로 뽑는 미친 오픈소스.. ㄷㄷ",
-        "Nano Banana 3 is FINALLY Here: Full-Testing Realism + Restrictions",
-        "어떤 AI가 가장 사업을 잘 할까?"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/QggjeDfqSQQ/hqdefault.jpg",
-      "representative_video_id": "QggjeDfqSQQ",
-      "representative_title": "구글 나노바나나 3로 3D 웹사이트 통째로 뽑는 미친 오픈소스.. ㄷㄷ"
-    },
-    {
-      "label": "ChatGPT",
+      "label": "Gemini",
       "count": 2,
-      "avg_view_count": 14556,
-      "avg_engagement_rate": 0.0089177042923336,
-      "avg_like_count": 176,
-      "avg_comment_count": 20,
+      "avg_view_count": 99509,
+      "avg_engagement_rate": 0.013754841588384437,
+      "avg_like_count": 334,
+      "avg_comment_count": 25,
       "source_titles": [
-        "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
-        "일론머스크가 만든 사람처럼 게임하는 AI ㄷㄷ"
+        "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
+        "제미나이 태스크 — 유료 비서 기능이 한국도 무료, 한 문장이면 끝까지 해 놓는다고 합니다"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/5ZipC9Qd5Ns/hqdefault.jpg",
-      "representative_video_id": "5ZipC9Qd5Ns",
-      "representative_title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT"
+      "thumbnail_url": "https://i.ytimg.com/vi/VdKqEnwIqOM/hqdefault.jpg",
+      "representative_video_id": "VdKqEnwIqOM",
+      "representative_title": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?"
     },
     {
-      "label": "Arc",
-      "count": 1,
-      "avg_view_count": 63333,
-      "avg_engagement_rate": 0.021552745014447445,
-      "avg_like_count": 1269,
-      "avg_comment_count": 96,
+      "label": "Claude",
+      "count": 2,
+      "avg_view_count": 8851,
+      "avg_engagement_rate": 0.02078974349194587,
+      "avg_like_count": 236,
+      "avg_comment_count": 1,
       "source_titles": [
-        "Sneaky AI Breakthroughs Everybody Missed"
+        "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스",
+        "Nano Banana 3 Is Here, And It's a Beast!"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg",
-      "representative_video_id": "Bf2pAcn394M",
-      "representative_title": "Sneaky AI Breakthroughs Everybody Missed"
+      "thumbnail_url": "https://i.ytimg.com/vi/nOI1jhW8bl0/hqdefault.jpg",
+      "representative_video_id": "nOI1jhW8bl0",
+      "representative_title": "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스"
     },
     {
-      "label": "monetization",
+      "label": "오늘",
       "count": 1,
-      "avg_view_count": 33458,
-      "avg_engagement_rate": 0.019815888576723055,
-      "avg_like_count": 599,
-      "avg_comment_count": 64,
+      "avg_view_count": 334113,
+      "avg_engagement_rate": 0.006671395605678318,
+      "avg_like_count": 2078,
+      "avg_comment_count": 151,
       "source_titles": [
-        "Honest review of the \"most realistic\" AI ever..."
+        "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/tFy9VPSs1Xw/hqdefault.jpg",
-      "representative_video_id": "tFy9VPSs1Xw",
-      "representative_title": "Honest review of the \"most realistic\" AI ever..."
+      "thumbnail_url": "https://i.ytimg.com/vi/rFAlD5tloP0/hqdefault.jpg",
+      "representative_video_id": "rFAlD5tloP0",
+      "representative_title": "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ"
     },
     {
-      "label": "agents",
+      "label": "반도체",
       "count": 1,
-      "avg_view_count": 24838,
-      "avg_engagement_rate": 0.022948707625412675,
-      "avg_like_count": 540,
-      "avg_comment_count": 30,
+      "avg_view_count": 47886,
+      "avg_engagement_rate": 0.01681075888568684,
+      "avg_like_count": 638,
+      "avg_comment_count": 167,
       "source_titles": [
-        "I’ve been keeping a secret…"
+        "엔스케일 50조 데센 \"중지\".. 이대로 끝나나?"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/goojKkAct_U/hqdefault.jpg",
-      "representative_video_id": "goojKkAct_U",
-      "representative_title": "I’ve been keeping a secret…"
+      "thumbnail_url": "https://i.ytimg.com/vi/cUYS4aHP7Fk/hqdefault.jpg",
+      "representative_video_id": "cUYS4aHP7Fk",
+      "representative_title": "엔스케일 50조 데센 \"중지\".. 이대로 끝나나?"
     },
     {
-      "label": "AI모델",
+      "label": "How",
       "count": 1,
-      "avg_view_count": 11459,
-      "avg_engagement_rate": 0.018937080024434942,
-      "avg_like_count": 189,
-      "avg_comment_count": 28,
+      "avg_view_count": 8840,
+      "avg_engagement_rate": 0.067420814479638,
+      "avg_like_count": 567,
+      "avg_comment_count": 29,
       "source_titles": [
-        "100만토큰 컨택스트 지원하는 오픈소스 모델...무검열도 된다??"
+        "How to free up your time with AI in 2027"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/gmDJF1nI29k/hqdefault.jpg",
-      "representative_video_id": "gmDJF1nI29k",
-      "representative_title": "100만토큰 컨택스트 지원하는 오픈소스 모델...무검열도 된다??"
+      "thumbnail_url": "https://i.ytimg.com/vi/0lQVR7voOyg/hqdefault.jpg",
+      "representative_video_id": "0lQVR7voOyg",
+      "representative_title": "How to free up your time with AI in 2027"
     },
     {
-      "label": "디자인",
+      "label": "SVG",
       "count": 1,
-      "avg_view_count": 10020,
-      "avg_engagement_rate": 0.02405189620758483,
-      "avg_like_count": 201,
-      "avg_comment_count": 40,
+      "avg_view_count": 4484,
+      "avg_engagement_rate": 0.02631578947368421,
+      "avg_like_count": 117,
+      "avg_comment_count": 1,
       "source_titles": [
-        "나노바나나3 미친 기능...\"전문가들 다 죽는다\""
+        "모든걸 벡터 SVG로 바꿔주는 오픈소스"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/YrDf-ZpuOAo/hqdefault.jpg",
-      "representative_video_id": "YrDf-ZpuOAo",
-      "representative_title": "나노바나나3 미친 기능...\"전문가들 다 죽는다\""
+      "thumbnail_url": "https://i.ytimg.com/vi/fze72TGdx6I/hqdefault.jpg",
+      "representative_video_id": "fze72TGdx6I",
+      "representative_title": "모든걸 벡터 SVG로 바꿔주는 오픈소스"
     },
     {
-      "label": "100M",
+      "label": "좋은",
       "count": 1,
-      "avg_view_count": 6733,
-      "avg_engagement_rate": 0.06638942521907025,
-      "avg_like_count": 376,
-      "avg_comment_count": 71,
+      "avg_view_count": 3520,
+      "avg_engagement_rate": 0.03295454545454545,
+      "avg_like_count": 113,
+      "avg_comment_count": 3,
       "source_titles": [
-        "$100M CEO ranks AI tasks from easy to hard"
+        "좋은 웹사이트 디자인을 그대로 가져올 수 있는 스킬 공개 ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/vTxuc9n5zgo/hqdefault.jpg",
-      "representative_video_id": "vTxuc9n5zgo",
-      "representative_title": "$100M CEO ranks AI tasks from easy to hard"
+      "thumbnail_url": "https://i.ytimg.com/vi/rgd5nzDMbto/hqdefault.jpg",
+      "representative_video_id": "rgd5nzDMbto",
+      "representative_title": "좋은 웹사이트 디자인을 그대로 가져올 수 있는 스킬 공개 ㄷㄷ"
+    },
+    {
+      "label": "This",
+      "count": 1,
+      "avg_view_count": 1939,
+      "avg_engagement_rate": 0.04486848891181021,
+      "avg_like_count": 77,
+      "avg_comment_count": 10,
+      "source_titles": [
+        "This NEW AI Video is BETTER and Cheaper! (Full-Testing)"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ue8Nvnoxrcs/hqdefault.jpg",
+      "representative_video_id": "Ue8Nvnoxrcs",
+      "representative_title": "This NEW AI Video is BETTER and Cheaper! (Full-Testing)"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "Bf2pAcn394M",
-      "channel_name": "Matt Wolfe",
-      "title": "Sneaky AI Breakthroughs Everybody Missed",
-      "thumbnail_url": "https://i.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-      "published_at": "2026-12-09T15:30:31Z",
-      "view_count": 63333,
-      "like_count": 1269,
-      "comment_count": 96,
-      "engagement_rate": 0.021552745014447445,
-      "topic_cluster": "Arc",
-      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "Thank you for pointing out the Nuance Labs AI video chat avatar. I chatted with Nora. I was abs…",
+      "video_id": "rFAlD5tloP0",
+      "channel_name": "ITSub잇섭",
+      "title": "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/rFAlD5tloP0/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=rFAlD5tloP0",
+      "published_at": "2026-12-10T14:00:22Z",
+      "view_count": 334113,
+      "like_count": 2078,
+      "comment_count": 151,
+      "engagement_rate": 0.006671395605678318,
+      "topic_cluster": "오늘",
+      "summary": "*해당 제품은 엠바고 전 '젠틀몬스터'에서 제공받았습니다.",
+      "comment_signal": "잇섭님이 쓰니까 그냥 몬스터인데요",
+      "hook_type": "긴급성"
+    },
+    {
+      "video_id": "VdKqEnwIqOM",
+      "channel_name": "ITSub잇섭",
+      "title": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
+      "thumbnail_url": "https://i.ytimg.com/vi/VdKqEnwIqOM/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=VdKqEnwIqOM",
+      "published_at": "2026-12-11T08:40:35Z",
+      "view_count": 198101,
+      "like_count": 656,
+      "comment_count": 41,
+      "engagement_rate": 0.003518407277096027,
+      "topic_cluster": "Gemini",
+      "summary": "최첨단 젠틀몬스터 AI 글래스를 직접 구매하여 일상생활 속 다양한 상황에서 AI 기능의 한계를 실험하고, 무료/유료 버전 AI 성능 비교 및 실제 활용 가능성을 검…",
+      "comment_signal": "지금도 폰과 이어폰만 있으면 다 되는 기능을 굳이 화면도 없는 안경을 거금주고 살 필요가 있나싶다",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "tFy9VPSs1Xw",
-      "channel_name": "Matt Wolfe",
-      "title": "Honest review of the \"most realistic\" AI ever...",
-      "thumbnail_url": "https://i.ytimg.com/vi/tFy9VPSs1Xw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=tFy9VPSs1Xw",
-      "published_at": "2026-12-09T20:00:15Z",
-      "view_count": 33458,
-      "like_count": 599,
-      "comment_count": 64,
-      "engagement_rate": 0.019815888576723055,
-      "topic_cluster": "monetization",
-      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "I am genuinely scared now",
+      "video_id": "cUYS4aHP7Fk",
+      "channel_name": "월텍남 - 월스트리트 테크남",
+      "title": "엔스케일 50조 데센 \"중지\".. 이대로 끝나나?",
+      "thumbnail_url": "https://i.ytimg.com/vi/cUYS4aHP7Fk/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=cUYS4aHP7Fk",
+      "published_at": "2026-12-11T01:59:34Z",
+      "view_count": 47886,
+      "like_count": 638,
+      "comment_count": 167,
+      "engagement_rate": 0.01681075888568684,
+      "topic_cluster": "반도체",
+      "summary": "글로벌 AI 칩 시장의 절대 강자 엔비디아의 중국 수출 금지 조치와 그 여파, 그리고 기술 패권 경쟁의 미래를 분석하는 영상입니다.",
+      "comment_signal": "진짜 돌겠네요. 나름 미장 오랬동안 지켜보면서 미중 무역전쟁, 코로나 사태, 22년 하락장, 러우전쟁, 관세사태에 최근 이란전쟁까지 다 겪여봤지만 이번같은 장은 처음인 듯…",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "5ZipC9Qd5Ns",
-      "channel_name": "Futurepedia",
-      "title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
-      "thumbnail_url": "https://i.ytimg.com/vi/5ZipC9Qd5Ns/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
-      "published_at": "2026-12-09T15:04:38Z",
-      "view_count": 28882,
-      "like_count": 350,
-      "comment_count": 39,
-      "engagement_rate": 0.013468596357592965,
-      "topic_cluster": "ChatGPT",
-      "summary": "Claude, Gemini, ChatGPT 세 가지 AI 모델로 동일한 5가지 모션 그래픽 과제를 수행하여, 프롬프트만으로 얼마나 효과적으로 3D 애니메이션을 생성…",
-      "comment_signal": "I've wanted to make infographic videos for years, now that you've given it to me, I have no clu…",
-      "hook_type": "비교"
-    },
-    {
-      "video_id": "goojKkAct_U",
-      "channel_name": "Dan Martell",
-      "title": "I’ve been keeping a secret…",
-      "thumbnail_url": "https://i.ytimg.com/vi/goojKkAct_U/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=goojKkAct_U",
-      "published_at": "2026-12-09T16:00:09Z",
-      "view_count": 24838,
-      "like_count": 540,
-      "comment_count": 30,
-      "engagement_rate": 0.022948707625412675,
-      "topic_cluster": "agents",
-      "summary": "",
-      "comment_signal": "All right so 'Buy Back Your Time' with the old AI version. 'Let's Go to Grow\" is now the modern…",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "QggjeDfqSQQ",
-      "channel_name": "성공지식백과",
-      "title": "구글 나노바나나 3로 3D 웹사이트 통째로 뽑는 미친 오픈소스.. ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/QggjeDfqSQQ/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=QggjeDfqSQQ",
-      "published_at": "2026-12-09T20:26:54Z",
-      "view_count": 20826,
-      "like_count": 293,
-      "comment_count": 10,
-      "engagement_rate": 0.014549121290694324,
+      "video_id": "nOI1jhW8bl0",
+      "channel_name": "조코딩 JoCoding",
+      "title": "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스",
+      "thumbnail_url": "https://i.ytimg.com/vi/nOI1jhW8bl0/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=nOI1jhW8bl0",
+      "published_at": "2026-12-11T05:00:15Z",
+      "view_count": 16056,
+      "like_count": 451,
+      "comment_count": 2,
+      "engagement_rate": 0.02821375186846039,
       "topic_cluster": "Claude",
-      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "🔥🏔 사진 한 장이 3D 웹사이트로 바뀌는 구글 오픈소스, 힉스필드 구독 최대 70% 할인 👉 https://higgsfield.ai/ab/pnxgzb 영상에서 말씀드린…",
+      "summary": "앤트로픽이 공개한 새로운 오픈소스 LLM 모델(Claude 3)의 성능을 기존 GPT 모델 및 다른 오픈소스 모델과 비교하며, 특히 RAG 시스템에서의 활용 가능성…",
+      "comment_signal": "Rag쪽도 끝이네",
+      "hook_type": "긴급성"
+    },
+    {
+      "video_id": "0lQVR7voOyg",
+      "channel_name": "Dan Martell",
+      "title": "How to free up your time with AI in 2027",
+      "thumbnail_url": "https://i.ytimg.com/vi/0lQVR7voOyg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=0lQVR7voOyg",
+      "published_at": "2026-12-10T21:01:44Z",
+      "view_count": 8840,
+      "like_count": 567,
+      "comment_count": 29,
+      "engagement_rate": 0.067420814479638,
+      "topic_cluster": "How",
+      "summary": "AI 자유 워크숍에 등록하세요: https://vist.ly/5xvxb",
+      "comment_signal": "Ai",
       "hook_type": "문제 해결"
     }
   ]
