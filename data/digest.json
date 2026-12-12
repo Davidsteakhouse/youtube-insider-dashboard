@@ -1,252 +1,265 @@
 {
-  "digest_date": "2026-12-11",
-  "generated_at": "2026-12-11T12:01:00+00:00",
-  "summary": "최근 24시간 영상 13개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Gemini'입니다. 특히 '오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ'는 조회수 334.1K, 참여율 0.7%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Gemini' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.\n[내 채널] 7일 평균 44.8K회 · 지속률 32.8% / 경쟁사 평균 47.7K회 (격차 -6%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/11\n\n📊 총 10개 | AI 핵심 9 · 인접 AI 1 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 16.1K뷰 · 참여율 2.8%\n   앤트로픽이 공개한 LLM 성능 높여주는 오픈소스\n   ↳ 앤트로픽이 공개한 새로운 오픈소스 LLM 모델(Claude 3)의 성능을 기존 GPT 모델 및 다른 오픈소스 모델과 비교하며, 특히 RAG 시스템에서의 활용 가능성을 중심으로 설명합니다.\n   https://youtu.be/nOI1jhW8bl0\n\n2. AI 핵심 · [조코딩 JoCoding] 4.5K뷰 · 참여율 2.6%\n   모든걸 벡터 SVG로 바꿔주는 오픈소스\n   ↳ AI 기반 오픈소스 벡터 변환 도구인 Vectorizer를 사용하여 일반 이미지(JPG, PNG)를 고품질 SVG 벡터 파일로 변환하는 과정을 실험하고, 기존 방식과의 결과물을 비교 분석합니다.\n   https://youtu.be/fze72TGdx6I\n\n3. AI 핵심 · [조코딩 JoCoding] 3.5K뷰 · 참여율 3.3%\n   좋은 웹사이트 디자인을 그대로 가져올 수 있는 스킬 공개 ㄷㄷ\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/rgd5nzDMbto\n\n4. AI 핵심 · [AI Samson] 1.9K뷰 · 참여율 4.5%\n   This NEW AI Video is BETTER and Cheaper! (Full-Testing)\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/Ue8Nvnoxrcs\n\n5. AI 핵심 · [The AI Automators] 1.6K뷰 · 참여율 1.3%\n   Nano Banana 3 Is Here, And It's a Beast!\n   ↳ 이 영상은 agents 이슈를 실전 데모 형식으로 압축해서, 지금 왜 중요하고 어떻게 활용할 수 있는지 보여줍니다.\n   https://youtu.be/8hFG7TYoEl4\n\n6. AI 핵심 · [조코딩 JoCoding] 1.6K뷰 · 참여율 1.3%\n   사람이 쓴 논문을 AI가 파묘하고있다 ㄷㄷ\n   ↳ AI가 인간이 쓴 논문을 검증하는 수준까지 발전했으며, 특히 Perplexity AI가 특정 논문의 내용을 인간처럼 요약하고 분석하는 능력이 뛰어나다는 것을 보여주며, 이러한 AI 발전이 연구 및 검증 방식에 혁신…\n   https://youtu.be/25vwSgyYZJg\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 917뷰 · 참여율 2.4%\n   제미나이 태스크 — 유료 비서 기능이 한국도 무료, 한 문장이면 끝까지 해 놓는다고 합니다\n   ↳ 자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.\n   https://youtu.be/2Ai-dp2FxjU\n\n8. AI 핵심 · [조코딩 JoCoding] 336뷰 · 참여율 10.1%\n   당장 준비하세요. 3년 뒤 세상은 이렇게 바뀝니다 | EBS 넥스트 비전, AI 사피엔스 총정리\n   ↳ EBS가 세계적인 AI 석학 14인의 강연과 다큐멘터리를 집대성하여 AGI의 등장 시점, 미래 교육 및 일자리 변화, AI와의 관계, 통제 가능성 등 AI 시대의 핵심 쟁점과 전망을 총정리합니다.\n   https://youtu.be/TjPl2P_8OQ4\n\n9. AI 핵심 · [동테크] 92뷰 · 참여율 10.9%\n   음성 편집은 캡컷에서 전부 해결됩니다 | Seed Audio 1.5\n   ↳ 캡컷 PC의 Seed Audio 1.5를 활용하여 AI 효과음, 내레이션, 배경음악까지 한 번에 제작하는 방법을 시연하며, 프롬프트 작성 팁과 실제 적용 사례를 보여준다.\n   https://youtu.be/eCNS8pCzcyI\n\n10. AI 인접 · [ITSub잇섭] 334.1K뷰 · 참여율 0.7%\n   오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ\n   ↳ *해당 제품은 엠바고 전 '젠틀몬스터'에서 제공받았습니다.\n   https://youtu.be/rFAlD5tloP0\n\n📈 스마트대디 어제 실적\n조회수 37.8K (↓16% vs 7일 평균) | 구독 +90\n시청 지속률 31.9% | 평균 시청 2분 42초\n경쟁사 평균 47.7K회 대비 내 7일 평균 -6%\n\n💡 VS 각도: Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 13,
-  "total_recent_video_count": 16,
+  "digest_date": "2026-12-12",
+  "generated_at": "2026-12-12T12:17:33+00:00",
+  "summary": "최근 24시간 영상 15개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'OpenAI'입니다. 특히 '오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라'는 조회수 108.9K, 참여율 0.7%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'OpenAI' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 42.8K회 · 지속률 32.9% / 경쟁사 평균 22.2K회 (격차 +92%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/12\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [성공지식백과] 108.9K뷰 · 참여율 0.7%\n   오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라\n   ↳ 오픈AI의 GPT-6.3 아스트라는 타격음과 영상 움직임을 결합해 3D 궤적을 추정하는 등 멀티모달 분석 능력이 향상되었습니다. 지속 작업 모드 도입과 API 비용 최적화, 사용량 확대가 핵심 변화입니다.\n   https://youtu.be/_7szs2mYhDs\n\n2. AI 핵심 · [Matt Wolfe] 70.7K뷰 · 참여율 2.2%\n   AI News: 5 Things That Blew My Mind This Week\n   ↳ 구글의 나노바나나 3와 미드저니 V9 등 최신 AI 이미지 생성 도구들의 성능을 테스트하고, 리비안의 자율주행 및 로봇택시 계획 등 이번 주 주요 AI 기술 동향을 정리했습니다.\n   https://youtu.be/4jnAd8OTUCg\n\n3. AI 핵심 · [조코딩 JoCoding] 25.1K뷰 · 참여율 1.6%\n   일부러 개인정보를 유출하는 이유 ㄷㄷ\n   ↳ 사용자가 의도적으로 개인정보를 유출하는 행위가 발생하는 원인과 그에 따른 보안 위험성을 분석합니다.\n   https://youtu.be/kfcoClnYueE\n\n4. AI 핵심 · [Jeff Su] 18.5K뷰 · 참여율 2.2%\n   Stop wasting money on Gemini\n   ↳ 제미나이 사용 비용을 낭비하지 않기 위해 복잡한 하위 에이전트 구성보다는 네온(Neon) 모델을 직접 활용하는 것이 효율적임을 강조합니다.\n   https://youtu.be/bqKNRIo5QFk\n\n5. AI 핵심 · [Futurepedia] 13.5K뷰 · 참여율 1.3%\n   3 Brand New Claude Features - Explore, Profiles, and Apps\n   ↳ 클로드의 새로운 기능인 '익스플로어'를 통해 커스텀 아티팩트를 공유하고 수정하는 방법을 소개하며, 이를 데스크톱 앱으로 전환하는 활용법을 다룹니다.\n   https://youtu.be/xOf5t-UPcmQ\n\n6. AI 핵심 · [MattVidPro] 13.1K뷰 · 참여율 1.4%\n   Testing GPT-6.3 Astra LIVE — Give Me Your Hardest Prompt\n   ↳ 실시간 스트리밍을 통해 GPT-6.3 아스트라의 성능을 극한의 프롬프트로 검증하고, 기존 챗GPT 플러스 사용자에게 이 모델이 실질적인 가치를 제공하는지 평가합니다.\n   https://youtu.be/j0HGMlQw75Y\n\n7. AI 핵심 · [Matt Wolfe] 13.0K뷰 · 참여율 3.0%\n   This is blowing my mind (GPT-6.3 Astra)\n   ↳ GPT-6.3 아스트라의 최신 업데이트 소식을 다루며 해당 모델이 가져올 AI 기술 발전의 충격과 변화를 공유합니다.\n   https://youtu.be/-HajZWdnZ-s\n\n8. AI 핵심 · [The AI Advantage] 10.4K뷰 · 참여율 2.2%\n   Latest Insane Updates That Changed How I Use Claude\n   ↳ 클로드 프로젝트의 신규 기능 활용법과 아티팩트를 Mac 앱으로 변환하는 과정을 시연하며, 이를 통해 업무 생산성을 높이는 방법을 공유합니다.\n   https://youtu.be/QRmXjzWfMAo\n\n9. AI 핵심 · [성공지식백과] 8.4K뷰 · 참여율 1.0%\n   시댄스 꺾은 영상 AI 1위의 정체.. 알리바바 해피완 출시\n   ↳ 알리바바의 영상 생성 AI '해피완'을 활용해 사진 두 장으로 45초 영상을 만드는 방법을 소개하고, 힉스필드와의 연동 및 카메라 동선 설정 기술을 분석합니다.\n   https://youtu.be/ccgxi9WIfkA\n\n10. AI 핵심 · [All About AI] 1.8K뷰 · 참여율 1.3%\n   How to Build an AI-Native Startup in 2027\n   ↳ 2027년 시대를 대비하여 AI 에이전트를 활용한 1인 창업 전략을 제시하며, 데이터 구축과 자동화 루프를 통해 저비용으로 사업을 운영하는 방법을 설명합니다.\n   https://youtu.be/JDKNy5UnbuU\n\n📈 스마트대디 어제 실적\n조회수 53.0K (↑24% vs 7일 평균) | 구독 +130\n시청 지속률 35.8% | 평균 시청 3분 09초\n경쟁사 평균 22.2K회 대비 내 7일 평균 +92%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 15,
+  "total_recent_video_count": 17,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 47653.0,
-  "average_engagement_rate": 0.0374477837420948,
-  "average_like_count": 369.0,
-  "average_comment_count": 32.0,
-  "best_video_id": "rFAlD5tloP0",
-  "best_topic": "Gemini",
+  "average_view_count": 22238.0,
+  "average_engagement_rate": 0.029008218549954626,
+  "average_like_count": 399.0,
+  "average_comment_count": 46.0,
+  "best_video_id": "_7szs2mYhDs",
+  "best_topic": "OpenAI",
   "summary_points": [
-    "가장 겹친 주제는 'Gemini'이며 2개 영상, 평균 조회수 99.5K, 평균 참여율 1.4%입니다.",
-    "최고 실적 영상은 '오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ'이며 긴급성 훅과 뉴스 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Gemini 4회, Claude 2회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'OpenAI'이며 3개 영상, 평균 조회수 64.2K, 평균 참여율 1.4%입니다.",
+    "최고 실적 영상은 '오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라'이며 문제 해결 훅과 워크플로우 튜토리얼 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Gemini 4회, Claude 4회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Gemini",
-    "훅: 긴급성",
-    "포맷: 뉴스 분석",
-    "기준 채널: ITSub잇섭"
+    "주제: OpenAI",
+    "훅: 문제 해결",
+    "포맷: 워크플로우 튜토리얼",
+    "기준 채널: 성공지식백과"
   ],
   "title_suggestions": [
-    "Gemini vs ChatGPT, 직장인이 1주일 써보니 이렇게 달랐다",
-    "구글 AI 직접 실험 결과 — 이게 진짜 되네? 안되네?",
-    "Gemini 써봤더니... 광고 말고 진짜 솔직 비교"
+    "OpenAI 직접 실험 — 이게 진짜 되나?",
+    "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+    "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)"
   ],
   "recommendations": [
     {
-      "title": "Gemini vs ChatGPT, 직장인이 1주일 써보니 이렇게 달랐다",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Gemini'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Gemini 바로 해결",
-      "reason": "Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.",
-      "source_video_id": "VdKqEnwIqOM",
-      "source": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
-      "my_channel_context": "내 7일 평균 44.8K회 · 지속률 32.8% / 경쟁사 대비 -6%"
+      "title": "OpenAI 직접 실험 — 이게 진짜 되나?",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
+      "thumbnail_copy": "OpenAI 바로 해결",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "_7szs2mYhDs",
+      "source": "오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라",
+      "my_channel_context": "내 7일 평균 42.8K회 · 지속률 32.9% / 경쟁사 대비 +92%"
     },
     {
-      "title": "구글 AI 직접 실험 결과 — 이게 진짜 되네? 안되네?",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Gemini'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Gemini 바로 해결",
-      "reason": "Gemini vs ChatGPT 일반인 기준 직접 실험 영상이 비어 있습니다. 구글 생태계 쓰는 사람이 체감하는 차이 검증.",
-      "source_video_id": "2Ai-dp2FxjU",
-      "source": "제미나이 태스크 — 유료 비서 기능이 한국도 무료, 한 문장이면 끝까지 해 놓는다고 합니다",
-      "my_channel_context": "내 7일 평균 44.8K회 · 지속률 32.8% / 경쟁사 대비 -6%"
+      "title": "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
+      "thumbnail_copy": "OpenAI 바로 해결",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "4jnAd8OTUCg",
+      "source": "AI News: 5 Things That Blew My Mind This Week",
+      "my_channel_context": "내 7일 평균 42.8K회 · 지속률 32.9% / 경쟁사 대비 +92%"
+    },
+    {
+      "title": "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
+      "thumbnail_copy": "OpenAI 바로 해결",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "j0HGMlQw75Y",
+      "source": "Testing GPT-6.3 Astra LIVE — Give Me Your Hardest Prompt",
+      "my_channel_context": "내 7일 평균 42.8K회 · 지속률 32.9% / 경쟁사 대비 +92%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "Gemini",
-      "count": 2,
-      "avg_view_count": 99509,
-      "avg_engagement_rate": 0.013754841588384437,
-      "avg_like_count": 334,
-      "avg_comment_count": 25,
+      "label": "OpenAI",
+      "count": 3,
+      "avg_view_count": 64246,
+      "avg_engagement_rate": 0.014398264910035428,
+      "avg_like_count": 741,
+      "avg_comment_count": 87,
       "source_titles": [
-        "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
-        "제미나이 태스크 — 유료 비서 기능이 한국도 무료, 한 문장이면 끝까지 해 놓는다고 합니다"
+        "오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라",
+        "AI News: 5 Things That Blew My Mind This Week",
+        "Testing GPT-6.3 Astra LIVE — Give Me Your Hardest Prompt"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/VdKqEnwIqOM/hqdefault.jpg",
-      "representative_video_id": "VdKqEnwIqOM",
-      "representative_title": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?"
+      "thumbnail_url": "https://i.ytimg.com/vi/_7szs2mYhDs/hqdefault.jpg",
+      "representative_video_id": "_7szs2mYhDs",
+      "representative_title": "오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라"
     },
     {
       "label": "Claude",
+      "count": 3,
+      "avg_view_count": 8546,
+      "avg_engagement_rate": 0.016643446769428506,
+      "avg_like_count": 123,
+      "avg_comment_count": 18,
+      "source_titles": [
+        "3 Brand New Claude Features - Explore, Profiles, and Apps",
+        "Latest Insane Updates That Changed How I Use Claude",
+        "You Can Finally Stop Babysitting Claude"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xOf5t-UPcmQ/hqdefault.jpg",
+      "representative_video_id": "xOf5t-UPcmQ",
+      "representative_title": "3 Brand New Claude Features - Explore, Profiles, and Apps"
+    },
+    {
+      "label": "Gemini",
       "count": 2,
-      "avg_view_count": 8851,
-      "avg_engagement_rate": 0.02078974349194587,
-      "avg_like_count": 236,
-      "avg_comment_count": 1,
+      "avg_view_count": 11775,
+      "avg_engagement_rate": 0.03270366993977678,
+      "avg_like_count": 290,
+      "avg_comment_count": 24,
       "source_titles": [
-        "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스",
-        "Nano Banana 3 Is Here, And It's a Beast!"
+        "Stop wasting money on Gemini",
+        "통역에 카톡 답장까지? 젠틀몬스터 AI 안경, 이건 진짜 미쳤습니다. [젠틀몬스터 인텔리전트 아이웨어]"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/nOI1jhW8bl0/hqdefault.jpg",
-      "representative_video_id": "nOI1jhW8bl0",
-      "representative_title": "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스"
+      "thumbnail_url": "https://i.ytimg.com/vi/bqKNRIo5QFk/hqdefault.jpg",
+      "representative_video_id": "bqKNRIo5QFk",
+      "representative_title": "Stop wasting money on Gemini"
     },
     {
-      "label": "오늘",
+      "label": "개인정보",
       "count": 1,
-      "avg_view_count": 334113,
-      "avg_engagement_rate": 0.006671395605678318,
-      "avg_like_count": 2078,
-      "avg_comment_count": 151,
+      "avg_view_count": 25063,
+      "avg_engagement_rate": 0.016159278617882935,
+      "avg_like_count": 374,
+      "avg_comment_count": 31,
       "source_titles": [
-        "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ"
+        "일부러 개인정보를 유출하는 이유 ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/rFAlD5tloP0/hqdefault.jpg",
-      "representative_video_id": "rFAlD5tloP0",
-      "representative_title": "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/kfcoClnYueE/hqdefault.jpg",
+      "representative_video_id": "kfcoClnYueE",
+      "representative_title": "일부러 개인정보를 유출하는 이유 ㄷㄷ"
     },
     {
-      "label": "반도체",
+      "label": "개인비서",
       "count": 1,
-      "avg_view_count": 47886,
-      "avg_engagement_rate": 0.01681075888568684,
-      "avg_like_count": 638,
-      "avg_comment_count": 167,
+      "avg_view_count": 24137,
+      "avg_engagement_rate": 0.014914861001781497,
+      "avg_like_count": 320,
+      "avg_comment_count": 40,
       "source_titles": [
-        "엔스케일 50조 데센 \"중지\".. 이대로 끝나나?"
+        "피클에 메타뮤즈까지 개인AI 비서가 AI수요 400%더 키운다?"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/cUYS4aHP7Fk/hqdefault.jpg",
-      "representative_video_id": "cUYS4aHP7Fk",
-      "representative_title": "엔스케일 50조 데센 \"중지\".. 이대로 끝나나?"
+      "thumbnail_url": "https://i.ytimg.com/vi/7CmnWCz2cvU/hqdefault.jpg",
+      "representative_video_id": "7CmnWCz2cvU",
+      "representative_title": "피클에 메타뮤즈까지 개인AI 비서가 AI수요 400%더 키운다?"
     },
     {
-      "label": "How",
+      "label": "Make",
       "count": 1,
-      "avg_view_count": 8840,
-      "avg_engagement_rate": 0.067420814479638,
-      "avg_like_count": 567,
-      "avg_comment_count": 29,
+      "avg_view_count": 14741,
+      "avg_engagement_rate": 0.09924699816837393,
+      "avg_like_count": 1280,
+      "avg_comment_count": 183,
       "source_titles": [
-        "How to free up your time with AI in 2027"
+        "Make $1M with AI in 2027 (5 steps)"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/0lQVR7voOyg/hqdefault.jpg",
-      "representative_video_id": "0lQVR7voOyg",
-      "representative_title": "How to free up your time with AI in 2027"
+      "thumbnail_url": "https://i.ytimg.com/vi/gJ8sWTjjoCw/hqdefault.jpg",
+      "representative_video_id": "gJ8sWTjjoCw",
+      "representative_title": "Make $1M with AI in 2027 (5 steps)"
     },
     {
-      "label": "SVG",
+      "label": "수익화",
       "count": 1,
-      "avg_view_count": 4484,
-      "avg_engagement_rate": 0.02631578947368421,
-      "avg_like_count": 117,
-      "avg_comment_count": 1,
+      "avg_view_count": 12977,
+      "avg_engagement_rate": 0.02974493334360792,
+      "avg_like_count": 324,
+      "avg_comment_count": 62,
       "source_titles": [
-        "모든걸 벡터 SVG로 바꿔주는 오픈소스"
+        "This is blowing my mind (GPT-6.3 Astra)"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/fze72TGdx6I/hqdefault.jpg",
-      "representative_video_id": "fze72TGdx6I",
-      "representative_title": "모든걸 벡터 SVG로 바꿔주는 오픈소스"
+      "thumbnail_url": "https://i.ytimg.com/vi/-HajZWdnZ-s/hqdefault.jpg",
+      "representative_video_id": "-HajZWdnZ-s",
+      "representative_title": "This is blowing my mind (GPT-6.3 Astra)"
     },
     {
-      "label": "좋은",
+      "label": "MCP",
       "count": 1,
-      "avg_view_count": 3520,
-      "avg_engagement_rate": 0.03295454545454545,
-      "avg_like_count": 113,
-      "avg_comment_count": 3,
+      "avg_view_count": 8381,
+      "avg_engagement_rate": 0.009784035317981148,
+      "avg_like_count": 75,
+      "avg_comment_count": 7,
       "source_titles": [
-        "좋은 웹사이트 디자인을 그대로 가져올 수 있는 스킬 공개 ㄷㄷ"
+        "시댄스 꺾은 영상 AI 1위의 정체.. 알리바바 해피완 출시"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/rgd5nzDMbto/hqdefault.jpg",
-      "representative_video_id": "rgd5nzDMbto",
-      "representative_title": "좋은 웹사이트 디자인을 그대로 가져올 수 있는 스킬 공개 ㄷㄷ"
-    },
-    {
-      "label": "This",
-      "count": 1,
-      "avg_view_count": 1939,
-      "avg_engagement_rate": 0.04486848891181021,
-      "avg_like_count": 77,
-      "avg_comment_count": 10,
-      "source_titles": [
-        "This NEW AI Video is BETTER and Cheaper! (Full-Testing)"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Ue8Nvnoxrcs/hqdefault.jpg",
-      "representative_video_id": "Ue8Nvnoxrcs",
-      "representative_title": "This NEW AI Video is BETTER and Cheaper! (Full-Testing)"
+      "thumbnail_url": "https://i.ytimg.com/vi/ccgxi9WIfkA/hqdefault.jpg",
+      "representative_video_id": "ccgxi9WIfkA",
+      "representative_title": "시댄스 꺾은 영상 AI 1위의 정체.. 알리바바 해피완 출시"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "rFAlD5tloP0",
-      "channel_name": "ITSub잇섭",
-      "title": "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/rFAlD5tloP0/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=rFAlD5tloP0",
-      "published_at": "2026-12-10T14:00:22Z",
-      "view_count": 334113,
-      "like_count": 2078,
-      "comment_count": 151,
-      "engagement_rate": 0.006671395605678318,
-      "topic_cluster": "오늘",
-      "summary": "*해당 제품은 엠바고 전 '젠틀몬스터'에서 제공받았습니다.",
-      "comment_signal": "잇섭님이 쓰니까 그냥 몬스터인데요",
-      "hook_type": "긴급성"
-    },
-    {
-      "video_id": "VdKqEnwIqOM",
-      "channel_name": "ITSub잇섭",
-      "title": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
-      "thumbnail_url": "https://i.ytimg.com/vi/VdKqEnwIqOM/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=VdKqEnwIqOM",
-      "published_at": "2026-12-11T08:40:35Z",
-      "view_count": 198101,
-      "like_count": 656,
-      "comment_count": 41,
-      "engagement_rate": 0.003518407277096027,
-      "topic_cluster": "Gemini",
-      "summary": "최첨단 젠틀몬스터 AI 글래스를 직접 구매하여 일상생활 속 다양한 상황에서 AI 기능의 한계를 실험하고, 무료/유료 버전 AI 성능 비교 및 실제 활용 가능성을 검…",
-      "comment_signal": "지금도 폰과 이어폰만 있으면 다 되는 기능을 굳이 화면도 없는 안경을 거금주고 살 필요가 있나싶다",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "cUYS4aHP7Fk",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "엔스케일 50조 데센 \"중지\".. 이대로 끝나나?",
-      "thumbnail_url": "https://i.ytimg.com/vi/cUYS4aHP7Fk/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=cUYS4aHP7Fk",
-      "published_at": "2026-12-11T01:59:34Z",
-      "view_count": 47886,
+      "video_id": "_7szs2mYhDs",
+      "channel_name": "성공지식백과",
+      "title": "오픈AI 코딩 괴물 나왔습니다.. 하루 넘게 일하는 GPT-6.3 아스트라",
+      "thumbnail_url": "https://i.ytimg.com/vi/_7szs2mYhDs/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=_7szs2mYhDs",
+      "published_at": "2026-12-11T22:01:58Z",
+      "view_count": 108948,
       "like_count": 638,
-      "comment_count": 167,
-      "engagement_rate": 0.01681075888568684,
-      "topic_cluster": "반도체",
-      "summary": "글로벌 AI 칩 시장의 절대 강자 엔비디아의 중국 수출 금지 조치와 그 여파, 그리고 기술 패권 경쟁의 미래를 분석하는 영상입니다.",
-      "comment_signal": "진짜 돌겠네요. 나름 미장 오랬동안 지켜보면서 미중 무역전쟁, 코로나 사태, 22년 하락장, 러우전쟁, 관세사태에 최근 이란전쟁까지 다 겪여봤지만 이번같은 장은 처음인 듯…",
+      "comment_count": 91,
+      "engagement_rate": 0.006691265557880824,
+      "topic_cluster": "OpenAI",
+      "summary": "오픈AI의 GPT-6.3 아스트라는 타격음과 영상 움직임을 결합해 3D 궤적을 추정하는 등 멀티모달 분석 능력이 향상되었습니다. 지속 작업 모드 도입과 API 비용…",
+      "comment_signal": "chatgpt 2년 쓰고서는 지켜봤습니다. 한참을 구라치고 뻥치느라 시간을 보냈고 엔트로픽은 좋다는 말을 들으면서 비슷하겠지 하면서 버텼는데요. 엔트로픽과 chatgpt는…",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "nOI1jhW8bl0",
+      "video_id": "4jnAd8OTUCg",
+      "channel_name": "Matt Wolfe",
+      "title": "AI News: 5 Things That Blew My Mind This Week",
+      "thumbnail_url": "https://i.ytimg.com/vi/4jnAd8OTUCg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+      "published_at": "2026-12-11T20:15:34Z",
+      "view_count": 70671,
+      "like_count": 1407,
+      "comment_count": 160,
+      "engagement_rate": 0.02217316862645215,
+      "topic_cluster": "OpenAI",
+      "summary": "구글의 나노바나나 3와 미드저니 V9 등 최신 AI 이미지 생성 도구들의 성능을 테스트하고, 리비안의 자율주행 및 로봇택시 계획 등 이번 주 주요 AI 기술 동향을…",
+      "comment_signal": "Of course Astra 6.3 came out after this video was recorded so it didn't make it in. Separate vi…",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "kfcoClnYueE",
       "channel_name": "조코딩 JoCoding",
-      "title": "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스",
-      "thumbnail_url": "https://i.ytimg.com/vi/nOI1jhW8bl0/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=nOI1jhW8bl0",
-      "published_at": "2026-12-11T05:00:15Z",
-      "view_count": 16056,
-      "like_count": 451,
-      "comment_count": 2,
-      "engagement_rate": 0.02821375186846039,
-      "topic_cluster": "Claude",
-      "summary": "앤트로픽이 공개한 새로운 오픈소스 LLM 모델(Claude 3)의 성능을 기존 GPT 모델 및 다른 오픈소스 모델과 비교하며, 특히 RAG 시스템에서의 활용 가능성…",
-      "comment_signal": "Rag쪽도 끝이네",
-      "hook_type": "긴급성"
+      "title": "일부러 개인정보를 유출하는 이유 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/kfcoClnYueE/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=kfcoClnYueE",
+      "published_at": "2026-12-12T06:00:27Z",
+      "view_count": 25063,
+      "like_count": 374,
+      "comment_count": 31,
+      "engagement_rate": 0.016159278617882935,
+      "topic_cluster": "개인정보",
+      "summary": "사용자가 의도적으로 개인정보를 유출하는 행위가 발생하는 원인과 그에 따른 보안 위험성을 분석합니다.",
+      "comment_signal": "대박이다 예방되겠다 ㄹㅇ",
+      "hook_type": "문제 해결"
     },
     {
-      "video_id": "0lQVR7voOyg",
-      "channel_name": "Dan Martell",
-      "title": "How to free up your time with AI in 2027",
-      "thumbnail_url": "https://i.ytimg.com/vi/0lQVR7voOyg/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=0lQVR7voOyg",
-      "published_at": "2026-12-10T21:01:44Z",
-      "view_count": 8840,
-      "like_count": 567,
-      "comment_count": 29,
-      "engagement_rate": 0.067420814479638,
-      "topic_cluster": "How",
-      "summary": "AI 자유 워크숍에 등록하세요: https://vist.ly/5xvxb",
-      "comment_signal": "Ai",
+      "video_id": "7CmnWCz2cvU",
+      "channel_name": "월텍남 - 월스트리트 테크남",
+      "title": "피클에 메타뮤즈까지 개인AI 비서가 AI수요 400%더 키운다?",
+      "thumbnail_url": "https://i.ytimg.com/vi/7CmnWCz2cvU/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=7CmnWCz2cvU",
+      "published_at": "2026-12-12T03:37:09Z",
+      "view_count": 24137,
+      "like_count": 320,
+      "comment_count": 40,
+      "engagement_rate": 0.014914861001781497,
+      "topic_cluster": "개인비서",
+      "summary": "피클과 메타뮤즈 등 개인화된 AI 비서 서비스가 증가함에 따라 향후 AI 시장의 전체적인 수요가 크게 확대될 것으로 전망합니다.",
+      "comment_signal": "저도 주식시장에 있는지 거즘10년되가지만 결국 기엄들이 돈도 잘벌고 주가 싸저서 저렴해진것도 맞지만 결국 매번 연준은 주식시장이 하락한다고 물가가 안잡힌채 금리인하를 하지…",
       "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "bqKNRIo5QFk",
+      "channel_name": "Jeff Su",
+      "title": "Stop wasting money on Gemini",
+      "thumbnail_url": "https://i.ytimg.com/vi/bqKNRIo5QFk/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=bqKNRIo5QFk",
+      "published_at": "2026-12-11T13:00:02Z",
+      "view_count": 18530,
+      "like_count": 403,
+      "comment_count": 8,
+      "engagement_rate": 0.022180248246087424,
+      "topic_cluster": "Gemini",
+      "summary": "제미나이 사용 비용을 낭비하지 않기 위해 복잡한 하위 에이전트 구성보다는 네온(Neon) 모델을 직접 활용하는 것이 효율적임을 강조합니다.",
+      "comment_signal": "Don’t understand why pro Google workspace subscriptions don’t include neon",
+      "hook_type": "수익"
     }
   ]
 }
