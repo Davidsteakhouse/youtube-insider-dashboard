@@ -1,209 +1,252 @@
 {
-  "digest_date": "2026-12-13",
-  "generated_at": "2026-12-13T09:59:56+00:00",
-  "summary": "최근 24시간 영상 6개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 'AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests'는 조회수 372.7K, 참여율 2.3%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 41.4K회 · 지속률 33.5% / 경쟁사 평균 119.6K회 (격차 -65%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/13\n\n📊 총 7개 | AI 핵심 4 · 인접 AI 2 · 일반 테크 보충 1\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 7 (최대 10) · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [The AI Advantage] 372.7K뷰 · 참여율 2.3%\n   AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests\n   ↳ Tony Robbins와 Dean Graziosi가 AI 전문가들과 함께 개인의 목표와 사업 성장을 위한 AI 활용 전략을 5시간 동안 다루는 라이브 이벤트입니다.\n   https://youtu.be/IUGKH0sVM1k\n\n2. AI 핵심 · [알린 ALINN] 18.3K뷰 · 참여율 0.6%\n   [AI 뉴스] 지금 GPT-6.3 안 쓰면 손해인 이유 ㄷㄷ 사용량 3배 (Gemini 4 Live, 암호 이슈, 젠슨황 청문회, AI 비…\n   ↳ GPT-6.3, 제미나이 4 Live, 클로드 Explore 등 최신 AI 도구들의 업데이트 소식과 엔비디아 젠슨 황 청문회 이슈 및 AI 비서 시장의 경쟁 현황을 종합적으로 다룹니다.\n   https://youtu.be/s6eEJrgJ4CE\n\n3. AI 핵심 · [조코딩 JoCoding] 3.2K뷰 · 참여율 4.4%\n   IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽…\n   ↳ GPT-6.3 Astra, 나노바나나 3, 엔트로픽 model 7, Claude Duet 등 최신 AI 모델과 기술 업데이트 및 뇌 읽는 AI 같은 차세대 기술 트렌드를 요약합니다.\n   https://youtu.be/kEWVKWukX-I\n\n4. AI 핵심 · [알린 ALINN] 3.2K뷰 · 참여율 0.9%\n   욕 먹고 외양간 제대로 고친 GPT-6.3 근황\n   ↳ 최근 공개된 GPT-6.3의 개선 사항과 변경된 기능들을 중심으로 주요 변화를 분석합니다.\n   https://youtu.be/iHQUYLKJQN8\n\n5. AI 인접 · [테크몽 Techmong] 311.3K뷰 · 참여율 0.8%\n   통역에 카톡 답장까지? 젠틀몬스터 AI 안경, 이건 진짜 미쳤습니다. [젠틀몬스터 인텔리전트 아이웨어]\n   ↳ 젠틀몬스터와 구글, 삼성이 협업한 AI 안경을 직접 착용하며 실시간 번역, 메시지 응답, 카메라 기능 등을 테스트하고 디자인과 사용성을 포함한 장단점을 분석합니다.\n   https://youtu.be/WibWrLcy_30\n\n6. AI 인접 · [Dan Martell] 8.9K뷰 · 참여율 5.6%\n   Should you trust AI to do these? (rapid fire)\n   ↳ AI 자유 워크숍을 홍보하며, AI에게 맡길 수 있는 작업의 범위와 신뢰성에 대해 질문을 던집니다.\n   https://youtu.be/Myo0ThAlNFA\n\n7. 테크 보충 · [ITSub잇섭] 1.0M뷰 · 참여율 0.7%\n   진짜 5G를 쓰려면 이걸 꼭 켜야한다고? 12월부터 강제로 시작된 단독모드 ㄷㄷ\n   ↳ 한국 통신 3사가 본격적으로 도입한 5G 단독모드(SA)의 개념과 보안 강화 및 서비스 이용 효과를 상세히 설명합니다.\n   https://youtu.be/A1grLLd7rz0\n\n📈 스마트대디 어제 실적\n조회수 39.8K (↓4% vs 7일 평균) | 구독 +104\n시청 지속률 34.5% | 평균 시청 2분 57초\n경쟁사 평균 119.6K회 대비 내 7일 평균 -65%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 6,
-  "total_recent_video_count": 8,
+  "digest_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:39:33+00:00",
+  "summary": "최근 24시간 영상 11개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 '영상까지 직접 보고 스스로 고친다… GPT 6.3 등장 | 샘 올트먼 “지난 번에 미안했다” | 24시간 동안 일을 맡겼더니 벌어진 일'는 조회수 73.9K, 참여율 1.1%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'ChatGPT' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 45.0K회 · 지속률 33.6% / 경쟁사 평균 17.4K회 (격차 +159%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/14\n\n📊 총 10개 | AI 핵심 8 · 인접 AI 2 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 47.3K뷰 · 참여율 0.9%\n   IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽…\n   ↳ GPT-6.3 Astra, 나노바나나 3, 엔트로픽 model 7 등 최신 AI 모델과 기술들의 주요 특징을 정리한 IT 소식입니다.\n   https://youtu.be/kEWVKWukX-I\n\n2. AI 핵심 · [Adrian Twarog] 38.2K뷰 · 참여율 0.6%\n   OpenAI Astra 6.3 Is Now The Best AI Model!\n   ↳ 오픈AI가 공개한 GPT-6.3 Astra는 이전 모델 대비 3배 저렴한 비용과 25% 향상된 속도를 제공하여 강력한 성능과 가성비를 갖춘 모델로 평가받습니다.\n   https://youtu.be/f4cuRQTNc0w\n\n3. AI 핵심 · [성공지식백과] 4.4K뷰 · 참여율 0.6%\n   구글 나노바나나 3가 진짜 사기인 이유.. 미친 활용법 5가지.. ㄷㄷ\n   ↳ 나노바나나 3와 힉스필드 MCP를 활용하여 사진 한 장으로 고품질 광고 포스터를 제작하고 영상까지 생성하는 효율적인 작업 공정을 소개합니다.\n   https://youtu.be/o-prlz3H3bc\n\n4. AI 핵심 · [Matt Wolfe] 3.0K뷰 · 참여율 3.7%\n   Self driving car that’s half the price of Tesla?!\n   ↳ 테슬라 대비 절반 가격 수준의 자율주행 기술을 포함한 최신 AI 분야의 주요 기술 발전과 도구들을 다룹니다.\n   https://youtu.be/z3k6g6RjQ9g\n\n5. AI 핵심 · [AI Andy] 1.6K뷰 · 참여율 2.4%\n   Claude Makes Insane Videos Now (Replacing Seedance)\n   ↳ Claude를 사용하여 영상 생성 모델 없이 코딩만으로 영화와 애니메이션을 제작하는 방법을 설명하며, 캐릭터 일관성 유지와 비용 효율성을 강조합니다.\n   https://youtu.be/r0stDyNyM2E\n\n6. AI 핵심 · [빌더 조쉬 Builder Josh] 1.5K뷰 · 참여율 1.4%\n   매그니튜드 — 16GB 맥미니에서 350억 파라미터 큐웬이 초당 11토큰, 비용 0원\n   ↳ 16GB RAM의 맥미니 M4 환경에서 오픈소스 매그니튜드를 활용해 350억 파라미터 큐웬 모델을 비용 없이 구동하는 방법을 보여줍니다.\n   https://youtu.be/ICeDnEN6uWg\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 834뷰 · 참여율 1.3%\n   블렌더 3D 게임 장면 — 클로드 코드가 선 그림 두 장으로 기사·레벨 5구역을 31분 만에\n   ↳ 클로드 코드가 손그림 도안을 해석하여 무료 3D 프로그램 블렌더로 31분 만에 게임 장면을 구축하고 조명 및 렌더링까지 완료하는 과정을 다룹니다.\n   https://youtu.be/9lJwz6ddbyg\n\n8. AI 핵심 · [AI 머니] 246뷰 · 참여율 2.8%\n   GPT-6.3 아스트라, 괴물이 나왔네요.. AI 영상 없이 코드로만 만든 작품 22개\n   ↳ GPT-6.3 Astra를 활용해 코드로만 구현한 게임, 3D 월드 등 22개의 혁신적인 결과물을 소개하며 이전 모델과의 차별점과 성능을 분석합니다.\n   https://youtu.be/Uj_VQk-4cdI\n\n9. AI 인접 · [안될공학 - IT 테크 신기술] 73.9K뷰 · 참여율 1.1%\n   영상까지 직접 보고 스스로 고친다… GPT 6.3 등장 | 샘 올트먼 “지난 번에 미안했다” | 24시간 동안 일을 맡겼더니 벌어진 일\n   ↳ GPT-6.3 Astra는 뛰어난 영상·오디오 이해 능력과 자율적인 작업 검증 능력을 갖추었으며, 특히 24시간 자율 작업 모드를 통해 연구 및 산업 분야에 큰 영향을 미칠 것으로 전망됩니다.\n   https://youtu.be/iTmctx5qmBc\n\n10. AI 인접 · [Dan Martell] 12.5K뷰 · 참여율 3.7%\n   AI can do pretty much everything, except THIS\n   ↳ AI가 거의 모든 영역에서 능력을 발휘하고 있으나, 여전히 인간의 영역으로 남은 특정한 한계를 다룹니다.\n   https://youtu.be/bw2MTx62aBc\n\n📈 스마트대디 어제 실적\n조회수 50.7K (↑12% vs 7일 평균) | 구독 +152\n시청 지속률 32.3% | 평균 시청 2분 57초\n경쟁사 평균 17.4K회 대비 내 7일 평균 +159%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 11,
+  "total_recent_video_count": 11,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 119613.0,
-  "average_engagement_rate": 0.02427732126646075,
-  "average_like_count": 1868.0,
-  "average_comment_count": 77.0,
-  "best_video_id": "IUGKH0sVM1k",
-  "best_topic": "Claude",
+  "average_view_count": 17360.0,
+  "average_engagement_rate": 0.022212566555137928,
+  "average_like_count": 216.0,
+  "average_comment_count": 18.0,
+  "best_video_id": "iTmctx5qmBc",
+  "best_topic": "ChatGPT",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 2개 영상, 평균 조회수 10.8K, 평균 참여율 2.5%입니다.",
-    "최고 실적 영상은 'AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests'이며 문제 해결 훅과 사례 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 3회, ChatGPT 1회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'ChatGPT'이며 2개 영상, 평균 조회수 23.8K, 평균 참여율 1.9%입니다.",
+    "최고 실적 영상은 '영상까지 직접 보고 스스로 고친다… GPT 6.3 등장 | 샘 올트먼 “지난 번에 미안했다” | 24시간 동안 일을 맡겼더니 벌어진 일'이며 실험 훅과 비교 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 4회, ChatGPT 2회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Claude",
-    "훅: 문제 해결",
-    "포맷: 사례 분석",
-    "기준 채널: The AI Advantage"
+    "주제: ChatGPT",
+    "훅: 실험",
+    "포맷: 비교",
+    "기준 채널: 안될공학 - IT 테크 신기술"
   ],
   "title_suggestions": [
-    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
+    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
   ],
   "recommendations": [
     {
-      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "s6eEJrgJ4CE",
-      "source": "[AI 뉴스] 지금 GPT-6.3 안 쓰면 손해인 이유 ㄷㄷ 사용량 3배 (Gemini 4 Live, 암호 이슈, 젠슨황 청문회, AI 비서 경쟁, 클로드 Explore)",
-      "my_channel_context": "내 7일 평균 41.4K회 · 지속률 33.5% / 경쟁사 대비 -65%"
-    },
-    {
-      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 지금 봐야 함",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 지금 봐야 함",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
       "source_video_id": "kEWVKWukX-I",
       "source": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
-      "my_channel_context": "내 7일 평균 41.4K회 · 지속률 33.5% / 경쟁사 대비 -65%"
+      "my_channel_context": "내 7일 평균 45.0K회 · 지속률 33.6% / 경쟁사 대비 +159%"
+    },
+    {
+      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "Uj_VQk-4cdI",
+      "source": "GPT-6.3 아스트라, 괴물이 나왔네요.. AI 영상 없이 코드로만 만든 작품 22개",
+      "my_channel_context": "내 7일 평균 45.0K회 · 지속률 33.6% / 경쟁사 대비 +159%"
     }
   ],
   "topic_clusters": [
     {
+      "label": "ChatGPT",
+      "count": 2,
+      "avg_view_count": 23760,
+      "avg_engagement_rate": 0.018754443477928876,
+      "avg_like_count": 209,
+      "avg_comment_count": 8,
+      "source_titles": [
+        "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
+        "GPT-6.3 아스트라, 괴물이 나왔네요.. AI 영상 없이 코드로만 만든 작품 22개"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kEWVKWukX-I/hqdefault.jpg",
+      "representative_video_id": "kEWVKWukX-I",
+      "representative_title": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등"
+    },
+    {
       "label": "Claude",
       "count": 2,
-      "avg_view_count": 10778,
-      "avg_engagement_rate": 0.02516517804137411,
-      "avg_like_count": 125,
+      "avg_view_count": 1240,
+      "avg_engagement_rate": 0.01843443278164354,
+      "avg_like_count": 20,
+      "avg_comment_count": 6,
+      "source_titles": [
+        "Claude Makes Insane Videos Now (Replacing Seedance)",
+        "블렌더 3D 게임 장면 — 클로드 코드가 선 그림 두 장으로 기사·레벨 5구역을 31분 만에"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/r0stDyNyM2E/hqdefault.jpg",
+      "representative_video_id": "r0stDyNyM2E",
+      "representative_title": "Claude Makes Insane Videos Now (Replacing Seedance)"
+    },
+    {
+      "label": "챗GPT",
+      "count": 1,
+      "avg_view_count": 73925,
+      "avg_engagement_rate": 0.010984105512343592,
+      "avg_like_count": 715,
+      "avg_comment_count": 97,
+      "source_titles": [
+        "영상까지 직접 보고 스스로 고친다… GPT 6.3 등장 | 샘 올트먼 “지난 번에 미안했다” | 24시간 동안 일을 맡겼더니 벌어진 일"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iTmctx5qmBc/hqdefault.jpg",
+      "representative_video_id": "iTmctx5qmBc",
+      "representative_title": "영상까지 직접 보고 스스로 고친다… GPT 6.3 등장 | 샘 올트먼 “지난 번에 미안했다” | 24시간 동안 일을 맡겼더니 벌어진 일"
+    },
+    {
+      "label": "OpenAI",
+      "count": 1,
+      "avg_view_count": 38238,
+      "avg_engagement_rate": 0.005596527015011245,
+      "avg_like_count": 183,
+      "avg_comment_count": 31,
+      "source_titles": [
+        "OpenAI Astra 6.3 Is Now The Best AI Model!"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/f4cuRQTNc0w/hqdefault.jpg",
+      "representative_video_id": "f4cuRQTNc0w",
+      "representative_title": "OpenAI Astra 6.3 Is Now The Best AI Model!"
+    },
+    {
+      "label": "can",
+      "count": 1,
+      "avg_view_count": 12475,
+      "avg_engagement_rate": 0.03735470941883767,
+      "avg_like_count": 463,
       "avg_comment_count": 3,
       "source_titles": [
-        "[AI 뉴스] 지금 GPT-6.3 안 쓰면 손해인 이유 ㄷㄷ 사용량 3배 (Gemini 4 Live, 암호 이슈, 젠슨황 청문회, AI 비서 경쟁, 클로드 Explore)",
-        "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등"
+        "AI can do pretty much everything, except THIS"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/s6eEJrgJ4CE/hqdefault.jpg",
-      "representative_video_id": "s6eEJrgJ4CE",
-      "representative_title": "[AI 뉴스] 지금 GPT-6.3 안 쓰면 손해인 이유 ㄷㄷ 사용량 3배 (Gemini 4 Live, 암호 이슈, 젠슨황 청문회, AI 비서 경쟁, 클로드 Explore)"
+      "thumbnail_url": "https://i.ytimg.com/vi/bw2MTx62aBc/hqdefault.jpg",
+      "representative_video_id": "bw2MTx62aBc",
+      "representative_title": "AI can do pretty much everything, except THIS"
     },
     {
-      "label": "PersonalDevelopment",
+      "label": "미래직업",
       "count": 1,
-      "avg_view_count": 372720,
-      "avg_engagement_rate": 0.022877763468555485,
-      "avg_like_count": 8512,
-      "avg_comment_count": 15,
+      "avg_view_count": 7376,
+      "avg_engagement_rate": 0.058975054229934924,
+      "avg_like_count": 424,
+      "avg_comment_count": 11,
       "source_titles": [
-        "AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests"
+        "3 skills AI cant replace"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/IUGKH0sVM1k/hqdefault.jpg",
-      "representative_video_id": "IUGKH0sVM1k",
-      "representative_title": "AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests"
+      "thumbnail_url": "https://i.ytimg.com/vi/tFVd1m4uIhc/hqdefault.jpg",
+      "representative_video_id": "tFVd1m4uIhc",
+      "representative_title": "3 skills AI cant replace"
     },
     {
-      "label": "통역에",
+      "label": "MCP",
       "count": 1,
-      "avg_view_count": 311308,
-      "avg_engagement_rate": 0.007580916648463901,
-      "avg_like_count": 1982,
-      "avg_comment_count": 378,
+      "avg_view_count": 4389,
+      "avg_engagement_rate": 0.006379585326953748,
+      "avg_like_count": 26,
+      "avg_comment_count": 2,
       "source_titles": [
-        "통역에 카톡 답장까지? 젠틀몬스터 AI 안경, 이건 진짜 미쳤습니다. [젠틀몬스터 인텔리전트 아이웨어]"
+        "구글 나노바나나 3가 진짜 사기인 이유.. 미친 활용법 5가지.. ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/WibWrLcy_30/hqdefault.jpg",
-      "representative_video_id": "WibWrLcy_30",
-      "representative_title": "통역에 카톡 답장까지? 젠틀몬스터 AI 안경, 이건 진짜 미쳤습니다. [젠틀몬스터 인텔리전트 아이웨어]"
+      "thumbnail_url": "https://i.ytimg.com/vi/o-prlz3H3bc/hqdefault.jpg",
+      "representative_video_id": "o-prlz3H3bc",
+      "representative_title": "구글 나노바나나 3가 진짜 사기인 이유.. 미친 활용법 5가지.. ㄷㄷ"
     },
     {
-      "label": "ChatGPT",
+      "label": "수익화",
       "count": 1,
-      "avg_view_count": 8887,
-      "avg_engagement_rate": 0.056149431754247775,
-      "avg_like_count": 435,
-      "avg_comment_count": 64,
+      "avg_view_count": 3045,
+      "avg_engagement_rate": 0.0367816091954023,
+      "avg_like_count": 91,
+      "avg_comment_count": 21,
       "source_titles": [
-        "Should you trust AI to do these? (rapid fire)"
+        "Self driving car that’s half the price of Tesla?!"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Myo0ThAlNFA/hqdefault.jpg",
-      "representative_video_id": "Myo0ThAlNFA",
-      "representative_title": "Should you trust AI to do these? (rapid fire)"
-    },
-    {
-      "label": "욕",
-      "count": 1,
-      "avg_view_count": 3209,
-      "avg_engagement_rate": 0.008725459644749143,
-      "avg_like_count": 27,
-      "avg_comment_count": 1,
-      "source_titles": [
-        "욕 먹고 외양간 제대로 고친 GPT-6.3 근황"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/iHQUYLKJQN8/hqdefault.jpg",
-      "representative_video_id": "iHQUYLKJQN8",
-      "representative_title": "욕 먹고 외양간 제대로 고친 GPT-6.3 근황"
+      "thumbnail_url": "https://i.ytimg.com/vi/z3k6g6RjQ9g/hqdefault.jpg",
+      "representative_video_id": "z3k6g6RjQ9g",
+      "representative_title": "Self driving car that’s half the price of Tesla?!"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "IUGKH0sVM1k",
-      "channel_name": "The AI Advantage",
-      "title": "AI Advantage LIVE with Tony Robbins, Dean Graziosi & Special Guests",
-      "thumbnail_url": "https://i.ytimg.com/vi/IUGKH0sVM1k/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=IUGKH0sVM1k",
-      "published_at": "2026-12-13T00:29:45Z",
-      "view_count": 372720,
-      "like_count": 8512,
-      "comment_count": 15,
-      "engagement_rate": 0.022877763468555485,
-      "topic_cluster": "PersonalDevelopment",
-      "summary": "Tony Robbins와 Dean Graziosi가 AI 전문가들과 함께 개인의 목표와 사업 성장을 위한 AI 활용 전략을 5시간 동안 다루는 라이브 이벤트입니다.",
-      "comment_signal": "Thanks so much to everyone who helped give this immense value!!!!!",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "WibWrLcy_30",
-      "channel_name": "테크몽 Techmong",
-      "title": "통역에 카톡 답장까지? 젠틀몬스터 AI 안경, 이건 진짜 미쳤습니다. [젠틀몬스터 인텔리전트 아이웨어]",
-      "thumbnail_url": "https://i.ytimg.com/vi/WibWrLcy_30/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=WibWrLcy_30",
-      "published_at": "2026-12-12T11:30:38Z",
-      "view_count": 311308,
-      "like_count": 1982,
-      "comment_count": 378,
-      "engagement_rate": 0.007580916648463901,
-      "topic_cluster": "통역에",
-      "summary": "젠틀몬스터와 구글, 삼성이 협업한 AI 안경을 직접 착용하며 실시간 번역, 메시지 응답, 카메라 기능 등을 테스트하고 디자인과 사용성을 포함한 장단점을 분석합니다.",
-      "comment_signal": "가장 중요한.. 만약 하나만 사야할때 젠틀몬스터 아이웨어를 추천하실건지 아니면 이븐 리얼리티스 g2를 추천하실건지..",
-      "hook_type": "솔직 검증"
-    },
-    {
-      "video_id": "s6eEJrgJ4CE",
-      "channel_name": "알린 ALINN",
-      "title": "[AI 뉴스] 지금 GPT-6.3 안 쓰면 손해인 이유 ㄷㄷ 사용량 3배 (Gemini 4 Live, 암호 이슈, 젠슨황 청문회, AI 비서 경쟁, 클로드 Explore)",
-      "thumbnail_url": "https://i.ytimg.com/vi/s6eEJrgJ4CE/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=s6eEJrgJ4CE",
-      "published_at": "2026-12-12T14:31:05Z",
-      "view_count": 18336,
-      "like_count": 108,
-      "comment_count": 6,
-      "engagement_rate": 0.006217277486910994,
-      "topic_cluster": "Claude",
-      "summary": "GPT-6.3, 제미나이 4 Live, 클로드 Explore 등 최신 AI 도구들의 업데이트 소식과 엔비디아 젠슨 황 청문회 이슈 및 AI 비서 시장의 경쟁 현황을…",
-      "comment_signal": "토큰이 3배라더니 닳는 속도도 3배인듯 돌겠네",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "Myo0ThAlNFA",
-      "channel_name": "Dan Martell",
-      "title": "Should you trust AI to do these? (rapid fire)",
-      "thumbnail_url": "https://i.ytimg.com/vi/Myo0ThAlNFA/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=Myo0ThAlNFA",
-      "published_at": "2026-12-12T15:03:06Z",
-      "view_count": 8887,
-      "like_count": 435,
-      "comment_count": 64,
-      "engagement_rate": 0.056149431754247775,
-      "topic_cluster": "ChatGPT",
-      "summary": "AI 자유 워크숍을 홍보하며, AI에게 맡길 수 있는 작업의 범위와 신뢰성에 대해 질문을 던집니다.",
-      "comment_signal": "holy fucking bots lmao",
-      "hook_type": "문제 해결"
+      "video_id": "iTmctx5qmBc",
+      "channel_name": "안될공학 - IT 테크 신기술",
+      "title": "영상까지 직접 보고 스스로 고친다… GPT 6.3 등장 | 샘 올트먼 “지난 번에 미안했다” | 24시간 동안 일을 맡겼더니 벌어진 일",
+      "thumbnail_url": "https://i.ytimg.com/vi/iTmctx5qmBc/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=iTmctx5qmBc",
+      "published_at": "2026-12-14T02:42:29Z",
+      "view_count": 73925,
+      "like_count": 715,
+      "comment_count": 97,
+      "engagement_rate": 0.010984105512343592,
+      "topic_cluster": "챗GPT",
+      "summary": "GPT-6.3 Astra는 뛰어난 영상·오디오 이해 능력과 자율적인 작업 검증 능력을 갖추었으며, 특히 24시간 자율 작업 모드를 통해 연구 및 산업 분야에 큰 영…",
+      "comment_signal": "항상 성능 집중 모델 출시후 비싸다고 하면, 바로 비용 효율 버전 나오면서 성능 너프 되고 다시 성능 올리는 버전 나오는 그런 반복을 하는 것 같네요. 이게 아스트라 뿐아…",
+      "hook_type": "실험"
     },
     {
       "video_id": "kEWVKWukX-I",
       "channel_name": "조코딩 JoCoding",
       "title": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
-      "thumbnail_url": "https://i.ytimg.com/vi/kEWVKWukX-I/hqdefault.jpg?v=6b1e5eb4",
+      "thumbnail_url": "https://i.ytimg.com/vi/kEWVKWukX-I/hqdefault.jpg",
       "video_url": "https://www.youtube.com/watch?v=kEWVKWukX-I",
-      "published_at": "2026-12-13T09:00:36Z",
-      "view_count": 3219,
-      "like_count": 142,
-      "comment_count": 0,
-      "engagement_rate": 0.04411307859583722,
-      "topic_cluster": "Claude",
-      "summary": "GPT-6.3 Astra, 나노바나나 3, 엔트로픽 model 7, Claude Duet 등 최신 AI 모델과 기술 업데이트 및 뇌 읽는 AI 같은 차세대 기술 트…",
-      "comment_signal": "댓글 반응은 아직 약한 편입니다.",
+      "published_at": "2026-12-13T11:18:51Z",
+      "view_count": 47274,
+      "like_count": 412,
+      "comment_count": 16,
+      "engagement_rate": 0.009053602403012227,
+      "topic_cluster": "ChatGPT",
+      "summary": "GPT-6.3 Astra, 나노바나나 3, 엔트로픽 model 7 등 최신 AI 모델과 기술들의 주요 특징을 정리한 IT 소식입니다.",
+      "comment_signal": "조코딩 보고 바이브 코딩이라는 걸 알았습니다. 책도 구매해서 배우고 있습니다. 가끔 이해가 안될 때는 ChatGPT에게 도움을 받고 있습니다. 저도 멋진 걸 만들어서 조코…",
       "hook_type": "긴급성"
+    },
+    {
+      "video_id": "f4cuRQTNc0w",
+      "channel_name": "Adrian Twarog",
+      "title": "OpenAI Astra 6.3 Is Now The Best AI Model!",
+      "thumbnail_url": "https://i.ytimg.com/vi/f4cuRQTNc0w/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=f4cuRQTNc0w",
+      "published_at": "2026-12-13T11:47:44Z",
+      "view_count": 38238,
+      "like_count": 183,
+      "comment_count": 31,
+      "engagement_rate": 0.005596527015011245,
+      "topic_cluster": "OpenAI",
+      "summary": "오픈AI가 공개한 GPT-6.3 Astra는 이전 모델 대비 3배 저렴한 비용과 25% 향상된 속도를 제공하여 강력한 성능과 가성비를 갖춘 모델로 평가받습니다.",
+      "comment_signal": "Were you doing the editing directly through chatgtp or a third party it looks like your using a…",
+      "hook_type": "긴급성"
+    },
+    {
+      "video_id": "bw2MTx62aBc",
+      "channel_name": "Dan Martell",
+      "title": "AI can do pretty much everything, except THIS",
+      "thumbnail_url": "https://i.ytimg.com/vi/bw2MTx62aBc/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=bw2MTx62aBc",
+      "published_at": "2026-12-13T15:01:34Z",
+      "view_count": 12475,
+      "like_count": 463,
+      "comment_count": 3,
+      "engagement_rate": 0.03735470941883767,
+      "topic_cluster": "can",
+      "summary": "AI가 거의 모든 영역에서 능력을 발휘하고 있으나, 여전히 인간의 영역으로 남은 특정한 한계를 다룹니다.",
+      "comment_signal": "Hi , Dan i am from India , i want to choose and acquire the Ai field .What necessary skills do…",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "tFVd1m4uIhc",
+      "channel_name": "Dan Martell",
+      "title": "3 skills AI cant replace",
+      "thumbnail_url": "https://i.ytimg.com/vi/tFVd1m4uIhc/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=tFVd1m4uIhc",
+      "published_at": "2026-12-13T21:01:00Z",
+      "view_count": 7376,
+      "like_count": 424,
+      "comment_count": 11,
+      "engagement_rate": 0.058975054229934924,
+      "topic_cluster": "미래직업",
+      "summary": "기술이 발전하더라도 AI가 대체할 수 없는 핵심적인 인간의 역량 3가지를 제시합니다.",
+      "comment_signal": "Humanity",
+      "hook_type": "강한 주장"
     }
   ]
 }
