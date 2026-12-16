@@ -1,136 +1,105 @@
 {
   "digest_date": "2026-12-16",
-  "generated_at": "2026-12-15T16:51:56+00:00",
-  "summary": "최근 24시간 영상 24개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'OpenAI'입니다. 특히 'GPT 아스트라가 만든 경이로운 작업물 TOP10'는 조회수 176.8K, 참여율 1.1%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'OpenAI' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 57.3K회 · 지속률 33.0% / 경쟁사 평균 28.6K회 (격차 +101%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/16\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Matt Wolfe] 103.8K뷰 · 참여율 2.0%\n   GPT-6.3 Astra is WAY Better Than I Expected!\n   ↳ OpenAI의 새로운 모델 GPT-6.3 Astra를 소개하며 비디오 입력, 지속 모드(Persistent mode), 다양한 작업 수행 능력 등을 테스트한 결과를 공유합니다.\n   https://youtu.be/SNiOGPa752Q\n\n2. AI 핵심 · [The AI Advantage] 61.7K뷰 · 참여율 2.0%\n   AI Advantage LIVE Bonus Day\n   ↳ AI Advantage LIVE의 보너스 세션으로, 지난 라이브에서 다루지 못했던 최신 AI 기술 돌파구와 주요 업데이트 소식을 전달합니다.\n   https://youtu.be/gDdPQ7oQHUU\n\n3. AI 핵심 · [The AI Automators] 35.1K뷰 · 참여율 1.2%\n   I Had GPT-6.3 Astra Build the Same App at Every Effort Level\n   ↳ GPT-6.3 Astra에게 3D 레이싱 게임 개발을 요청하고 성능 수준별(Low부터 Ultra 및 Persistent mode까지) 결과물과 소요 시간, 비용을 비교 분석합니다.\n   https://youtu.be/6ElQPt1Oxo4\n\n4. AI 핵심 · [조코딩 JoCoding] 18.0K뷰 · 참여율 2.2%\n   \"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)\n   ↳ 420만 유튜버 지무비의 채널 운영 효율화를 위해 Hermes 설치, AI 자막 생성, 롱폼 영상의 쇼츠 변환, AI 내레이션 및 영상화 비용 절감 솔루션을 적용합니다.\n   https://youtu.be/70fqh_KXjeY\n\n5. AI 핵심 · [조코딩 JoCoding] 10.7K뷰 · 참여율 1.4%\n   영상을 사람처럼 이해한다는 미친 성능의 GPT 6.3 아스트라 ㄷㄷ\n   ↳ 영상을 사람처럼 정교하게 이해하는 성능을 갖춘 GPT-6.3 Astra의 핵심 기능과 활용 가치를 심도 있게 분석합니다.\n   https://youtu.be/qjwn4Ke8iV4\n\n6. AI 핵심 · [AI 머니] 7.6K뷰 · 참여율 0.4%\n   Kling 4.5가 공개됐습니다! 과연 Seedance 2.5, HappyWan보다 나을까?\n   ↳ 새롭게 공개된 영상 생성 모델 Kling 4.5를 Seedance 2.5, HappyWan과 비교하여 애니메이션 전투, 실사 파쿠르 등 다양한 조건에서 생성 품질과 효율성을 검증합니다.\n   https://youtu.be/X3A8kIT2qg0\n\n7. AI 핵심 · [조코딩 JoCoding] 6.0K뷰 · 참여율 1.0%\n   시댄스를 압도하는 새로운 영상생성 모델의 등장\n   ↳ 기존의 영상 생성 모델인 시댄스(Seedance)를 압도하는 성능을 보여주는 새로운 생성형 AI 모델을 소개합니다.\n   https://youtu.be/MxWl1eoQpMw\n\n8. AI 핵심 · [성공지식백과] 4.1K뷰 · 참여율 1.1%\n   3D 게임 1인 개발 통째로 해결해주는 미친 툴.. ㄷㄷ\n   ↳ Tripo AI의 H3.5 모델을 사용하여 3D 게임 에셋을 생성하고, 오토 리깅과 애니메이션 기능을 활용해 3D 격투 게임을 제작하는 과정을 단계별로 시연합니다.\n   https://youtu.be/9H1DJn1azzc\n\n9. AI 핵심 · [조코딩 JoCoding] 3.8K뷰 · 참여율 0.9%\n   에이전트용 이메일이 생긴 Dots\n   ↳ 에이전트가 활용할 수 있는 전용 이메일 기능을 갖춘 Dots 플랫폼의 특징과 AI와의 연동 가능성을 설명합니다.\n   https://youtu.be/1PQf4s0IvNc\n\n10. AI 핵심 · [빌더 조쉬 Builder Josh] 2.7K뷰 · 참여율 1.3%\n   30년 동안 쓴 글과 메일을 전부 넣었더니 AI가 저한테 질문 300개를 남겼습니다(워크코어 문병용 대표님 · 그릿지 이하늘 대표님)\n   ↳ 30년간의 기록을 학습시켜 사용자의 판단 기준을 모사하는 AI 세컨드 브레인 구축법을 다루며, 업무 위임 7단계와 에이전트 활용 사례를 논의합니다.\n   https://youtu.be/_imNzzqWomY\n\n📈 스마트대디 어제 실적\n조회수 81.9K (↑43% vs 7일 평균) | 구독 +263\n시청 지속률 32.2% | 평균 시청 3분 37초\n경쟁사 평균 28.6K회 대비 내 7일 평균 +101%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 24,
-  "total_recent_video_count": 26,
+  "generated_at": "2026-12-16T10:11:59+00:00",
+  "summary": "최근 24시간 영상 20개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?'는 조회수 1.1M, 참여율 0.8%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 평균 62.6K회 (격차 -11%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/16\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 54.8K뷰 · 참여율 1.6%\n   \"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)\n   ↳ AI 도구인 Hermes를 활용해 영상 제작, 자막 생성, 쇼츠 제작, 음성 내레이션 등 유튜브 채널 운영 전반을 자동화하는 방법을 소개한다.\n   https://youtu.be/70fqh_KXjeY\n\n2. AI 핵심 · [조코딩 JoCoding] 15.5K뷰 · 참여율 0.8%\n   시댄스를 압도하는 새로운 영상생성 모델의 등장\n   ↳ 영상 생성 분야에서 기존 모델을 압도하는 성능을 보여주는 새로운 생성형 AI 모델이 등장했다.\n   https://youtu.be/MxWl1eoQpMw\n\n3. AI 핵심 · [Matt Wolfe] 8.7K뷰 · 참여율 2.3%\n   New AI model made for your PHONE (no WiFi needed!)\n   ↳ 인터넷 연결 없이 스마트폰 기기 내에서 직접 구동 가능한 새로운 AI 모델의 최신 소식을 다룬다.\n   https://youtu.be/arDChGn9LJI\n\n4. AI 핵심 · [조코딩 JoCoding] 3.9K뷰 · 참여율 1.6%\n   유료 모델까지 이겨버린 오픈소스 음성인식 모델 ㄷㄷ\n   ↳ 기존 유료 모델의 성능을 뛰어넘는 뛰어난 정확도를 갖춘 오픈소스 음성인식 모델을 소개한다.\n   https://youtu.be/Qp7Ew7BtTAg\n\n5. AI 핵심 · [조코딩 JoCoding] 3.2K뷰 · 참여율 2.0%\n   내가 뭘 보는지 뇌에서 뽑아낼 수 있다???\n   ↳ 메타(Meta)가 뇌 신호를 해석해 사람이 시각적으로 무엇을 보는지 시각화할 수 있는 AI 기술 연구 성과를 공유한다.\n   https://youtu.be/47ST86htR5g\n\n6. AI 핵심 · [조코딩 JoCoding] 1.9K뷰 · 참여율 1.2%\n   단골 얼굴까지 기억해버리는 AI 키오스크\n   ↳ 방문자의 얼굴을 인식하고 기억하여 개인 맞춤형 서비스를 제공하는 AI 키오스크 기술을 소개한다.\n   https://youtu.be/i48_a35fZ8U\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 1.6K뷰 · 참여율 1.2%\n   클로드 코드 3D 도구 5개 — 부탁 한 번에 27분 만에 크리스마스 마을\n   ↳ 클로드 코드(Claude Code)와 다양한 MCP 도구를 연동해 27분 만에 3D 캐릭터 애니메이션을 제작하는 과정을 시연한다.\n   https://youtu.be/8LSHTR7X4_E\n\n8. AI 핵심 · [The AI Advantage] 1.4K뷰 · 참여율 3.1%\n   Plan Home Energy Upgrades with Claude Projects\n   ↳ 클로드 프로젝트(Claude Projects) 기능을 활용하여 가정 내 에너지 효율 개선 계획을 체계적으로 수립하는 방법을 다룬다.\n   https://youtu.be/hlw6GxBxQeI\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 1.4K뷰 · 참여율 1.1%\n   나노바나나 3 — 제미나이 앱에서 사진 4군데를 한 문장으로 15초 안에\n   ↳ 제미나이 앱의 나노바나나 3 모델을 사용하여 사진 내 특정 요소 수정, 사물 이동, 텍스트 삽입 등 이미지 편집을 간편하게 수행하는 방법을 소개한다.\n   https://youtu.be/eZDO-FFP6NA\n\n10. AI 핵심 · [The AI Advantage] 1.1K뷰 · 참여율 2.3%\n   What's New in Claude Projects\n   ↳ 사용자의 작업 효율을 높여주는 클로드 프로젝트(Claude Projects)의 최신 기능과 활용법을 설명한다.\n   https://youtu.be/Ww7fPCr3VR8\n\n📈 스마트대디 어제 실적\n조회수 51.3K (↓8% vs 7일 평균) | 구독 +141\n시청 지속률 29.6% | 평균 시청 3분 13초\n경쟁사 평균 62.6K회 대비 내 7일 평균 -11%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 20,
+  "total_recent_video_count": 23,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 28551.0,
-  "average_engagement_rate": 0.02398878209970676,
-  "average_like_count": 384.0,
-  "average_comment_count": 111.0,
-  "best_video_id": "aq2bjNy90os",
-  "best_topic": "OpenAI",
+  "average_view_count": 62559.0,
+  "average_engagement_rate": 0.029141163947476234,
+  "average_like_count": 409.0,
+  "average_comment_count": 193.0,
+  "best_video_id": "5EFodH2XbwM",
+  "best_topic": "Claude",
   "summary_points": [
-    "가장 겹친 주제는 'OpenAI'이며 3개 영상, 평균 조회수 46.8K, 평균 참여율 1.8%입니다.",
-    "최고 실적 영상은 'GPT 아스트라가 만든 경이로운 작업물 TOP10'이며 문제 해결 훅과 뉴스 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 5회, ChatGPT 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 716, 평균 참여율 3.2%입니다.",
+    "최고 실적 영상은 '드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?'이며 긴급성 훅과 빌드 데모 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 5회, MCP 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: OpenAI",
-    "훅: 문제 해결",
-    "포맷: 뉴스 분석",
-    "기준 채널: 월텍남 - 월스트리트 테크남"
+    "주제: Claude",
+    "훅: 긴급성",
+    "포맷: 빌드 데모",
+    "기준 채널: ITSub잇섭"
   ],
   "title_suggestions": [
-    "OpenAI 직접 실험 — 이게 진짜 되나?",
-    "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
-    "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)"
+    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
   ],
   "recommendations": [
     {
-      "title": "OpenAI 직접 실험 — 이게 진짜 되나?",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
-      "thumbnail_copy": "OpenAI 바로 해결",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "SNiOGPa752Q",
-      "source": "GPT-6.3 Astra is WAY Better Than I Expected!",
-      "my_channel_context": "내 7일 평균 57.3K회 · 지속률 33.0% / 경쟁사 대비 +101%"
+      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "hlw6GxBxQeI",
+      "source": "Plan Home Energy Upgrades with Claude Projects",
+      "my_channel_context": "내 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 대비 -11%"
     },
     {
-      "title": "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
-      "thumbnail_copy": "OpenAI 핵심 3가지",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "6ElQPt1Oxo4",
-      "source": "I Had GPT-6.3 Astra Build the Same App at Every Effort Level",
-      "my_channel_context": "내 7일 평균 57.3K회 · 지속률 33.0% / 경쟁사 대비 +101%"
+      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "Ww7fPCr3VR8",
+      "source": "What's New in Claude Projects",
+      "my_channel_context": "내 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 대비 -11%"
     },
     {
-      "title": "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
-      "thumbnail_copy": "OpenAI 바로 해결",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "qsUT7WOAwCc",
-      "source": "클로드 코드 플러그인 5개 — 마크잇다운을 깔았더니 PPT 4장이 0.4초에 글자로",
-      "my_channel_context": "내 7일 평균 57.3K회 · 지속률 33.0% / 경쟁사 대비 +101%"
+      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "Me41HGwYWCc",
+      "source": "클로드 코드 업무 자동화 — 지점 매출 파일 12개를 74초 만에 표 하나로",
+      "my_channel_context": "내 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 대비 -11%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "OpenAI",
-      "count": 3,
-      "avg_view_count": 46784,
-      "avg_engagement_rate": 0.01814627998940983,
-      "avg_like_count": 772,
-      "avg_comment_count": 65,
-      "source_titles": [
-        "GPT-6.3 Astra is WAY Better Than I Expected!",
-        "I Had GPT-6.3 Astra Build the Same App at Every Effort Level",
-        "클로드 코드 플러그인 5개 — 마크잇다운을 깔았더니 PPT 4장이 0.4초에 글자로"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/SNiOGPa752Q/hqdefault.jpg",
-      "representative_video_id": "SNiOGPa752Q",
-      "representative_title": "GPT-6.3 Astra is WAY Better Than I Expected!"
-    },
-    {
       "label": "Claude",
-      "count": 3,
-      "avg_view_count": 557,
-      "avg_engagement_rate": 0.037679275914570036,
-      "avg_like_count": 9,
-      "avg_comment_count": 8,
-      "source_titles": [
-        "클로드 PPT 템플릿 12개 — 주간 보고가 30초 만에 움직이는 발표 자료로",
-        "Plan Home Energy Upgrades with Claude Projects",
-        "What's New in Claude Projects"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/V07ZobptqQE/hqdefault.jpg",
-      "representative_video_id": "V07ZobptqQE",
-      "representative_title": "클로드 PPT 템플릿 12개 — 주간 보고가 30초 만에 움직이는 발표 자료로"
-    },
-    {
-      "label": "GPT",
-      "count": 2,
-      "avg_view_count": 130112,
-      "avg_engagement_rate": 0.008857145161598056,
-      "avg_like_count": 980,
-      "avg_comment_count": 290,
-      "source_titles": [
-        "GPT 아스트라가 만든 경이로운 작업물 TOP10",
-        "GPT 신기능 '스카이다이브' 진짜 미쳤습니다 ㄷㄷㄷ..."
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/aq2bjNy90os/hqdefault.jpg",
-      "representative_video_id": "aq2bjNy90os",
-      "representative_title": "GPT 아스트라가 만든 경이로운 작업물 TOP10"
-    },
-    {
-      "label": "ChatGPT",
-      "count": 2,
-      "avg_view_count": 1234,
-      "avg_engagement_rate": 0.05111564452377916,
-      "avg_like_count": 58,
+      "count": 4,
+      "avg_view_count": 716,
+      "avg_engagement_rate": 0.03204450649432928,
+      "avg_like_count": 16,
       "avg_comment_count": 2,
       "source_titles": [
-        "Are these jobs chill, or do they give you emotional scarring?",
-        "Is AI ignoring you?"
+        "Plan Home Energy Upgrades with Claude Projects",
+        "What's New in Claude Projects",
+        "클로드 코드 업무 자동화 — 지점 매출 파일 12개를 74초 만에 표 하나로"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/w8pB303n3BU/hqdefault.jpg",
-      "representative_video_id": "w8pB303n3BU",
-      "representative_title": "Are these jobs chill, or do they give you emotional scarring?"
+      "thumbnail_url": "https://i.ytimg.com/vi/hlw6GxBxQeI/hqdefault.jpg",
+      "representative_video_id": "hlw6GxBxQeI",
+      "representative_title": "Plan Home Energy Upgrades with Claude Projects"
     },
     {
-      "label": "국산AI",
+      "label": "MCP",
+      "count": 2,
+      "avg_view_count": 28234,
+      "avg_engagement_rate": 0.013970741892379365,
+      "avg_like_count": 430,
+      "avg_comment_count": 24,
+      "source_titles": [
+        "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)",
+        "클로드 코드 3D 도구 5개 — 부탁 한 번에 27분 만에 크리스마스 마을"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/70fqh_KXjeY/hqdefault.jpg",
+      "representative_video_id": "70fqh_KXjeY",
+      "representative_title": "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)"
+    },
+    {
+      "label": "드디어",
       "count": 1,
-      "avg_view_count": 148084,
-      "avg_engagement_rate": 0.02832851624753518,
-      "avg_like_count": 2428,
-      "avg_comment_count": 1767,
+      "avg_view_count": 1060470,
+      "avg_engagement_rate": 0.008285948683131065,
+      "avg_like_count": 5418,
+      "avg_comment_count": 3369,
       "source_titles": [
         "드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?"
       ],
@@ -139,65 +108,77 @@
       "representative_title": "드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?"
     },
     {
-      "label": "Advantage",
+      "label": "OpenAI",
       "count": 1,
-      "avg_view_count": 61741,
-      "avg_engagement_rate": 0.020197275716298733,
-      "avg_like_count": 1233,
-      "avg_comment_count": 14,
+      "avg_view_count": 63405,
+      "avg_engagement_rate": 0.010298872328680703,
+      "avg_like_count": 570,
+      "avg_comment_count": 83,
       "source_titles": [
-        "AI Advantage LIVE Bonus Day"
+        "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/gDdPQ7oQHUU/hqdefault.jpg",
-      "representative_video_id": "gDdPQ7oQHUU",
-      "representative_title": "AI Advantage LIVE Bonus Day"
+      "thumbnail_url": "https://i.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
+      "representative_video_id": "j0ffEmTefSs",
+      "representative_title": "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전"
     },
     {
-      "label": "유튜브자동화",
+      "label": "시댄스를",
       "count": 1,
-      "avg_view_count": 17977,
-      "avg_engagement_rate": 0.021527507370529008,
-      "avg_like_count": 364,
-      "avg_comment_count": 23,
-      "source_titles": [
-        "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/70fqh_KXjeY/hqdefault.jpg",
-      "representative_video_id": "70fqh_KXjeY",
-      "representative_title": "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)"
-    },
-    {
-      "label": "영상을",
-      "count": 1,
-      "avg_view_count": 10725,
-      "avg_engagement_rate": 0.013706293706293707,
-      "avg_like_count": 142,
+      "avg_view_count": 15546,
+      "avg_engagement_rate": 0.007976328315965522,
+      "avg_like_count": 119,
       "avg_comment_count": 5,
       "source_titles": [
-        "영상을 사람처럼 이해한다는 미친 성능의 GPT 6.3 아스트라 ㄷㄷ"
+        "시댄스를 압도하는 새로운 영상생성 모델의 등장"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/qjwn4Ke8iV4/hqdefault.jpg",
-      "representative_video_id": "qjwn4Ke8iV4",
-      "representative_title": "영상을 사람처럼 이해한다는 미친 성능의 GPT 6.3 아스트라 ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/MxWl1eoQpMw/hqdefault.jpg",
+      "representative_video_id": "MxWl1eoQpMw",
+      "representative_title": "시댄스를 압도하는 새로운 영상생성 모델의 등장"
+    },
+    {
+      "label": "안경이",
+      "count": 1,
+      "avg_view_count": 13678,
+      "avg_engagement_rate": 0.004971487059511625,
+      "avg_like_count": 66,
+      "avg_comment_count": 2,
+      "source_titles": [
+        "AI 안경이 카톡 답장까지 해 준다고?"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/aoT8Tx9754A/hqdefault.jpg",
+      "representative_video_id": "aoT8Tx9754A",
+      "representative_title": "AI 안경이 카톡 답장까지 해 준다고?"
+    },
+    {
+      "label": "Shutting",
+      "count": 1,
+      "avg_view_count": 12588,
+      "avg_engagement_rate": 0.0411503018748014,
+      "avg_like_count": 455,
+      "avg_comment_count": 63,
+      "source_titles": [
+        "Shutting down the office for Dunesday?"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/znPE9ZZmQKg/hqdefault.jpg",
+      "representative_video_id": "znPE9ZZmQKg",
+      "representative_title": "Shutting down the office for Dunesday?"
+    },
+    {
+      "label": "수익화",
+      "count": 1,
+      "avg_view_count": 8749,
+      "avg_engagement_rate": 0.023202651731626472,
+      "avg_like_count": 197,
+      "avg_comment_count": 6,
+      "source_titles": [
+        "New AI model made for your PHONE (no WiFi needed!)"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/arDChGn9LJI/hqdefault.jpg",
+      "representative_video_id": "arDChGn9LJI",
+      "representative_title": "New AI model made for your PHONE (no WiFi needed!)"
     }
   ],
   "video_highlights": [
-    {
-      "video_id": "aq2bjNy90os",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "GPT 아스트라가 만든 경이로운 작업물 TOP10",
-      "thumbnail_url": "https://i.ytimg.com/vi/aq2bjNy90os/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=aq2bjNy90os",
-      "published_at": "2026-12-15T00:16:08Z",
-      "view_count": 176750,
-      "like_count": 1546,
-      "comment_count": 467,
-      "engagement_rate": 0.011388967468175389,
-      "topic_cluster": "GPT",
-      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "영상 디지인업은 사실상 전멸.",
-      "hook_type": "문제 해결"
-    },
     {
       "video_id": "5EFodH2XbwM",
       "channel_name": "ITSub잇섭",
@@ -205,61 +186,77 @@
       "thumbnail_url": "https://i.ytimg.com/vi/5EFodH2XbwM/hqdefault.jpg",
       "video_url": "https://www.youtube.com/watch?v=5EFodH2XbwM",
       "published_at": "2026-12-15T13:45:09Z",
-      "view_count": 148084,
-      "like_count": 2428,
-      "comment_count": 1767,
-      "engagement_rate": 0.02832851624753518,
-      "topic_cluster": "국산AI",
-      "summary": "오늘(12월 15일) 오픈된 국산 무료 AI 서비스 '모두의 AI' 3가지(SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사)를 직접 사용해보고 일반인의 시각에서…",
+      "view_count": 1060470,
+      "like_count": 5418,
+      "comment_count": 3369,
+      "engagement_rate": 0.008285948683131065,
+      "topic_cluster": "드디어",
+      "summary": "정부 주도로 시작된 국산 무료 AI 서비스인 SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사의 실제 사용 성능과 활용 범위를 솔직하게 리뷰한다.",
       "comment_signal": "그냥 말씀드릴게요 2년전에 gpt처음 나왔을때도 수능 풀라하면 40점은 나왔습니다. 모두의 ai는 20점 나옵니다. 지금 gpt정도의 성능이 나오려면 최소 3년은 더 걸린…",
       "hook_type": "긴급성"
     },
     {
-      "video_id": "SNiOGPa752Q",
-      "channel_name": "Matt Wolfe",
-      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
-      "thumbnail_url": "https://i.ytimg.com/vi/SNiOGPa752Q/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
-      "published_at": "2026-12-15T00:08:48Z",
-      "view_count": 103805,
-      "like_count": 1914,
-      "comment_count": 151,
-      "engagement_rate": 0.019893068734646694,
+      "video_id": "j0ffEmTefSs",
+      "channel_name": "안될공학 - IT 테크 신기술",
+      "title": "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전",
+      "thumbnail_url": "https://i.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=j0ffEmTefSs",
+      "published_at": "2026-12-16T05:02:04Z",
+      "view_count": 63405,
+      "like_count": 570,
+      "comment_count": 83,
+      "engagement_rate": 0.010298872328680703,
       "topic_cluster": "OpenAI",
-      "summary": "OpenAI의 새로운 모델 GPT-6.3 Astra를 소개하며 비디오 입력, 지속 모드(Persistent mode), 다양한 작업 수행 능력 등을 테스트한 결과를…",
-      "comment_signal": "You really are unlucky. You hit publish again, and now OpenAI released SkyDive - an even crazie…",
+      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
+      "comment_signal": "기존에 OS 주도권이라고 하는 건 기존에 CPU ISA 주도권이랑 비슷한 느낌이었음. 결국 \"사람들이 많이 쓰는 어떤 프로그램이, 특정 규격을 맞춰야 하는가\" 같은 느낌인…",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "oCZsudyUx-4",
-      "channel_name": "월텍남 - 월스트리트 테크남",
-      "title": "GPT 신기능 '스카이다이브' 진짜 미쳤습니다 ㄷㄷㄷ...",
-      "thumbnail_url": "https://i.ytimg.com/vi/oCZsudyUx-4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=oCZsudyUx-4",
-      "published_at": "2026-12-15T09:09:42Z",
-      "view_count": 83474,
-      "like_count": 414,
-      "comment_count": 114,
-      "engagement_rate": 0.006325322855020725,
-      "topic_cluster": "GPT",
-      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "ai가 발전해서 ai 나대신 일해주고 난 겜만해도 될줄 알았는데 왜 게임은 ai가 하고 난 더 일을하는거냐?",
-      "hook_type": "솔직 검증"
+      "video_id": "70fqh_KXjeY",
+      "channel_name": "조코딩 JoCoding",
+      "title": "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)",
+      "thumbnail_url": "https://i.ytimg.com/vi/70fqh_KXjeY/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=70fqh_KXjeY",
+      "published_at": "2026-12-15T12:00:37Z",
+      "view_count": 54845,
+      "like_count": 845,
+      "comment_count": 45,
+      "engagement_rate": 0.016227550369222354,
+      "topic_cluster": "MCP",
+      "summary": "AI 도구인 Hermes를 활용해 영상 제작, 자막 생성, 쇼츠 제작, 음성 내레이션 등 유튜브 채널 운영 전반을 자동화하는 방법을 소개한다.",
+      "comment_signal": "웹툰은 happy wan 사용하세요. seedance 2.5 보다 퀄리티 더 좋고, 가격은 더 쌉니다.",
+      "hook_type": "문제 해결"
     },
     {
-      "video_id": "gDdPQ7oQHUU",
-      "channel_name": "The AI Advantage",
-      "title": "AI Advantage LIVE Bonus Day",
-      "thumbnail_url": "https://i.ytimg.com/vi/gDdPQ7oQHUU/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=gDdPQ7oQHUU",
-      "published_at": "2026-12-14T20:35:13Z",
-      "view_count": 61741,
-      "like_count": 1233,
-      "comment_count": 14,
-      "engagement_rate": 0.020197275716298733,
-      "topic_cluster": "Advantage",
-      "summary": "AI Advantage LIVE의 보너스 세션으로, 지난 라이브에서 다루지 못했던 최신 AI 기술 돌파구와 주요 업데이트 소식을 전달합니다.",
-      "comment_signal": "For those of us who are on the 3rd bootcamp - it would be awesome to access these skills right…",
+      "video_id": "MxWl1eoQpMw",
+      "channel_name": "조코딩 JoCoding",
+      "title": "시댄스를 압도하는 새로운 영상생성 모델의 등장",
+      "thumbnail_url": "https://i.ytimg.com/vi/MxWl1eoQpMw/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=MxWl1eoQpMw",
+      "published_at": "2026-12-15T11:00:39Z",
+      "view_count": 15546,
+      "like_count": 119,
+      "comment_count": 5,
+      "engagement_rate": 0.007976328315965522,
+      "topic_cluster": "시댄스를",
+      "summary": "영상 생성 분야에서 기존 모델을 압도하는 성능을 보여주는 새로운 생성형 AI 모델이 등장했다.",
+      "comment_signal": "음.. 한달뒤면 다들생각하는거 20분 깨끗하게 싸게 판매 하는 플랫폼 나오면 대박나겠다",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "aoT8Tx9754A",
+      "channel_name": "테크몽 Techmong",
+      "title": "AI 안경이 카톡 답장까지 해 준다고?",
+      "thumbnail_url": "https://i.ytimg.com/vi/aoT8Tx9754A/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=aoT8Tx9754A",
+      "published_at": "2026-12-15T11:00:05Z",
+      "view_count": 13678,
+      "like_count": 66,
+      "comment_count": 2,
+      "engagement_rate": 0.004971487059511625,
+      "topic_cluster": "안경이",
+      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
+      "comment_signal": "별로다",
       "hook_type": "문제 해결"
     }
   ]
