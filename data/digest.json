@@ -1,200 +1,185 @@
 {
-  "digest_date": "2026-12-16",
-  "generated_at": "2026-12-16T10:11:59+00:00",
-  "summary": "최근 24시간 영상 20개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 '드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?'는 조회수 1.1M, 참여율 0.8%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'Claude' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 평균 62.6K회 (격차 -11%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/16\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 54.8K뷰 · 참여율 1.6%\n   \"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)\n   ↳ AI 도구인 Hermes를 활용해 영상 제작, 자막 생성, 쇼츠 제작, 음성 내레이션 등 유튜브 채널 운영 전반을 자동화하는 방법을 소개한다.\n   https://youtu.be/70fqh_KXjeY\n\n2. AI 핵심 · [조코딩 JoCoding] 15.5K뷰 · 참여율 0.8%\n   시댄스를 압도하는 새로운 영상생성 모델의 등장\n   ↳ 영상 생성 분야에서 기존 모델을 압도하는 성능을 보여주는 새로운 생성형 AI 모델이 등장했다.\n   https://youtu.be/MxWl1eoQpMw\n\n3. AI 핵심 · [Matt Wolfe] 8.7K뷰 · 참여율 2.3%\n   New AI model made for your PHONE (no WiFi needed!)\n   ↳ 인터넷 연결 없이 스마트폰 기기 내에서 직접 구동 가능한 새로운 AI 모델의 최신 소식을 다룬다.\n   https://youtu.be/arDChGn9LJI\n\n4. AI 핵심 · [조코딩 JoCoding] 3.9K뷰 · 참여율 1.6%\n   유료 모델까지 이겨버린 오픈소스 음성인식 모델 ㄷㄷ\n   ↳ 기존 유료 모델의 성능을 뛰어넘는 뛰어난 정확도를 갖춘 오픈소스 음성인식 모델을 소개한다.\n   https://youtu.be/Qp7Ew7BtTAg\n\n5. AI 핵심 · [조코딩 JoCoding] 3.2K뷰 · 참여율 2.0%\n   내가 뭘 보는지 뇌에서 뽑아낼 수 있다???\n   ↳ 메타(Meta)가 뇌 신호를 해석해 사람이 시각적으로 무엇을 보는지 시각화할 수 있는 AI 기술 연구 성과를 공유한다.\n   https://youtu.be/47ST86htR5g\n\n6. AI 핵심 · [조코딩 JoCoding] 1.9K뷰 · 참여율 1.2%\n   단골 얼굴까지 기억해버리는 AI 키오스크\n   ↳ 방문자의 얼굴을 인식하고 기억하여 개인 맞춤형 서비스를 제공하는 AI 키오스크 기술을 소개한다.\n   https://youtu.be/i48_a35fZ8U\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 1.6K뷰 · 참여율 1.2%\n   클로드 코드 3D 도구 5개 — 부탁 한 번에 27분 만에 크리스마스 마을\n   ↳ 클로드 코드(Claude Code)와 다양한 MCP 도구를 연동해 27분 만에 3D 캐릭터 애니메이션을 제작하는 과정을 시연한다.\n   https://youtu.be/8LSHTR7X4_E\n\n8. AI 핵심 · [The AI Advantage] 1.4K뷰 · 참여율 3.1%\n   Plan Home Energy Upgrades with Claude Projects\n   ↳ 클로드 프로젝트(Claude Projects) 기능을 활용하여 가정 내 에너지 효율 개선 계획을 체계적으로 수립하는 방법을 다룬다.\n   https://youtu.be/hlw6GxBxQeI\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 1.4K뷰 · 참여율 1.1%\n   나노바나나 3 — 제미나이 앱에서 사진 4군데를 한 문장으로 15초 안에\n   ↳ 제미나이 앱의 나노바나나 3 모델을 사용하여 사진 내 특정 요소 수정, 사물 이동, 텍스트 삽입 등 이미지 편집을 간편하게 수행하는 방법을 소개한다.\n   https://youtu.be/eZDO-FFP6NA\n\n10. AI 핵심 · [The AI Advantage] 1.1K뷰 · 참여율 2.3%\n   What's New in Claude Projects\n   ↳ 사용자의 작업 효율을 높여주는 클로드 프로젝트(Claude Projects)의 최신 기능과 활용법을 설명한다.\n   https://youtu.be/Ww7fPCr3VR8\n\n📈 스마트대디 어제 실적\n조회수 51.3K (↓8% vs 7일 평균) | 구독 +141\n시청 지속률 29.6% | 평균 시청 3분 13초\n경쟁사 평균 62.6K회 대비 내 7일 평균 -11%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 20,
-  "total_recent_video_count": 23,
+  "digest_date": "2026-12-17",
+  "generated_at": "2026-12-17T03:11:25+00:00",
+  "summary": "최근 24시간 영상 24개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'OpenAI'입니다. 특히 '컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전'는 조회수 156.5K, 참여율 0.7%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'OpenAI' 주제가 8개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 55.4K회 · 지속률 30.8% / 경쟁사 평균 22.3K회 (격차 +148%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/17\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 82.0K뷰 · 참여율 1.0%\n   내가 뭘 보는지 뇌에서 뽑아낼 수 있다???\n   ↳ 메타와 AI 기술을 활용해 인간의 뇌 활동 데이터를 시각화하여 현재 관찰 중인 대상을 식별하는 기술을 다룬 영상입니다.\n   https://youtu.be/47ST86htR5g\n\n2. AI 핵심 · [Matt Wolfe] 41.9K뷰 · 참여율 2.4%\n   ChatGPT Just Changed How I Use My Computer\n   ↳ 오픈AI의 스카이다이브가 컴퓨터 사용 방식을 어떻게 변화시켰는지 다양한 활용 사례를 통해 보여주며 새로운 AI 도구의 가능성을 제시합니다.\n   https://youtu.be/LMPo_oh-T1U\n\n3. AI 핵심 · [AI 머니] 22.6K뷰 · 참여율 0.9%\n   사람들이 벌써 챗GPT 스카이다이브를 이렇게 쓰고 있습니다 ㄷㄷ | 역대급 활용 사례 20가지\n   ↳ 컴퓨터 화면을 제어하는 챗GPT 스카이다이브를 활용하여 영상 편집, 프로그램 운용, 게임 등 20가지 실제 사례를 분석하고 장단점을 요약했습니다.\n   https://youtu.be/jBuzzUGY4Ww\n\n4. AI 핵심 · [조코딩 JoCoding] 16.7K뷰 · 참여율 0.9%\n   유료 모델까지 이겨버린 오픈소스 음성인식 모델 ㄷㄷ\n   ↳ 유료 모델 이상의 성능을 발휘하는 오픈소스 음성인식 모델의 등장과 그 파급력을 다루고 있습니다.\n   https://youtu.be/Qp7Ew7BtTAg\n\n5. AI 핵심 · [Matt Wolfe] 15.7K뷰 · 참여율 1.4%\n   Let's See What AI Can Do Today\n   ↳ 최신 AI 도구와 뉴스, 흥미로운 실험 등을 실시간으로 테스트하며 AI 분야의 최신 동향을 탐구합니다.\n   https://youtu.be/QOscc5DLlRQ\n\n6. AI 핵심 · [조코딩 JoCoding] 13.2K뷰 · 참여율 0.9%\n   영상통화가 가능해진 오픈소스 영상 모델\n   ↳ 실시간 영상통화가 가능한 수준의 오픈소스 영상 모델 기술을 소개합니다.\n   https://youtu.be/z7MgF9oVNyE\n\n7. AI 핵심 · [조코딩 JoCoding] 11.2K뷰 · 참여율 0.8%\n   🎁 챗GPT Plus(29,000원) 한 달 구독권 공짜로 받아 가세요!!\n   ↳ 오픈AI 팝업스토어 '닷생본부'를 방문하여 챗GPT 유료 구독권 혜택과 AI 에이전트 '닷츠'를 체험한 경험을 공유합니다.\n   https://youtu.be/TxLfFnoohY8\n\n8. AI 핵심 · [조코딩 JoCoding] 6.4K뷰 · 참여율 0.7%\n   1시간 녹음을 6초 만에 받아쓴다는 MS 모델??\n   ↳ 마이크로소프트가 개발한 대규모 오디오 데이터를 순식간에 텍스트로 변환하는 초고속 음성인식 모델을 소개합니다.\n   https://youtu.be/GSQJUgbMGok\n\n9. AI 핵심 · [AI 머니] 5.4K뷰 · 참여율 0.3%\n   선 넘은 기능을 풀어 버린 챗GPT... 이제 키보드 버리셔도 됩니다\n   ↳ 오픈AI의 스카이다이브 공식 라이브 시연을 분석하여 키보드 없이 컴퓨터를 제어하는 기능의 실제 성능과 활용성을 정리했습니다.\n   https://youtu.be/oX98RyaRP8U\n\n10. AI 핵심 · [조코딩 JoCoding] 4.2K뷰 · 참여율 1.0%\n   단골 얼굴까지 기억해버리는 AI 키오스크\n   ↳ 사용자의 얼굴을 기억하고 단골 정보를 인식하여 맞춤형 서비스를 제공하는 AI 키오스크 기술을 설명합니다.\n   https://youtu.be/i48_a35fZ8U\n\n📈 스마트대디 어제 실적\n조회수 39.1K (↓29% vs 7일 평균) | 구독 +103\n시청 지속률 29.0% | 평균 시청 2분 59초\n경쟁사 평균 22.3K회 대비 내 7일 평균 +148%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 24,
+  "total_recent_video_count": 34,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 62559.0,
-  "average_engagement_rate": 0.029141163947476234,
-  "average_like_count": 409.0,
-  "average_comment_count": 193.0,
-  "best_video_id": "5EFodH2XbwM",
-  "best_topic": "Claude",
+  "average_view_count": 22329.0,
+  "average_engagement_rate": 0.023779976880268422,
+  "average_like_count": 325.0,
+  "average_comment_count": 37.0,
+  "best_video_id": "j0ffEmTefSs",
+  "best_topic": "OpenAI",
   "summary_points": [
-    "가장 겹친 주제는 'Claude'이며 4개 영상, 평균 조회수 716, 평균 참여율 3.2%입니다.",
-    "최고 실적 영상은 '드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?'이며 긴급성 훅과 빌드 데모 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 5회, MCP 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'OpenAI'이며 8개 영상, 평균 조회수 30.3K, 평균 참여율 1.7%입니다.",
+    "최고 실적 영상은 '컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전'이며 문제 해결 훅과 뉴스 분석 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 OpenAI 8회, ChatGPT 8회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: Claude",
-    "훅: 긴급성",
-    "포맷: 빌드 데모",
-    "기준 채널: ITSub잇섭"
+    "주제: OpenAI",
+    "훅: 문제 해결",
+    "포맷: 뉴스 분석",
+    "기준 채널: 안될공학 - IT 테크 신기술"
   ],
   "title_suggestions": [
-    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
+    "OpenAI 직접 실험 — 이게 진짜 되나?",
+    "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+    "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)"
   ],
   "recommendations": [
     {
-      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "hlw6GxBxQeI",
-      "source": "Plan Home Energy Upgrades with Claude Projects",
-      "my_channel_context": "내 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 대비 -11%"
+      "title": "OpenAI 직접 실험 — 이게 진짜 되나?",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
+      "thumbnail_copy": "OpenAI 바로 해결",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "j0ffEmTefSs",
+      "source": "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전",
+      "my_channel_context": "내 7일 평균 55.4K회 · 지속률 30.8% / 경쟁사 대비 +148%"
     },
     {
-      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "Ww7fPCr3VR8",
-      "source": "What's New in Claude Projects",
-      "my_channel_context": "내 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 대비 -11%"
+      "title": "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
+      "thumbnail_copy": "OpenAI 바로 해결",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "LMPo_oh-T1U",
+      "source": "ChatGPT Just Changed How I Use My Computer",
+      "my_channel_context": "내 7일 평균 55.4K회 · 지속률 30.8% / 경쟁사 대비 +148%"
     },
     {
-      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "Claude 바로 해결",
-      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
-      "source_video_id": "Me41HGwYWCc",
-      "source": "클로드 코드 업무 자동화 — 지점 매출 파일 12개를 74초 만에 표 하나로",
-      "my_channel_context": "내 7일 평균 55.7K회 · 지속률 32.1% / 경쟁사 대비 -11%"
+      "title": "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
+      "thumbnail_copy": "OpenAI 바로 해결",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "jBuzzUGY4Ww",
+      "source": "사람들이 벌써 챗GPT 스카이다이브를 이렇게 쓰고 있습니다 ㄷㄷ | 역대급 활용 사례 20가지",
+      "my_channel_context": "내 7일 평균 55.4K회 · 지속률 30.8% / 경쟁사 대비 +148%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "Claude",
-      "count": 4,
-      "avg_view_count": 716,
-      "avg_engagement_rate": 0.03204450649432928,
-      "avg_like_count": 16,
-      "avg_comment_count": 2,
-      "source_titles": [
-        "Plan Home Energy Upgrades with Claude Projects",
-        "What's New in Claude Projects",
-        "클로드 코드 업무 자동화 — 지점 매출 파일 12개를 74초 만에 표 하나로"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/hlw6GxBxQeI/hqdefault.jpg",
-      "representative_video_id": "hlw6GxBxQeI",
-      "representative_title": "Plan Home Energy Upgrades with Claude Projects"
-    },
-    {
-      "label": "MCP",
-      "count": 2,
-      "avg_view_count": 28234,
-      "avg_engagement_rate": 0.013970741892379365,
-      "avg_like_count": 430,
-      "avg_comment_count": 24,
-      "source_titles": [
-        "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)",
-        "클로드 코드 3D 도구 5개 — 부탁 한 번에 27분 만에 크리스마스 마을"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/70fqh_KXjeY/hqdefault.jpg",
-      "representative_video_id": "70fqh_KXjeY",
-      "representative_title": "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)"
-    },
-    {
-      "label": "드디어",
-      "count": 1,
-      "avg_view_count": 1060470,
-      "avg_engagement_rate": 0.008285948683131065,
-      "avg_like_count": 5418,
-      "avg_comment_count": 3369,
-      "source_titles": [
-        "드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/5EFodH2XbwM/hqdefault.jpg",
-      "representative_video_id": "5EFodH2XbwM",
-      "representative_title": "드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?"
-    },
-    {
       "label": "OpenAI",
-      "count": 1,
-      "avg_view_count": 63405,
-      "avg_engagement_rate": 0.010298872328680703,
-      "avg_like_count": 570,
-      "avg_comment_count": 83,
+      "count": 8,
+      "avg_view_count": 30312,
+      "avg_engagement_rate": 0.016988686967939953,
+      "avg_like_count": 271,
+      "avg_comment_count": 34,
       "source_titles": [
-        "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전"
+        "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전",
+        "ChatGPT Just Changed How I Use My Computer",
+        "사람들이 벌써 챗GPT 스카이다이브를 이렇게 쓰고 있습니다 ㄷㄷ | 역대급 활용 사례 20가지"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
       "representative_video_id": "j0ffEmTefSs",
       "representative_title": "컴퓨터 화면 그대로 보는 충격... OpenAI Skydive가 맥, 윈도우 OS 패권에 정면 도전"
     },
     {
-      "label": "시댄스를",
+      "label": "Gemini",
+      "count": 2,
+      "avg_view_count": 8739,
+      "avg_engagement_rate": 0.04016542529099039,
+      "avg_like_count": 152,
+      "avg_comment_count": 18,
+      "source_titles": [
+        "Let's See What AI Can Do Today",
+        "I Made a BETTER CS2 in Roblox with AI"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/QOscc5DLlRQ/hqdefault.jpg",
+      "representative_video_id": "QOscc5DLlRQ",
+      "representative_title": "Let's See What AI Can Do Today"
+    },
+    {
+      "label": "Claude",
+      "count": 2,
+      "avg_view_count": 840,
+      "avg_engagement_rate": 0.009489196086485175,
+      "avg_like_count": 4,
+      "avg_comment_count": 4,
+      "source_titles": [
+        "클로드 코드 업무 자동화 — 지점 매출 파일 12개를 74초 만에 표 하나로",
+        "클로드 먼저 질문하기 — 빈칸투성이 송년회 메일에 조건 8개가 전부"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Me41HGwYWCc/hqdefault.jpg",
+      "representative_video_id": "Me41HGwYWCc",
+      "representative_title": "클로드 코드 업무 자동화 — 지점 매출 파일 12개를 74초 만에 표 하나로"
+    },
+    {
+      "label": "ChatGPT",
       "count": 1,
-      "avg_view_count": 15546,
-      "avg_engagement_rate": 0.007976328315965522,
-      "avg_like_count": 119,
+      "avg_view_count": 95084,
+      "avg_engagement_rate": 0.026345126414538723,
+      "avg_like_count": 2436,
+      "avg_comment_count": 69,
+      "source_titles": [
+        "You NEED to try ChatGPT SKYDIVE"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nsJCrKU1THI/hqdefault.jpg",
+      "representative_video_id": "nsJCrKU1THI",
+      "representative_title": "You NEED to try ChatGPT SKYDIVE"
+    },
+    {
+      "label": "내가",
+      "count": 1,
+      "avg_view_count": 81976,
+      "avg_engagement_rate": 0.010429881916658534,
+      "avg_like_count": 713,
+      "avg_comment_count": 142,
+      "source_titles": [
+        "내가 뭘 보는지 뇌에서 뽑아낼 수 있다???"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/47ST86htR5g/hqdefault.jpg",
+      "representative_video_id": "47ST86htR5g",
+      "representative_title": "내가 뭘 보는지 뇌에서 뽑아낼 수 있다???"
+    },
+    {
+      "label": "Arc",
+      "count": 1,
+      "avg_view_count": 43386,
+      "avg_engagement_rate": 0.032545060618632736,
+      "avg_like_count": 1345,
+      "avg_comment_count": 67,
+      "source_titles": [
+        "How to make 2027 the best year of your life"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pkek7RCaRfE/hqdefault.jpg",
+      "representative_video_id": "pkek7RCaRfE",
+      "representative_title": "How to make 2027 the best year of your life"
+    },
+    {
+      "label": "Whisper",
+      "count": 1,
+      "avg_view_count": 16696,
+      "avg_engagement_rate": 0.008564925730713943,
+      "avg_like_count": 138,
       "avg_comment_count": 5,
       "source_titles": [
-        "시댄스를 압도하는 새로운 영상생성 모델의 등장"
+        "유료 모델까지 이겨버린 오픈소스 음성인식 모델 ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/MxWl1eoQpMw/hqdefault.jpg",
-      "representative_video_id": "MxWl1eoQpMw",
-      "representative_title": "시댄스를 압도하는 새로운 영상생성 모델의 등장"
+      "thumbnail_url": "https://i.ytimg.com/vi/Qp7Ew7BtTAg/hqdefault.jpg",
+      "representative_video_id": "Qp7Ew7BtTAg",
+      "representative_title": "유료 모델까지 이겨버린 오픈소스 음성인식 모델 ㄷㄷ"
     },
     {
-      "label": "안경이",
+      "label": "영상통화가",
       "count": 1,
-      "avg_view_count": 13678,
-      "avg_engagement_rate": 0.004971487059511625,
-      "avg_like_count": 66,
-      "avg_comment_count": 2,
+      "avg_view_count": 13249,
+      "avg_engagement_rate": 0.009359196920522304,
+      "avg_like_count": 117,
+      "avg_comment_count": 7,
       "source_titles": [
-        "AI 안경이 카톡 답장까지 해 준다고?"
+        "영상통화가 가능해진 오픈소스 영상 모델"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/aoT8Tx9754A/hqdefault.jpg",
-      "representative_video_id": "aoT8Tx9754A",
-      "representative_title": "AI 안경이 카톡 답장까지 해 준다고?"
-    },
-    {
-      "label": "Shutting",
-      "count": 1,
-      "avg_view_count": 12588,
-      "avg_engagement_rate": 0.0411503018748014,
-      "avg_like_count": 455,
-      "avg_comment_count": 63,
-      "source_titles": [
-        "Shutting down the office for Dunesday?"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/znPE9ZZmQKg/hqdefault.jpg",
-      "representative_video_id": "znPE9ZZmQKg",
-      "representative_title": "Shutting down the office for Dunesday?"
-    },
-    {
-      "label": "수익화",
-      "count": 1,
-      "avg_view_count": 8749,
-      "avg_engagement_rate": 0.023202651731626472,
-      "avg_like_count": 197,
-      "avg_comment_count": 6,
-      "source_titles": [
-        "New AI model made for your PHONE (no WiFi needed!)"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/arDChGn9LJI/hqdefault.jpg",
-      "representative_video_id": "arDChGn9LJI",
-      "representative_title": "New AI model made for your PHONE (no WiFi needed!)"
+      "thumbnail_url": "https://i.ytimg.com/vi/z7MgF9oVNyE/hqdefault.jpg",
+      "representative_video_id": "z7MgF9oVNyE",
+      "representative_title": "영상통화가 가능해진 오픈소스 영상 모델"
     }
   ],
   "video_highlights": [
-    {
-      "video_id": "5EFodH2XbwM",
-      "channel_name": "ITSub잇섭",
-      "title": "드디어 오늘 오픈된 \"모두의 AI\".. 솔직하게 어떻냐구요?",
-      "thumbnail_url": "https://i.ytimg.com/vi/5EFodH2XbwM/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=5EFodH2XbwM",
-      "published_at": "2026-12-15T13:45:09Z",
-      "view_count": 1060470,
-      "like_count": 5418,
-      "comment_count": 3369,
-      "engagement_rate": 0.008285948683131065,
-      "topic_cluster": "드디어",
-      "summary": "정부 주도로 시작된 국산 무료 AI 서비스인 SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사의 실제 사용 성능과 활용 범위를 솔직하게 리뷰한다.",
-      "comment_signal": "그냥 말씀드릴게요 2년전에 gpt처음 나왔을때도 수능 풀라하면 40점은 나왔습니다. 모두의 ai는 20점 나옵니다. 지금 gpt정도의 성능이 나오려면 최소 3년은 더 걸린…",
-      "hook_type": "긴급성"
-    },
     {
       "video_id": "j0ffEmTefSs",
       "channel_name": "안될공학 - IT 테크 신기술",
@@ -202,61 +187,77 @@
       "thumbnail_url": "https://i.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
       "video_url": "https://www.youtube.com/watch?v=j0ffEmTefSs",
       "published_at": "2026-12-16T05:02:04Z",
-      "view_count": 63405,
-      "like_count": 570,
-      "comment_count": 83,
-      "engagement_rate": 0.010298872328680703,
+      "view_count": 156480,
+      "like_count": 910,
+      "comment_count": 110,
+      "engagement_rate": 0.00651840490797546,
       "topic_cluster": "OpenAI",
       "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "기존에 OS 주도권이라고 하는 건 기존에 CPU ISA 주도권이랑 비슷한 느낌이었음. 결국 \"사람들이 많이 쓰는 어떤 프로그램이, 특정 규격을 맞춰야 하는가\" 같은 느낌인…",
+      "comment_signal": "아니 이게 컴퓨터에서만 되는게 아니고 폰에서도 저러고 있다니깐? 제일 싼 항공권 검색해달라니깐 검색창 열어서 검색하고있어. 난 그냥 보여지는 효과인줄알았는데 진짜 찾고있더…",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "70fqh_KXjeY",
+      "video_id": "nsJCrKU1THI",
+      "channel_name": "Dan Martell",
+      "title": "You NEED to try ChatGPT SKYDIVE",
+      "thumbnail_url": "https://i.ytimg.com/vi/nsJCrKU1THI/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=nsJCrKU1THI",
+      "published_at": "2026-12-16T15:07:50Z",
+      "view_count": 95084,
+      "like_count": 2436,
+      "comment_count": 69,
+      "engagement_rate": 0.026345126414538723,
+      "topic_cluster": "ChatGPT",
+      "summary": "",
+      "comment_signal": "And now it can harvest all of your data and information and nothing is sacred or protected beca…",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "47ST86htR5g",
       "channel_name": "조코딩 JoCoding",
-      "title": "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)",
-      "thumbnail_url": "https://i.ytimg.com/vi/70fqh_KXjeY/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=70fqh_KXjeY",
-      "published_at": "2026-12-15T12:00:37Z",
-      "view_count": 54845,
-      "like_count": 845,
-      "comment_count": 45,
-      "engagement_rate": 0.016227550369222354,
-      "topic_cluster": "MCP",
-      "summary": "AI 도구인 Hermes를 활용해 영상 제작, 자막 생성, 쇼츠 제작, 음성 내레이션 등 유튜브 채널 운영 전반을 자동화하는 방법을 소개한다.",
-      "comment_signal": "웹툰은 happy wan 사용하세요. seedance 2.5 보다 퀄리티 더 좋고, 가격은 더 쌉니다.",
+      "title": "내가 뭘 보는지 뇌에서 뽑아낼 수 있다???",
+      "thumbnail_url": "https://i.ytimg.com/vi/47ST86htR5g/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=47ST86htR5g",
+      "published_at": "2026-12-16T08:00:18Z",
+      "view_count": 81976,
+      "like_count": 713,
+      "comment_count": 142,
+      "engagement_rate": 0.010429881916658534,
+      "topic_cluster": "내가",
+      "summary": "메타와 AI 기술을 활용해 인간의 뇌 활동 데이터를 시각화하여 현재 관찰 중인 대상을 식별하는 기술을 다룬 영상입니다.",
+      "comment_signal": "다들 머리 은박지로 감아!!!!",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "MxWl1eoQpMw",
-      "channel_name": "조코딩 JoCoding",
-      "title": "시댄스를 압도하는 새로운 영상생성 모델의 등장",
-      "thumbnail_url": "https://i.ytimg.com/vi/MxWl1eoQpMw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=MxWl1eoQpMw",
-      "published_at": "2026-12-15T11:00:39Z",
-      "view_count": 15546,
-      "like_count": 119,
-      "comment_count": 5,
-      "engagement_rate": 0.007976328315965522,
-      "topic_cluster": "시댄스를",
-      "summary": "영상 생성 분야에서 기존 모델을 압도하는 성능을 보여주는 새로운 생성형 AI 모델이 등장했다.",
-      "comment_signal": "음.. 한달뒤면 다들생각하는거 20분 깨끗하게 싸게 판매 하는 플랫폼 나오면 대박나겠다",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "aoT8Tx9754A",
-      "channel_name": "테크몽 Techmong",
-      "title": "AI 안경이 카톡 답장까지 해 준다고?",
-      "thumbnail_url": "https://i.ytimg.com/vi/aoT8Tx9754A/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=aoT8Tx9754A",
-      "published_at": "2026-12-15T11:00:05Z",
-      "view_count": 13678,
-      "like_count": 66,
-      "comment_count": 2,
-      "engagement_rate": 0.004971487059511625,
-      "topic_cluster": "안경이",
+      "video_id": "pkek7RCaRfE",
+      "channel_name": "Dan Martell",
+      "title": "How to make 2027 the best year of your life",
+      "thumbnail_url": "https://i.ytimg.com/vi/pkek7RCaRfE/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=pkek7RCaRfE",
+      "published_at": "2026-12-16T15:00:26Z",
+      "view_count": 43386,
+      "like_count": 1345,
+      "comment_count": 67,
+      "engagement_rate": 0.032545060618632736,
+      "topic_cluster": "Arc",
       "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "별로다",
+      "comment_signal": "I am a 17yo from india. i have watched your videos, you mainly inspired me and I wanna share it…",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "LMPo_oh-T1U",
+      "channel_name": "Matt Wolfe",
+      "title": "ChatGPT Just Changed How I Use My Computer",
+      "thumbnail_url": "https://i.ytimg.com/vi/LMPo_oh-T1U/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
+      "published_at": "2026-12-16T19:58:28Z",
+      "view_count": 41881,
+      "like_count": 880,
+      "comment_count": 127,
+      "engagement_rate": 0.02404431603829899,
+      "topic_cluster": "OpenAI",
+      "summary": "오픈AI의 스카이다이브가 컴퓨터 사용 방식을 어떻게 변화시켰는지 다양한 활용 사례를 통해 보여주며 새로운 AI 도구의 가능성을 제시합니다.",
+      "comment_signal": "Whenever we get a big upgrade like this it makes me wonder what they are playing with behind cl…",
       "hook_type": "문제 해결"
     }
   ]
