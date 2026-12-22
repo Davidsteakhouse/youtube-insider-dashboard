@@ -1,7 +1,7 @@
 {
   "quota": {
-    "day": "2026-12-21",
-    "used": 2921
+    "day": "2026-12-22",
+    "used": 1486
   },
   "channels": {
     "UCwvXnrOCRlhokHlJwohf2OA": {
@@ -9,72 +9,72 @@
       "subs": 68900,
       "uploads": "UUwvXnrOCRlhokHlJwohf2OA",
       "meta_at": "2026-12-18T00:58:31Z",
-      "baseline": 21461.0,
+      "baseline": 21473.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCNJ1Ymd5yFuUPtn21xtRbbw": {
       "title": "AI Explained",
       "subs": 464000,
       "uploads": "UUNJ1Ymd5yFuUPtn21xtRbbw",
       "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 159424.0,
+      "baseline": 159436.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCxj3eVTAv9KLdrowXcuCFDQ": {
       "title": "빌더 조쉬 Builder Josh",
       "subs": 86400,
       "uploads": "UUxj3eVTAv9KLdrowXcuCFDQ",
       "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 6582.0,
+      "baseline": 6687.5,
       "baseline_n": 4,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCiTGSmGgJtKTcjEvDk_zRhw": {
       "title": "귀곰",
       "subs": 1160000,
       "uploads": "UUiTGSmGgJtKTcjEvDk_zRhw",
       "meta_at": "2026-12-18T11:35:19Z",
-      "baseline": 564115.0,
+      "baseline": 564147.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UC3nKTPXh9DE0Md3HvCPB7sw": {
       "title": "tef",
       "subs": 152000,
       "uploads": "UU3nKTPXh9DE0Md3HvCPB7sw",
       "meta_at": "2026-12-20T16:17:54Z",
-      "baseline": 78939.0,
+      "baseline": 79066.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCFX6adXoyQKxft933NB3rmA": {
       "title": "테크몽 Techmong",
       "subs": 959000,
       "uploads": "UUFX6adXoyQKxft933NB3rmA",
       "meta_at": "2026-12-21T00:41:28Z",
-      "baseline": 539004.0,
+      "baseline": 539075.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCdUcjkyZtf-1WJyPPiETF1g": {
       "title": "ITSub잇섭",
       "subs": 2840000,
       "uploads": "UUdUcjkyZtf-1WJyPPiETF1g",
       "meta_at": "2026-12-21T13:29:10Z",
-      "baseline": 868200.0,
+      "baseline": 869091.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCB11SAf7WSN4GrCquKoOHrw": {
       "title": "주연 ZUYONI",
       "subs": 850000,
       "uploads": "UUB11SAf7WSN4GrCquKoOHrw",
       "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 528955.0,
+      "baseline": 433014.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCA-mWX9CvCTVFWRMb9bKc9w": {
       "title": "Dan Martell",
@@ -83,7 +83,7 @@
       "meta_at": "2026-12-19T23:58:59Z",
       "baseline": null,
       "baseline_n": 0,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCQNE2JmbasNYbjGAcuBiRRg": {
       "title": "조코딩 JoCoding",
@@ -92,133 +92,133 @@
       "meta_at": "2026-12-20T16:17:54Z",
       "baseline": null,
       "baseline_n": 0,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCr-BsqUguoNpv3kxjsjorgA": {
       "title": "AI 머니",
       "subs": 144000,
       "uploads": "UUr-BsqUguoNpv3kxjsjorgA",
       "meta_at": "2026-12-21T13:29:10Z",
-      "baseline": 6669.0,
+      "baseline": 8054.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UC_RovKmk0OCbuZjA8f08opw": {
       "title": "Futurepedia",
       "subs": 778000,
       "uploads": "UU_RovKmk0OCbuZjA8f08opw",
       "meta_at": "2026-12-17T21:28:44Z",
-      "baseline": 62549.0,
+      "baseline": 63008.0,
       "baseline_n": 7,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCR9j1jqqB5Rse69wjUnbYwA": {
       "title": "All About AI",
       "subs": 227000,
       "uploads": "UUR9j1jqqB5Rse69wjUnbYwA",
       "meta_at": "2026-12-19T00:52:36Z",
-      "baseline": 3532.0,
+      "baseline": 3537.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UC-SyuGFlZXpGdR7WszgYBhw": {
       "title": "성공지식백과",
       "subs": 121000,
       "uploads": "UU-SyuGFlZXpGdR7WszgYBhw",
-      "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 38316.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 26948.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCWV2Uy79TOpB1bk8hnq1nGw": {
       "title": "월텍남 - 월스트리트 테크남",
       "subs": 238000,
       "uploads": "UUWV2Uy79TOpB1bk8hnq1nGw",
       "meta_at": "2026-12-18T00:58:31Z",
-      "baseline": 64793.0,
-      "baseline_n": 6,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline": 90972.0,
+      "baseline_n": 8,
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCf9yTGvaf5HL8CCPxIanENg": {
       "title": "알린 ALINN",
       "subs": 186000,
       "uploads": "UUf9yTGvaf5HL8CCPxIanENg",
       "meta_at": "2026-12-19T16:01:43Z",
-      "baseline": 32887.0,
+      "baseline": 32906.5,
       "baseline_n": 14,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCn2RJFAA1ndipnVJsYAwWOw": {
       "title": "AI Andy",
       "subs": 214000,
       "uploads": "UUn2RJFAA1ndipnVJsYAwWOw",
       "meta_at": "2026-12-18T00:58:31Z",
-      "baseline": 3435.0,
+      "baseline": 3442.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UC5Wz4fFacYuON6IKbhSa7Zw": {
       "title": "MattVidPro",
       "subs": 305000,
       "uploads": "UU5Wz4fFacYuON6IKbhSa7Zw",
       "meta_at": "2026-12-19T23:58:59Z",
-      "baseline": 17448.0,
+      "baseline": 17472.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCW5E41hoHySJfijC6dkfhGg": {
       "title": "Fantasoner(판타소너)",
       "subs": 390000,
       "uploads": "UUW5E41hoHySJfijC6dkfhGg",
       "meta_at": "2026-12-19T00:52:36Z",
-      "baseline": 328376.0,
+      "baseline": 328547.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCHhYXsLBEVVnbvsq57n1MTQ": {
       "title": "The AI Advantage",
       "subs": 517000,
       "uploads": "UUHhYXsLBEVVnbvsq57n1MTQ",
       "meta_at": "2026-12-21T13:29:10Z",
-      "baseline": 34615.0,
+      "baseline": 34982.0,
       "baseline_n": 3,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCabERhdn6eNbGYcO2g98k_w": {
       "title": "Minimunch",
       "subs": 119000,
       "uploads": "UUabERhdn6eNbGYcO2g98k_w",
       "meta_at": "2026-12-19T00:52:36Z",
-      "baseline": 137547.0,
+      "baseline": 137577.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCvM5YYWwfLwpcQgbRr68JLQ": {
       "title": "Adrian Twarog",
       "subs": 418000,
       "uploads": "UUvM5YYWwfLwpcQgbRr68JLQ",
       "meta_at": "2026-12-21T23:47:33Z",
-      "baseline": 21128.0,
+      "baseline": 21130.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCwAnu01qlnVg1Ai2AbtTMaA": {
       "title": "Jeff Su",
       "subs": 1980000,
       "uploads": "UUwAnu01qlnVg1Ai2AbtTMaA",
       "meta_at": "2026-12-21T23:47:33Z",
-      "baseline": 317631.0,
+      "baseline": 318633.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UChpleBmo18P08aKCIgti38g": {
       "title": "Matt Wolfe",
       "subs": 1040000,
       "uploads": "UUhpleBmo18P08aKCIgti38g",
-      "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 159210.0,
-      "baseline_n": 4,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 163706.0,
+      "baseline_n": 5,
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCrWUuwQOvfBYi0JQzigbr_g": {
       "title": "Goda Go",
@@ -227,34 +227,34 @@
       "meta_at": "2026-12-19T00:52:36Z",
       "baseline": 2888.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCeN2YeJcBCRJoXgzF_OU3qw": {
       "title": "안될공학 - IT 테크 신기술",
       "subs": 446000,
       "uploads": "UUeN2YeJcBCRJoXgzF_OU3qw",
       "meta_at": "2026-12-21T13:29:10Z",
-      "baseline": 85540.0,
+      "baseline": 85782.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCED3hlYdD0SlCff7jJ8tF3Q": {
       "title": "AI Samson",
       "subs": 283000,
       "uploads": "UUED3hlYdD0SlCff7jJ8tF3Q",
       "meta_at": "2026-12-20T16:17:54Z",
-      "baseline": 65354.0,
+      "baseline": 65369.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCNkdLSKIRtTtoRNjvkLO1aQ": {
       "title": "동테크",
       "subs": 43100,
       "uploads": "UUNkdLSKIRtTtoRNjvkLO1aQ",
       "meta_at": "2026-12-19T23:58:59Z",
-      "baseline": 14581.0,
+      "baseline": 14603.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-21T23:47:33Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCWNdNma5sbMELOhpu6qD8Sg": {
       "title": "Emowe",
@@ -1356,12 +1356,12 @@
     },
     "UCbxWV6MF3RLTbY3AR-9Jukw": {
       "title": "Deno",
-      "subs": 15900,
+      "subs": 20800,
       "uploads": "UUbxWV6MF3RLTbY3AR-9Jukw",
-      "meta_at": "2026-11-17T14:51:41Z",
-      "baseline": 10423.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 18869.0,
       "baseline_n": 15,
-      "baseline_at": "2026-11-17T14:51:41Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCcQTRi69dsVYHN3exePtZ1A": {
       "title": "KBS News",
@@ -3111,12 +3111,12 @@
     },
     "UCBlTB7GyNQLqZMDRFEZ_cSg": {
       "title": "신영선의 AI탐구",
-      "subs": 102000,
+      "subs": 103000,
       "uploads": "UUBlTB7GyNQLqZMDRFEZ_cSg",
-      "meta_at": "2026-12-16T01:29:58Z",
-      "baseline": 31655.5,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 34509.5,
       "baseline_n": 6,
-      "baseline_at": "2026-12-16T01:29:58Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCAGUSx1hbPKDqzBZH7bTjiA": {
       "title": "아구 TV",
@@ -3194,19 +3194,19 @@
       "title": "동네형들 Area bro",
       "subs": 117000,
       "uploads": "UUn4-UMz_Tj2tWG9E8gNtFTQ",
-      "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 69295.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 63643.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-19T10:58:23Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCbHZS-vMO-BFTIQ4QC68Ruw": {
       "title": "원카AI Wonka",
-      "subs": 56300,
+      "subs": 56900,
       "uploads": "UUbHZS-vMO-BFTIQ4QC68Ruw",
-      "meta_at": "2026-12-19T10:58:23Z",
-      "baseline": 28386.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 28451.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-19T10:58:23Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCdNqxwnqpXJpMt47WE7Bwwg": {
       "title": "커리어해커 알렉스",
@@ -5100,12 +5100,12 @@
     },
     "UCZ9C6BKbfzQPmSETn191jRA": {
       "title": "MGD - Midnight Game Devs",
-      "subs": 9400,
+      "subs": 10700,
       "uploads": "UUZ9C6BKbfzQPmSETn191jRA",
-      "meta_at": "2026-12-08T22:37:06Z",
-      "baseline": 30561.5,
-      "baseline_n": 6,
-      "baseline_at": "2026-12-08T22:37:06Z"
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 31005.0,
+      "baseline_n": 8,
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCetGP9xk9LYIxzYO9Id3o6g": {
       "title": "Morgans Code",
@@ -8115,12 +8115,12 @@
     },
     "UCTqDraS2aDU7D-zE5ueBwgQ": {
       "title": "Min Jun",
-      "subs": 4340000,
+      "subs": 4330000,
       "uploads": "UUTqDraS2aDU7D-zE5ueBwgQ",
-      "meta_at": "2026-12-03T13:48:49Z",
-      "baseline": 124372.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 112228.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-03T13:48:49Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCLyf1k2_vVTGpLQ3CrUKFTg": {
       "title": "머니종결자",
@@ -8196,12 +8196,12 @@
     },
     "UC8OK4KmPW9JPl-McYHEgqbA": {
       "title": "벌써 미래 | Future, Already",
-      "subs": 98,
+      "subs": 437,
       "uploads": "UU8OK4KmPW9JPl-McYHEgqbA",
-      "meta_at": "2026-11-04T13:14:49Z",
-      "baseline": 450.5,
-      "baseline_n": 8,
-      "baseline_at": "2026-11-04T13:14:49Z"
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 2013.0,
+      "baseline_n": 6,
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCadSWH0pDXxEatvLHEHCWlg": {
       "title": "한균수의 주식사용설명서",
@@ -10194,12 +10194,12 @@
     },
     "UCztt42h03X49HFRGW9--Bhg": {
       "title": "AI 겸임교수 이종범 ",
-      "subs": 54800,
+      "subs": 55100,
       "uploads": "UUztt42h03X49HFRGW9--Bhg",
-      "meta_at": "2026-11-19T14:39:50Z",
-      "baseline": 4804.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 2324.0,
       "baseline_n": 15,
-      "baseline_at": "2026-11-19T14:39:50Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCiDN1HD3U5bn_enpoewaEhQ": {
       "title": "leeolab",
@@ -10266,12 +10266,12 @@
     },
     "UCk_xkR8ORNwtMkaffvYArGA": {
       "title": "디자인하는AI",
-      "subs": 106000,
+      "subs": 107000,
       "uploads": "UUk_xkR8ORNwtMkaffvYArGA",
-      "meta_at": "2026-12-18T00:58:31Z",
-      "baseline": 50972.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 51072.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-18T00:58:31Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UC8butISFwT-Wl7EV0hUK0BQ": {
       "title": "freeCodeCamp.org",
@@ -13994,10 +13994,10 @@
       "title": "부자탐사대",
       "subs": 233000,
       "uploads": "UUNmUys7fRyauklv6A5yipyA",
-      "meta_at": "2026-12-16T01:29:58Z",
-      "baseline": 37666.0,
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 37041.0,
       "baseline_n": 15,
-      "baseline_at": "2026-12-16T01:29:58Z"
+      "baseline_at": "2026-12-22T12:56:37Z"
     },
     "UCJP-Ows-NRiP012kCIwcPzg": {
       "title": "와일드 아레나",
@@ -22413,6 +22413,96 @@
       "baseline": 15520.0,
       "baseline_n": 15,
       "baseline_at": "2026-12-21T23:47:33Z"
+    },
+    "UCuvkp5SuSAJWPofxvTtmgyg": {
+      "title": "화력체크",
+      "subs": 456,
+      "uploads": "UUuvkp5SuSAJWPofxvTtmgyg",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 179.0,
+      "baseline_n": 6,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UCNMe1ST0SpmEEStpwth5j0w": {
+      "title": "네오바이트 AI",
+      "subs": 137,
+      "uploads": "UUNMe1ST0SpmEEStpwth5j0w",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 2285.0,
+      "baseline_n": 13,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UC1LOIlOG3dsOQnlpPF0-1vA": {
+      "title": "KANG DOHYUN | 강도현",
+      "subs": 1570000,
+      "uploads": "UU1LOIlOG3dsOQnlpPF0-1vA",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": null,
+      "baseline_n": 0,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UCjH5ifuvkS-kOXRIuZd0hrA": {
+      "title": "스마트한쌤",
+      "subs": 37700,
+      "uploads": "UUjH5ifuvkS-kOXRIuZd0hrA",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 29662.0,
+      "baseline_n": 15,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UCSOyHhFQZI7K8xp4NTN8Viw": {
+      "title": "BOMMAKANTI MANEESH",
+      "subs": 7270,
+      "uploads": "UUSOyHhFQZI7K8xp4NTN8Viw",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 511.0,
+      "baseline_n": 13,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UCHS8lbtdABec2KxMYlx9a8A": {
+      "title": "디렉터스AI",
+      "subs": 4100,
+      "uploads": "UUHS8lbtdABec2KxMYlx9a8A",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 3142.5,
+      "baseline_n": 12,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UClPj73WncXMsRRenaf7jRAw": {
+      "title": "CodingDev",
+      "subs": 1400,
+      "uploads": "UUlPj73WncXMsRRenaf7jRAw",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 790.5,
+      "baseline_n": 10,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UCmcADQVCZEvKqypTp_ztL1w": {
+      "title": "데이너스",
+      "subs": 8220,
+      "uploads": "UUmcADQVCZEvKqypTp_ztL1w",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 3377.0,
+      "baseline_n": 15,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UCmvvMHw4pjXUVPSxZoVOq4g": {
+      "title": "Codedeck",
+      "subs": 1890,
+      "uploads": "UUmvvMHw4pjXUVPSxZoVOq4g",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 143.0,
+      "baseline_n": 15,
+      "baseline_at": "2026-12-22T12:56:37Z"
+    },
+    "UC8WqIcs9nOPg13o9XvBc9ZQ": {
+      "title": "옆에 영",
+      "subs": 259,
+      "uploads": "UU8WqIcs9nOPg13o9XvBc9ZQ",
+      "meta_at": "2026-12-22T12:56:37Z",
+      "baseline": 332.0,
+      "baseline_n": 3,
+      "baseline_at": "2026-12-22T12:56:37Z"
     }
   },
   "github": {
@@ -22937,24 +23027,24 @@
       "at": "2026-12-17T21:28:44Z"
     },
     "tiann/iDroid": {
-      "stars": 18240,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 18530,
+      "at": "2026-12-22T12:56:37Z"
     },
     "51bodila/quant-trading-math": {
-      "stars": 4129,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 4142,
+      "at": "2026-12-22T12:56:37Z"
     },
     "liebridunin1973/meshmuse": {
       "stars": 1421,
       "at": "2026-12-10T09:56:44Z"
     },
     "51bodila/all-uncensored-ai": {
-      "stars": 8350,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 8387,
+      "at": "2026-12-22T12:56:37Z"
     },
     "Misakago/langcore-live2d-studio": {
-      "stars": 3843,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 3878,
+      "at": "2026-12-22T12:56:37Z"
     },
     "QwenLM/Qwen-SVG": {
       "stars": 3806,
@@ -22969,16 +23059,16 @@
       "at": "2026-12-21T23:47:33Z"
     },
     "RitOnchain/awesome-free-ai-apis": {
-      "stars": 3329,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 3342,
+      "at": "2026-12-22T12:56:37Z"
     },
     "mrnote-ai/MRNote": {
       "stars": 2960,
       "at": "2026-12-14T23:19:11Z"
     },
     "anomalyco/tear": {
-      "stars": 2185,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2194,
+      "at": "2026-12-22T12:56:37Z"
     },
     "shengshu-ai/Vidu-S3": {
       "stars": 1887,
@@ -22989,24 +23079,24 @@
       "at": "2026-12-14T23:19:11Z"
     },
     "ACE-Music/ACE-Music-V1-Flash": {
-      "stars": 7083,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 7609,
+      "at": "2026-12-22T12:56:37Z"
     },
     "BilibiliSponsorBlock/plugin": {
       "stars": 1803,
       "at": "2026-12-18T00:58:31Z"
     },
     "anomalyco/blood": {
-      "stars": 2789,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2817,
+      "at": "2026-12-22T12:56:37Z"
     },
     "petergpt/cpp-3d-styles": {
-      "stars": 2690,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2768,
+      "at": "2026-12-22T12:56:37Z"
     },
     "walidboulanouar/freefall": {
-      "stars": 38486,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 39493,
+      "at": "2026-12-22T12:56:37Z"
     },
     "erkamyaman/sleepytoken": {
       "stars": 2452,
@@ -23021,68 +23111,68 @@
       "at": "2026-12-19T23:58:59Z"
     },
     "facebookresearch/universal-brain": {
-      "stars": 1781,
-      "at": "2026-12-21T00:41:28Z"
+      "stars": 1797,
+      "at": "2026-12-22T12:56:37Z"
     },
     "nvdriver/nvdriver-windows": {
       "stars": 1543,
       "at": "2026-12-16T01:29:58Z"
     },
     "saadkamal/opensky": {
-      "stars": 7057,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 7266,
+      "at": "2026-12-22T12:56:37Z"
     },
     "lostfnm/hotd0g": {
-      "stars": 2474,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2497,
+      "at": "2026-12-22T12:56:37Z"
     },
     "lymvista/DeskDive": {
-      "stars": 4968,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 5145,
+      "at": "2026-12-22T12:56:37Z"
     },
     "future-agi/omega": {
-      "stars": 2658,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2729,
+      "at": "2026-12-22T12:56:37Z"
     },
     "azakhary/humanoit": {
-      "stars": 6223,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 6575,
+      "at": "2026-12-22T12:56:37Z"
     },
     "SirilLM/siri-llm": {
-      "stars": 2504,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2582,
+      "at": "2026-12-22T12:56:37Z"
     },
     "anthropics/rattle": {
-      "stars": 29626,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 30896,
+      "at": "2026-12-22T12:56:37Z"
     },
     "jonathanmuller/NoModem": {
-      "stars": 9488,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 10257,
+      "at": "2026-12-22T12:56:37Z"
     },
     "the-shop/mitnc": {
-      "stars": 19459,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 21185,
+      "at": "2026-12-22T12:56:37Z"
     },
     "Bndrwe/bob": {
-      "stars": 2809,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2943,
+      "at": "2026-12-22T12:56:37Z"
     },
     "warpdotdev/open-factory-spec": {
-      "stars": 1724,
-      "at": "2026-12-21T00:41:28Z"
+      "stars": 1772,
+      "at": "2026-12-22T12:56:37Z"
     },
     "Rover1218/PixelPerch": {
       "stars": 1726,
       "at": "2026-12-20T20:42:33Z"
     },
     "nexu-io/opentv": {
-      "stars": 1996,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2134,
+      "at": "2026-12-22T12:56:37Z"
     },
     "emberian/swarmholler": {
-      "stars": 2294,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2360,
+      "at": "2026-12-22T12:56:37Z"
     },
     "ChipBeeRegister/Lossless-Scaling-2026": {
       "stars": 1874,
@@ -23093,21 +23183,32 @@
       "at": "2026-12-21T23:47:33Z"
     },
     "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
-      "stars": 2592,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 3173,
+      "at": "2026-12-22T12:56:37Z"
     },
     "julianpatrick73/Anime-AI-Image-Video-Generator": {
-      "stars": 2338,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2229,
+      "at": "2026-12-22T12:56:37Z"
     },
     "khanhduytran0/3uFPSync": {
-      "stars": 1959,
-      "at": "2026-12-21T23:47:33Z"
+      "stars": 2024,
+      "at": "2026-12-22T12:56:37Z"
+    },
+    "TiElixir/blender-anything": {
+      "stars": 1922,
+      "at": "2026-12-22T12:56:37Z"
+    },
+    "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+      "stars": 1781,
+      "at": "2026-12-22T12:56:37Z"
+    },
+    "huami1314/Facet": {
+      "stars": 1741,
+      "at": "2026-12-22T12:56:37Z"
     }
   },
   "upstream_searched": {
     "ai game development agents": "2026-12-08T22:37:06Z",
-    "rust blender ai agents": "2026-12-08T05:47:00Z",
     "rust 3d modeling ai agents": "2026-12-08T22:37:06Z",
     "claude trading resources": "2026-12-09T19:23:17Z",
     "sculta rust 3d modeling ai": "2026-12-13T09:16:19Z",
@@ -23144,7 +23245,7 @@
     "opensky voice control desktop": "2026-12-18T11:35:19Z",
     "siri llm custom model": "2026-12-18T11:35:19Z",
     "deskdive ai tool": "2026-12-18T16:54:23Z",
-    "freefall voice screen agent": "2026-12-21T00:41:28Z",
+    "freefall voice screen agent": "2026-12-22T12:56:37Z",
     "opensky voice desktop control": "2026-12-18T21:17:18Z",
     "anthropic rattle ai": "2026-12-19T00:52:36Z",
     "gemini helium ai": "2026-12-19T00:52:36Z",
@@ -23165,7 +23266,9 @@
     "goodbye anthropic discussion": "2026-12-21T13:29:10Z",
     "gemini chat titles feed": "2026-12-21T13:29:10Z",
     "anime ai image video generator": "2026-12-21T23:47:33Z",
-    "openai voyager": "2026-12-21T23:47:33Z"
+    "openai voyager": "2026-12-21T23:47:33Z",
+    "mitnc license anthropic": "2026-12-22T12:56:37Z",
+    "anthropic rattle tool": "2026-12-22T12:56:37Z"
   },
   "persona": {
     "at": "2026-12-19T00:52:36Z",
@@ -23212,216 +23315,8 @@
       }
     ]
   },
-  "query_cursor": 20,
+  "query_cursor": 28,
   "snapshots": {
-    "x56ny7EBLMY": {
-      "published_at": "2026-12-18T08:00:09Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          236116
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          243482
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          258052
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          260421
-        ]
-      ]
-    },
-    "VsXlS8TGEqk": {
-      "published_at": "2026-12-18T05:45:38Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          17223
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          17604
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          18357
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          18667
-        ]
-      ]
-    },
-    "drL1zEcgPiM": {
-      "published_at": "2026-12-18T01:01:42Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          60988
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          61259
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          61515
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          61654
-        ]
-      ]
-    },
-    "Em9x5hR8TKw": {
-      "published_at": "2026-12-18T08:10:17Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          1574
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          1621
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          1652
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          1689
-        ]
-      ]
-    },
-    "FgnXq3XpoHA": {
-      "published_at": "2026-12-18T00:16:10Z",
-      "points": [
-        [
-          "2026-12-18T11:35:19Z",
-          9584
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          15192
-        ]
-      ]
-    },
-    "PxEer-dtWvg": {
-      "published_at": "2026-12-18T08:00:09Z",
-      "points": [
-        [
-          "2026-12-18T11:35:19Z",
-          4610
-        ],
-        [
-          "2026-12-19T16:01:43Z",
-          13249
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          14091
-        ]
-      ]
-    },
-    "td4fJruC600": {
-      "published_at": "2026-12-18T11:15:07Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          469450
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          479984
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          493489
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          496935
-        ]
-      ]
-    },
-    "QtCtnls3JHw": {
-      "published_at": "2026-12-18T12:13:31Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          97548
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          103937
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          113017
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          115337
-        ]
-      ]
-    },
-    "ciC3VtHo9_w": {
-      "published_at": "2026-12-18T11:30:20Z",
-      "points": [
-        [
-          "2026-12-18T16:54:23Z",
-          7595
-        ]
-      ]
-    },
-    "2VO8gYKCPCs": {
-      "published_at": "2026-12-18T03:32:58Z",
-      "points": [
-        [
-          "2026-12-18T16:54:23Z",
-          205995
-        ],
-        [
-          "2026-12-19T20:29:45Z",
-          270453
-        ],
-        [
-          "2026-12-20T11:05:55Z",
-          289004
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          301774
-        ]
-      ]
-    },
-    "FuIfmVoahiw": {
-      "published_at": "2026-12-18T00:09:58Z",
-      "points": [
-        [
-          "2026-12-18T16:54:23Z",
-          65891
-        ],
-        [
-          "2026-12-19T20:29:45Z",
-          71710
-        ]
-      ]
-    },
-    "0y0d9Ddtyko": {
-      "published_at": "2026-12-18T04:44:16Z",
-      "points": [
-        [
-          "2026-12-18T16:54:23Z",
-          7680
-        ]
-      ]
-    },
     "shv234jzvXY": {
       "published_at": "2026-12-18T19:09:21Z",
       "points": [
@@ -23464,19 +23359,6 @@
         ]
       ]
     },
-    "Rv_vXzuUV70": {
-      "published_at": "2026-12-18T09:30:06Z",
-      "points": [
-        [
-          "2026-12-18T21:17:18Z",
-          7475
-        ],
-        [
-          "2026-12-19T23:58:59Z",
-          16964
-        ]
-      ]
-    },
     "fn2gWAGxCl8": {
       "published_at": "2026-12-18T14:00:07Z",
       "points": [
@@ -23512,19 +23394,6 @@
         ]
       ]
     },
-    "6DW7Y_LjF94": {
-      "published_at": "2026-12-18T00:30:35Z",
-      "points": [
-        [
-          "2026-12-18T21:17:18Z",
-          54875
-        ],
-        [
-          "2026-12-19T23:58:59Z",
-          67720
-        ]
-      ]
-    },
     "k0mUnDSjRbQ": {
       "published_at": "2026-12-18T13:58:16Z",
       "points": [
@@ -23539,19 +23408,6 @@
         [
           "2026-12-21T13:29:10Z",
           343108
-        ]
-      ]
-    },
-    "TtRYyj7_FYo": {
-      "published_at": "2026-12-18T06:39:42Z",
-      "points": [
-        [
-          "2026-12-18T21:17:18Z",
-          22661
-        ],
-        [
-          "2026-12-19T23:58:59Z",
-          22926
         ]
       ]
     },
@@ -23590,23 +23446,6 @@
         [
           "2026-12-21T13:29:10Z",
           2456
-        ]
-      ]
-    },
-    "e04DVI2iDjQ": {
-      "published_at": "2026-12-18T07:15:10Z",
-      "points": [
-        [
-          "2026-12-19T00:52:36Z",
-          99133
-        ],
-        [
-          "2026-12-19T23:58:59Z",
-          113222
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          119519
         ]
       ]
     },
@@ -23720,15 +23559,6 @@
         ]
       ]
     },
-    "1XM6xhu2R2I": {
-      "published_at": "2026-12-18T03:28:32Z",
-      "points": [
-        [
-          "2026-12-19T00:52:36Z",
-          212362
-        ]
-      ]
-    },
     "gw4V6jnWpvs": {
       "published_at": "2026-12-18T16:44:31Z",
       "points": [
@@ -23785,49 +23615,6 @@
         ]
       ]
     },
-    "Qx2wQxRVmFA": {
-      "published_at": "2026-12-18T12:30:25Z",
-      "points": [
-        [
-          "2026-12-19T00:52:36Z",
-          20161
-        ],
-        [
-          "2026-12-20T11:05:55Z",
-          53948
-        ]
-      ]
-    },
-    "t3SJAKgGOiI": {
-      "published_at": "2026-12-18T01:50:53Z",
-      "points": [
-        [
-          "2026-12-19T00:52:36Z",
-          16096
-        ],
-        [
-          "2026-12-20T11:05:55Z",
-          24576
-        ]
-      ]
-    },
-    "UYVDOcW9WvE": {
-      "published_at": "2026-12-18T00:01:14Z",
-      "points": [
-        [
-          "2026-12-19T00:52:36Z",
-          203181
-        ],
-        [
-          "2026-12-20T11:05:55Z",
-          422111
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          434222
-        ]
-      ]
-    },
     "cBf_vImVP10": {
       "published_at": "2026-12-18T19:52:09Z",
       "points": [
@@ -23841,34 +23628,9 @@
         ]
       ]
     },
-    "LlEIAL7D5x0": {
-      "published_at": "2026-12-18T01:42:39Z",
-      "points": [
-        [
-          "2026-12-19T00:52:36Z",
-          23688
-        ],
-        [
-          "2026-12-19T10:58:23Z",
-          23779
-        ],
-        [
-          "2026-12-20T11:05:55Z",
-          23841
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          23860
-        ]
-      ]
-    },
     "PrqcePz7Sxs": {
       "published_at": "2026-12-19T00:07:46Z",
       "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          5041
-        ],
         [
           "2026-12-21T00:41:28Z",
           5154
@@ -23880,6 +23642,10 @@
         [
           "2026-12-21T23:47:33Z",
           5292
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          5348
         ]
       ]
     },
@@ -23982,36 +23748,6 @@
         ]
       ]
     },
-    "1cio5JT9oHw": {
-      "published_at": "2026-12-18T10:57:25Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          42125
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          65243
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          69721
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          70693
-        ]
-      ]
-    },
-    "4oDv_u867bw": {
-      "published_at": "2026-12-18T10:04:58Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          5519
-        ]
-      ]
-    },
     "KKy2UgUR7CI": {
       "published_at": "2026-12-18T13:30:26Z",
       "points": [
@@ -24039,71 +23775,6 @@
         [
           "2026-12-20T16:17:54Z",
           5627
-        ]
-      ]
-    },
-    "k-LBugOBPdU": {
-      "published_at": "2026-12-18T10:07:53Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          8665
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          9891
-        ]
-      ]
-    },
-    "IP1oahALBOo": {
-      "published_at": "2026-12-18T11:15:04Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          4966
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          7565
-        ]
-      ]
-    },
-    "62HVt9C7e2E": {
-      "published_at": "2026-12-18T12:04:23Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          5935
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          6251
-        ]
-      ]
-    },
-    "Gg-Sk8bAOXE": {
-      "published_at": "2026-12-18T08:26:11Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          46828
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          61917
-        ]
-      ]
-    },
-    "IJ6AJUiJOTk": {
-      "published_at": "2026-12-18T08:31:22Z",
-      "points": [
-        [
-          "2026-12-19T10:58:23Z",
-          18671
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          21678
         ]
       ]
     },
@@ -24217,19 +23888,6 @@
         ]
       ]
     },
-    "TKK9MCb6mJU": {
-      "published_at": "2026-12-18T12:48:57Z",
-      "points": [
-        [
-          "2026-12-19T16:01:43Z",
-          5261
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          5764
-        ]
-      ]
-    },
     "aAOXLTuiA00": {
       "published_at": "2026-12-19T03:15:29Z",
       "points": [
@@ -24243,32 +23901,6 @@
         ]
       ]
     },
-    "uz-L6oaC_6g": {
-      "published_at": "2026-12-18T04:30:01Z",
-      "points": [
-        [
-          "2026-12-19T16:01:43Z",
-          7426
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          8039
-        ]
-      ]
-    },
-    "W83YHii6sGE": {
-      "published_at": "2026-12-18T07:00:34Z",
-      "points": [
-        [
-          "2026-12-19T16:01:43Z",
-          12777
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          15365
-        ]
-      ]
-    },
     "H6xS0uQM8I8": {
       "published_at": "2026-12-19T00:46:02Z",
       "points": [
@@ -24279,53 +23911,6 @@
         [
           "2026-12-20T20:42:33Z",
           6457
-        ]
-      ]
-    },
-    "WORbPQiBUtM": {
-      "published_at": "2026-12-18T10:31:10Z",
-      "points": [
-        [
-          "2026-12-19T16:01:43Z",
-          236870
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          290246
-        ]
-      ]
-    },
-    "fvsKPKjVOqg": {
-      "published_at": "2026-12-18T09:13:52Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          90817
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          98464
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          114379
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          118210
-        ]
-      ]
-    },
-    "I8skfA4qvZc": {
-      "published_at": "2026-12-18T00:32:00Z",
-      "points": [
-        [
-          "2026-12-19T20:29:45Z",
-          20967
-        ],
-        [
-          "2026-12-19T23:58:59Z",
-          21297
         ]
       ]
     },
@@ -24382,23 +23967,6 @@
         [
           "2026-12-21T00:41:28Z",
           292586
-        ]
-      ]
-    },
-    "ygZFjsGT8KQ": {
-      "published_at": "2026-12-18T12:30:22Z",
-      "points": [
-        [
-          "2026-12-19T20:29:45Z",
-          141357
-        ],
-        [
-          "2026-12-20T11:05:55Z",
-          163705
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          178753
         ]
       ]
     },
@@ -24472,27 +24040,6 @@
         [
           "2026-12-21T00:41:28Z",
           348273
-        ]
-      ]
-    },
-    "dEcOV3BFapg": {
-      "published_at": "2026-12-18T12:00:39Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          77253
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          82859
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          90110
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          94891
         ]
       ]
     },
@@ -24591,15 +24138,6 @@
         ]
       ]
     },
-    "R2k7IRTygaM": {
-      "published_at": "2026-12-18T12:30:09Z",
-      "points": [
-        [
-          "2026-12-19T23:58:59Z",
-          26253
-        ]
-      ]
-    },
     "4TIYYwE5x-0": {
       "published_at": "2026-12-18T17:26:16Z",
       "points": [
@@ -24636,6 +24174,10 @@
         [
           "2026-12-21T23:47:33Z",
           115291
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          126977
         ]
       ]
     },
@@ -24688,28 +24230,6 @@
         [
           "2026-12-21T13:29:10Z",
           413758
-        ]
-      ]
-    },
-    "VMKci092Muc": {
-      "published_at": "2026-12-18T01:57:15Z",
-      "points": [
-        [
-          "2026-12-19T23:58:59Z",
-          86111
-        ]
-      ]
-    },
-    "bs5dZr_g2NU": {
-      "published_at": "2026-12-18T00:57:35Z",
-      "points": [
-        [
-          "2026-12-19T23:58:59Z",
-          70258
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          80612
         ]
       ]
     },
@@ -24804,33 +24324,6 @@
         [
           "2026-12-21T13:29:10Z",
           130833
-        ]
-      ]
-    },
-    "nbU7tiwWArA": {
-      "published_at": "2026-12-18T05:14:20Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          80485
-        ]
-      ]
-    },
-    "xkjaFZ1dnKw": {
-      "published_at": "2026-12-18T12:00:24Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          82237
-        ]
-      ]
-    },
-    "GikgGBkEszE": {
-      "published_at": "2026-12-18T08:00:20Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          41805
         ]
       ]
     },
@@ -24959,32 +24452,6 @@
         ]
       ]
     },
-    "Hv4alX1Hv74": {
-      "published_at": "2026-12-18T06:12:53Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          60530
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          65294
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          70936
-        ]
-      ]
-    },
-    "gaWxbq6Xjgk": {
-      "published_at": "2026-12-18T08:32:08Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          21664
-        ]
-      ]
-    },
     "2kMFVPA25h0": {
       "published_at": "2026-12-19T07:26:44Z",
       "points": [
@@ -25050,27 +24517,6 @@
         ]
       ]
     },
-    "hWH5HcqekN4": {
-      "published_at": "2026-12-18T02:28:51Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          24497
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          26429
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          30441
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          32209
-        ]
-      ]
-    },
     "anKf211qLsQ": {
       "published_at": "2026-12-19T11:00:22Z",
       "points": [
@@ -25084,43 +24530,9 @@
         ]
       ]
     },
-    "aVlnDgRwjQ8": {
-      "published_at": "2026-12-18T02:30:21Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          21816
-        ],
-        [
-          "2026-12-20T16:17:54Z",
-          22066
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          22812
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          22973
-        ]
-      ]
-    },
-    "UHDHbMFOsp8": {
-      "published_at": "2026-12-18T02:57:47Z",
-      "points": [
-        [
-          "2026-12-20T11:05:55Z",
-          5622
-        ]
-      ]
-    },
     "YFrTCoq3pX8": {
       "published_at": "2026-12-20T11:00:10Z",
       "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          591535
-        ],
         [
           "2026-12-21T00:41:28Z",
           660130
@@ -25132,16 +24544,16 @@
         [
           "2026-12-21T23:47:33Z",
           976039
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          1051232
         ]
       ]
     },
     "5DG2uvxfKYM": {
       "published_at": "2026-12-20T11:53:59Z",
       "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          38900
-        ],
         [
           "2026-12-21T00:41:28Z",
           40634
@@ -25153,16 +24565,16 @@
         [
           "2026-12-21T23:47:33Z",
           46446
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          47613
         ]
       ]
     },
     "FtS2XfqIzRg": {
       "published_at": "2026-12-19T14:25:05Z",
       "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          9422
-        ],
         [
           "2026-12-21T00:41:28Z",
           10314
@@ -25174,32 +24586,10 @@
         [
           "2026-12-21T23:47:33Z",
           12982
-        ]
-      ]
-    },
-    "o9ko4worVDU": {
-      "published_at": "2026-12-18T06:07:01Z",
-      "points": [
-        [
-          "2026-12-20T16:17:54Z",
-          69477
         ],
         [
-          "2026-12-20T20:42:33Z",
-          77226
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          81624
-        ]
-      ]
-    },
-    "v-wMopkgtv0": {
-      "published_at": "2026-12-18T04:16:14Z",
-      "points": [
-        [
-          "2026-12-20T16:17:54Z",
-          37747
+          "2026-12-22T12:56:37Z",
+          13407
         ]
       ]
     },
@@ -25267,15 +24657,6 @@
         ]
       ]
     },
-    "4sSdB5NIEBU": {
-      "published_at": "2026-12-18T06:07:54Z",
-      "points": [
-        [
-          "2026-12-20T16:17:54Z",
-          14649
-        ]
-      ]
-    },
     "-LSZfQGBXkY": {
       "published_at": "2026-12-19T11:53:38Z",
       "points": [
@@ -25291,6 +24672,10 @@
         [
           "2026-12-20T16:17:54Z",
           2544
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          13934
         ]
       ]
     },
@@ -25303,19 +24688,6 @@
         ]
       ]
     },
-    "ofhR7giknc4": {
-      "published_at": "2026-12-18T09:00:09Z",
-      "points": [
-        [
-          "2026-12-20T16:17:54Z",
-          5362
-        ],
-        [
-          "2026-12-20T20:42:33Z",
-          6176
-        ]
-      ]
-    },
     "64IoR7N7qlo": {
       "published_at": "2026-12-19T10:25:36Z",
       "points": [
@@ -25325,43 +24697,12 @@
         ]
       ]
     },
-    "lerP7gk9ksg": {
-      "published_at": "2026-12-18T08:00:15Z",
-      "points": [
-        [
-          "2026-12-20T16:17:54Z",
-          11465
-        ]
-      ]
-    },
     "2thg-vwe9Bk": {
       "published_at": "2026-12-19T10:00:09Z",
       "points": [
         [
           "2026-12-20T16:17:54Z",
           6152
-        ]
-      ]
-    },
-    "Kg0j2QsGpMQ": {
-      "published_at": "2026-12-18T12:52:04Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          35784
-        ]
-      ]
-    },
-    "ZqdnjXXyGQc": {
-      "published_at": "2026-12-18T08:56:59Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          17294
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          18114
         ]
       ]
     },
@@ -25380,15 +24721,10 @@
         [
           "2026-12-20T20:42:33Z",
           3830
-        ]
-      ]
-    },
-    "O6bzXmOSYSY": {
-      "published_at": "2026-12-18T00:01:19Z",
-      "points": [
+        ],
         [
-          "2026-12-20T20:42:33Z",
-          55654
+          "2026-12-22T12:56:37Z",
+          8552
         ]
       ]
     },
@@ -25407,19 +24743,6 @@
         [
           "2026-12-20T20:42:33Z",
           18442
-        ]
-      ]
-    },
-    "UbPr507a-ao": {
-      "published_at": "2026-12-18T11:03:12Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          8812
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          9763
         ]
       ]
     },
@@ -25450,70 +24773,12 @@
         ]
       ]
     },
-    "GrShJzxW2dc": {
-      "published_at": "2026-12-18T07:55:14Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          256639
-        ]
-      ]
-    },
-    "exZy_SD7G3A": {
-      "published_at": "2026-12-18T06:09:27Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          28835
-        ],
-        [
-          "2026-12-21T00:41:28Z",
-          28864
-        ]
-      ]
-    },
-    "aSqH7mFuNlQ": {
-      "published_at": "2026-12-18T09:00:27Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          13629
-        ]
-      ]
-    },
     "CCpXUrtPrWo": {
       "published_at": "2026-12-19T11:30:07Z",
       "points": [
         [
           "2026-12-20T20:42:33Z",
           22692
-        ]
-      ]
-    },
-    "wfgoPN-rAkA": {
-      "published_at": "2026-12-18T02:15:22Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          13353
-        ]
-      ]
-    },
-    "mXHtJ3G-owQ": {
-      "published_at": "2026-12-18T03:23:34Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          11919
-        ]
-      ]
-    },
-    "xyWfDHOq0oQ": {
-      "published_at": "2026-12-18T07:52:49Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          8531
         ]
       ]
     },
@@ -25536,15 +24801,6 @@
         [
           "2026-12-20T20:42:33Z",
           23785
-        ]
-      ]
-    },
-    "vLeP5K1ZzKc": {
-      "published_at": "2026-12-18T00:00:06Z",
-      "points": [
-        [
-          "2026-12-20T20:42:33Z",
-          25815
         ]
       ]
     },
@@ -25627,6 +24883,10 @@
         [
           "2026-12-21T23:47:33Z",
           30381
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          31728
         ]
       ]
     },
@@ -25636,15 +24896,6 @@
         [
           "2026-12-21T00:41:28Z",
           17655
-        ]
-      ]
-    },
-    "UgThDAILFA0": {
-      "published_at": "2026-12-18T07:44:08Z",
-      "points": [
-        [
-          "2026-12-21T00:41:28Z",
-          30020
         ]
       ]
     },
@@ -25729,6 +24980,10 @@
         [
           "2026-12-21T23:47:33Z",
           57008
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          66750
         ]
       ]
     },
@@ -25759,15 +25014,6 @@
         [
           "2026-12-21T23:47:33Z",
           43558
-        ]
-      ]
-    },
-    "jZ5t_xYm_nQ": {
-      "published_at": "2026-12-18T10:53:59Z",
-      "points": [
-        [
-          "2026-12-21T00:41:28Z",
-          15771
         ]
       ]
     },
@@ -25819,15 +25065,6 @@
         ]
       ]
     },
-    "Eizw3hfKiLE": {
-      "published_at": "2026-12-18T12:00:34Z",
-      "points": [
-        [
-          "2026-12-21T00:41:28Z",
-          43250
-        ]
-      ]
-    },
     "ZBbIFft9xQc": {
       "published_at": "2026-12-20T10:00:07Z",
       "points": [
@@ -25865,6 +25102,10 @@
         [
           "2026-12-21T23:47:33Z",
           38207
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          52213
         ]
       ]
     },
@@ -25878,6 +25119,10 @@
         [
           "2026-12-21T23:47:33Z",
           7186
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          8358
         ]
       ]
     },
@@ -25891,6 +25136,10 @@
         [
           "2026-12-21T23:47:33Z",
           8980
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          13833
         ]
       ]
     },
@@ -25904,6 +25153,10 @@
         [
           "2026-12-21T23:47:33Z",
           6085
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          7182
         ]
       ]
     },
@@ -26226,6 +25479,10 @@
         [
           "2026-12-21T23:47:33Z",
           578681
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          623499
         ]
       ]
     },
@@ -26311,6 +25568,10 @@
         [
           "2026-12-21T23:47:33Z",
           32747
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          54087
         ]
       ]
     },
@@ -26320,6 +25581,10 @@
         [
           "2026-12-21T23:47:33Z",
           5878
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          8269
         ]
       ]
     },
@@ -26329,6 +25594,10 @@
         [
           "2026-12-21T23:47:33Z",
           2914
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          4475
         ]
       ]
     },
@@ -26563,6 +25832,10 @@
         [
           "2026-12-21T23:47:33Z",
           35858
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          48363
         ]
       ]
     },
@@ -26581,6 +25854,10 @@
         [
           "2026-12-21T23:47:33Z",
           104780
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          177670
         ]
       ]
     },
@@ -26617,6 +25894,10 @@
         [
           "2026-12-21T23:47:33Z",
           29782
+        ],
+        [
+          "2026-12-22T12:56:37Z",
+          34251
         ]
       ]
     },
@@ -26691,10 +25972,297 @@
           11133
         ]
       ]
+    },
+    "JZEhiOPv0Fs": {
+      "published_at": "2026-12-22T06:20:38Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          40615
+        ]
+      ]
+    },
+    "e_MSUMAZ3B0": {
+      "published_at": "2026-12-22T02:06:45Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          24354
+        ]
+      ]
+    },
+    "j7gueZdGtIQ": {
+      "published_at": "2026-12-22T00:48:21Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          5166
+        ]
+      ]
+    },
+    "9NQxDcUaTZ8": {
+      "published_at": "2026-12-22T06:27:55Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          5295
+        ]
+      ]
+    },
+    "T6gMLSDLb9c": {
+      "published_at": "2026-12-22T00:01:06Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          28445
+        ]
+      ]
+    },
+    "dGp_UsTrqvQ": {
+      "published_at": "2026-12-22T09:41:13Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          3138
+        ]
+      ]
+    },
+    "a77zgUPVczY": {
+      "published_at": "2026-12-21T21:59:46Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          27116
+        ]
+      ]
+    },
+    "9hUXcctuZHE": {
+      "published_at": "2026-12-22T05:02:16Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          7676
+        ]
+      ]
+    },
+    "EO4Kjr5nNVw": {
+      "published_at": "2026-12-22T08:42:01Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          6778
+        ]
+      ]
+    },
+    "vWGvVNSv3mA": {
+      "published_at": "2026-12-22T00:13:29Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          129722
+        ]
+      ]
+    },
+    "xIUdYLwX8ho": {
+      "published_at": "2026-12-22T05:21:43Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          3599
+        ]
+      ]
+    },
+    "U033jnTHx54": {
+      "published_at": "2026-12-20T05:30:28Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          208683
+        ]
+      ]
+    },
+    "r8lgEm7VLGI": {
+      "published_at": "2026-12-20T23:20:03Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          19933
+        ]
+      ]
+    },
+    "NkhGfDQnsec": {
+      "published_at": "2026-12-20T22:09:16Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          36478
+        ]
+      ]
+    },
+    "d2VV7ORn-DY": {
+      "published_at": "2026-12-20T12:02:33Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          5172
+        ]
+      ]
+    },
+    "XvO1E2m853I": {
+      "published_at": "2026-12-22T00:57:16Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          21307
+        ]
+      ]
+    },
+    "83qWel0TMOE": {
+      "published_at": "2026-12-21T04:17:16Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          17458
+        ]
+      ]
+    },
+    "hcl-Cu1u8hU": {
+      "published_at": "2026-12-20T10:55:29Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          10947
+        ]
+      ]
+    },
+    "-4GxDvmZvYQ": {
+      "published_at": "2026-12-20T03:00:26Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          6713
+        ]
+      ]
+    },
+    "rXTGjsi2nko": {
+      "published_at": "2026-12-21T12:00:33Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          6198
+        ]
+      ]
+    },
+    "KItTcl8iu9A": {
+      "published_at": "2026-12-20T12:11:24Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          15685
+        ]
+      ]
+    },
+    "qVeex8-VMEM": {
+      "published_at": "2026-12-21T16:14:54Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          102465
+        ]
+      ]
+    },
+    "SlE8oO2WQDU": {
+      "published_at": "2026-12-20T19:43:34Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          24372
+        ]
+      ]
+    },
+    "FJlsbXT96GY": {
+      "published_at": "2026-12-21T12:30:12Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          20905
+        ]
+      ]
+    },
+    "8_OQY9hUIkU": {
+      "published_at": "2026-12-22T07:42:13Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          5300
+        ]
+      ]
+    },
+    "7QmjzGeACPg": {
+      "published_at": "2026-12-20T13:56:04Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          11369
+        ]
+      ]
+    },
+    "566agSA5ca4": {
+      "published_at": "2026-12-21T11:35:58Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          9777
+        ]
+      ]
+    },
+    "elLmYyh6kGk": {
+      "published_at": "2026-12-22T10:30:00Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          2278
+        ]
+      ]
+    },
+    "OK56hN27Yj8": {
+      "published_at": "2026-12-21T09:59:57Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          6559
+        ]
+      ]
+    },
+    "o63MIIcOqJs": {
+      "published_at": "2026-12-21T09:24:35Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          18580
+        ]
+      ]
+    },
+    "FvJ073dIIgA": {
+      "published_at": "2026-12-20T13:25:26Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          5738
+        ]
+      ]
+    },
+    "cNCqQyin1_4": {
+      "published_at": "2026-12-22T10:46:34Z",
+      "points": [
+        [
+          "2026-12-22T12:56:37Z",
+          598
+        ]
+      ]
     }
   },
   "alerted": {
-    "GL1v9ojMicA": "2026-12-08T05:47:00Z",
     "3xIqH3jwLRI": "2026-12-08T22:37:06Z",
     "An0912ubxEI": "2026-12-08T22:37:06Z",
     "hAYKLC6L5Og": "2026-12-09T19:23:17Z",
@@ -26733,11 +26301,11 @@
     "hTuWd8J43kM": "2026-12-21T23:47:33Z",
     "KZW4Z11MnuM": "2026-12-21T23:47:33Z",
     "NpXh7kS8-SI": "2026-12-21T23:47:33Z",
-    "Sq0jAWwL7pA": "2026-12-21T23:47:33Z"
+    "Sq0jAWwL7pA": "2026-12-21T23:47:33Z",
+    "U033jnTHx54": "2026-12-22T12:56:37Z",
+    "hcl-Cu1u8hU": "2026-12-22T12:56:37Z"
   },
   "alerted_topics": {
-    "ai가상마을시뮬레이션실험": "2026-12-08T05:47:00Z",
-    "cluster:ai-village-experiment": "2026-12-08T05:47:00Z",
     "ai영상만들기툴": "2026-12-08T22:37:06Z",
     "cluster:claude-zelva-style-video": "2026-12-08T22:37:06Z",
     "무료ai영상제작": "2026-12-08T22:37:06Z",
@@ -26807,14 +26375,72 @@
     "cluster:anthropic-rattle-language": "2026-12-21T23:47:33Z",
     "signal:github anthropics/rattle": "2026-12-21T23:47:33Z",
     "메타뮤즈써보기": "2026-12-21T23:47:33Z",
-    "cluster:meta-muse-ai-agent": "2026-12-21T23:47:33Z"
+    "cluster:meta-muse-ai-agent": "2026-12-21T23:47:33Z",
+    "클로드개발자퇴사": "2026-12-22T12:56:37Z",
+    "cluster:claude-developer-backlash": "2026-12-22T12:56:37Z",
+    "signal:github the-shop/mitnc": "2026-12-22T12:56:37Z"
   },
   "last_summary_date": "2026-12-22",
   "daily": {
     "date": "2026-12-22",
-    "alerts": 2
+    "alerts": 3
   },
   "pool": [
+    {
+      "video_id": "U033jnTHx54",
+      "title": "全球开发者集体退订 Claude！从 #DeClaude 到开源反封杀，到底发生了什么？",
+      "channel_id": "UClPj73WncXMsRRenaf7jRAw",
+      "channel_title": "CodingDev",
+      "published_at": "2026-12-20T05:30:28Z",
+      "views": 208683,
+      "duration_s": 552,
+      "channel_subs": 1400,
+      "channel_baseline": 790,
+      "age_hours": 55.4,
+      "vph": 3764,
+      "multiplier": 263.99,
+      "sub_ratio": 149.06,
+      "lang": "en",
+      "passes": true,
+      "score": 18.85,
+      "sources": [
+        "상류 'MITNC license Anthropic'"
+      ],
+      "signals": [
+        "GitHub the-shop/mitnc ★2.1만 (+3,150/일)"
+      ],
+      "cluster": "claude-developer-backlash",
+      "topic_ko": "클로드 개발자 집단 퇴사",
+      "ko_query": "클로드 개발자 퇴사",
+      "ko_terms": [
+        "Claude",
+        "DeClaude",
+        "Anthropic"
+      ],
+      "fit": 5,
+      "format": "뉴스 해설",
+      "series": "개발자들의 클로드 보이콧, 앞으로 AI 개발에 어떤 영향을 미칠까?",
+      "title_ko": "클로드, 개발자 집단 퇴사 사태 전말",
+      "why": "개발자 커뮤니티의 반발은 직장인 시청자들에게 큰 공감을 얻을 수 있으며, 'AI가 OO를 죽였다' 포맷과 유사하게 사건을 흥미롭게 포장할 수 있다.",
+      "korea": {
+        "verdict": "green",
+        "query": "클로드 개발자 퇴사",
+        "terms": [
+          "Claude",
+          "DeClaude",
+          "Anthropic"
+        ],
+        "longform": 0,
+        "shorts": 0,
+        "top_views": 0,
+        "top_title": "",
+        "top_channel": ""
+      },
+      "seen_at": "2026-12-22T12:56:37Z",
+      "cluster_video_ids": [
+        "hcl-Cu1u8hU"
+      ]
+    },
     {
       "video_id": "IabsVnxerKA",
       "title": "DeepSeek Just Built What Everyone Thought Was IMPOSSIBLE",
@@ -26897,54 +26523,6 @@
       "seen_at": "2026-12-21T13:29:10Z"
     },
     {
-      "video_id": "Eizw3hfKiLE",
-      "title": "7 kranke Claude Skills, die gerade explodieren (hätte ich die nur früher gekannt)",
-      "channel_id": "UCPGPv3m_lkpIWhwr92yhuAg",
-      "channel_title": "Bit Erklärt",
-      "published_at": "2026-12-18T12:00:34Z",
-      "views": 43250,
-      "duration_s": 541,
-      "channel_subs": 913,
-      "channel_baseline": 223,
-      "age_hours": 60.7,
-      "vph": 713,
-      "multiplier": 193.95,
-      "sub_ratio": 47.37,
-      "lang": "en",
-      "passes": true,
-      "score": 16.05,
-      "sources": [
-        "검색 'Claude Code'"
-      ],
-      "signals": [],
-      "cluster": "claude-skills",
-      "topic_ko": "클로드 스킬 활용법",
-      "ko_query": "클로드 스킬 활용",
-      "ko_terms": [
-        "Claude",
-        "Skills"
-      ],
-      "fit": 4,
-      "format": "직접 해보기",
-      "series": "클로드 스킬을 활용한 다양한 앱 개발 사례 소개",
-      "title_ko": "클로드 스킬 7가지, 앱 개발에 바로 써먹기",
-      "why": "채널의 '직접 해보기' 포맷과 잘 맞으며, AI 모델의 숨겨진 기능을 탐구하는 시청자 관심사를 충족시킬 수 있습니다.",
-      "korea": {
-        "verdict": "red",
-        "query": "클로드 스킬 활용",
-        "terms": [
-          "Claude",
-          "Skills"
-        ],
-        "longform": 7,
-        "shorts": 5,
-        "top_views": 65941,
-        "top_title": "따끈따끈한 클로드 듀엣 15분안에 완벽 가이드 | Claude Duet",
-        "top_channel": "StefanCho With AI (스테판초)"
-      },
-      "seen_at": "2026-12-21T00:41:28Z"
-    },
-    {
       "video_id": "xTSdqPdzAjw",
       "title": "이번주 AI 소식, 제미나이 월 100달러인 기능을 한국에 공짜로 푼다 | GPT, Codex, 구글",
       "channel_id": "UCEqYfbjMcpsZXmeD4XGSn-A",
@@ -27006,61 +26584,28 @@
       "channel_id": "UCO8whtSfDLwMaymLdiao0VQ",
       "channel_title": "coding with ameen",
       "published_at": "2026-12-19T16:49:39Z",
-      "views": 30381,
+      "views": 31728,
       "duration_s": 478,
       "channel_subs": 409,
       "channel_baseline": 202,
-      "age_hours": 55.0,
-      "vph": 553,
-      "recent_hours": 10.3,
-      "recent_gain": 2001,
-      "recent_vph": 194,
+      "age_hours": 68.1,
+      "vph": 466,
+      "recent_hours": 13.2,
+      "recent_gain": 1347,
+      "recent_vph": 102,
       "trend": "둔화",
-      "multiplier": 150.4,
-      "sub_ratio": 74.28,
+      "multiplier": 157.07,
+      "sub_ratio": 77.57,
       "lang": "en",
       "passes": true,
-      "score": 15.76,
+      "score": 15.6,
       "sources": [
         "상류 'Anthropic Rattle demo'"
       ],
       "signals": [
         "GitHub anthropics/rattle ★2.6만 (+3,098/일)"
       ],
-      "cluster": "anthropic-rattle-language",
-      "topic_ko": "클로드 개발사 새 프로그래밍 언어",
-      "ko_query": "클로드 새 언어",
-      "ko_terms": [
-        "Anthropic",
-        "Claude",
-        "Rattle",
-        "GitHub"
-      ],
-      "fit": 3,
-      "format": "뉴스 해설",
-      "series": "Rattle, 실제 개발에 얼마나 쓰일까?",
-      "title_ko": "클로드 개발사, 새 언어 '래틀' 공개",
-      "why": "AI 개발사의 새로운 기술 소식은 흥미를 유발할 수 있으나, 프로그래밍 언어 자체는 시청자층의 관심도가 낮을 수 있음.",
-      "korea": {
-        "verdict": "yellow",
-        "query": "클로드 새 언어",
-        "terms": [
-          "Anthropic",
-          "Claude",
-          "Rattle",
-          "GitHub"
-        ],
-        "longform": 2,
-        "shorts": 5,
-        "top_views": 12120,
-        "top_title": "클로드 코드 만든 회사가 새 언어를 공개했습니다 | AI가 \"다 됐습니다\" 하면 믿으세요? 래틀(Rattle), 바이브코딩",
-        "top_channel": "제로원 바이브코딩"
-      },
-      "seen_at": "2026-12-21T23:47:33Z",
-      "cluster_video_ids": [
-        "KZW4Z11MnuM",
-        "NpXh7kS8-SI"
-      ]
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "tRniGA-6shs",
@@ -27092,85 +26637,90 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
-      "video_id": "o9ko4worVDU",
-      "title": "\"24시간 자는 동안에도 돌아가요\" AI 숏폼공장 돌리는 00년생 온라인 공장주",
-      "channel_id": "UC241t2Zv7sejxuwQUdcFspA",
-      "channel_title": "성장하는 삶",
-      "published_at": "2026-12-18T06:07:01Z",
-      "views": 81624,
-      "duration_s": 1181,
-      "channel_subs": 104,
-      "channel_baseline": 27747,
-      "age_hours": 66.6,
-      "vph": 1226,
-      "recent_hours": 4.0,
-      "recent_gain": 4398,
-      "recent_vph": 1104,
-      "trend": "유지",
-      "multiplier": 2.94,
-      "sub_ratio": 784.85,
+      "video_id": "83qWel0TMOE",
+      "title": "AI 3개를 하나로 연결하는 법｜챗GPT·제미나이·클로드 같이 쓰면 업무 능력 200%!",
+      "channel_id": "UC8WqIcs9nOPg13o9XvBc9ZQ",
+      "channel_title": "옆에 영",
+      "published_at": "2026-12-21T04:17:16Z",
+      "views": 17458,
+      "duration_s": 781,
+      "channel_subs": 259,
+      "channel_baseline": 332,
+      "age_hours": 32.7,
+      "vph": 535,
+      "multiplier": 52.58,
+      "sub_ratio": 67.41,
       "lang": "ko",
       "passes": true,
-      "score": 14.22,
+      "score": 14.54,
       "sources": [
-        "검색 'AI 자동화'"
+        "검색 '챗GPT 클로드'"
       ],
       "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
-    },
-    {
-      "video_id": "ZqdnjXXyGQc",
-      "title": "제미나이 4·안티그래비티 직접 써보니, 엑셀·업무 자동화 판이 끝났습니다",
-      "channel_id": "UCk0_P8LPE3-uzJ3vbCyyyqg",
-      "channel_title": "AI 시그널",
-      "published_at": "2026-12-18T08:56:59Z",
-      "views": 18114,
-      "duration_s": 495,
-      "channel_subs": 290,
-      "channel_baseline": 772,
-      "age_hours": 63.7,
-      "vph": 284,
-      "recent_hours": 4.0,
-      "recent_gain": 820,
-      "recent_vph": 206,
-      "trend": "유지",
-      "multiplier": 23.45,
-      "sub_ratio": 62.46,
-      "lang": "ko",
-      "passes": true,
-      "score": 12.86,
-      "sources": [
-        "검색 '엑셀 AI'"
-      ],
-      "signals": [],
-      "cluster": "gemini-antigravity",
-      "topic_ko": "제미나이 4 안티그래비티 실전",
-      "ko_query": "제미나이 4 안티그래비티",
+      "cluster": "multi-ai-workflow",
+      "topic_ko": "챗GPT 제미나이 클로드 연동",
+      "ko_query": "AI 연동 사용법",
       "ko_terms": [
-        "Gemini 4",
-        "Antigravity",
-        "Google"
+        "ChatGPT",
+        "Gemini",
+        "Claude"
       ],
-      "fit": 5,
+      "fit": 4,
       "format": "직접 해보기",
-      "series": "안티그래비티를 활용한 업무 자동화 심화편",
-      "title_ko": "제미나이 4 안티그래비티, 업무 자동화 끝판왕",
-      "why": "채널의 핵심 포맷인 '직접 해보기' 실험에 완벽하게 부합하며, 직장인 시청자에게 실질적인 업무 효율 증대라는 공감대를 형성할 수 있습니다.",
+      "series": "챗GPT, 제미나이, 클로드 연동으로 업무 자동화 200% 달성하기 (심화편)",
+      "title_ko": "AI 3개 연동, 업무 효율 2배 높이기",
+      "why": "여러 AI 툴을 조합하여 효율을 높이는 방법은 직장인 시청자들에게 실질적인 도움이 되며, '직접 해보기' 포맷에 적합하다.",
       "korea": {
         "verdict": "red",
-        "query": "제미나이 4 안티그래비티",
+        "query": "AI 연동 사용법",
         "terms": [
-          "Gemini 4",
-          "Antigravity",
-          "Google"
+          "ChatGPT",
+          "Gemini",
+          "Claude"
         ],
-        "longform": 7,
-        "shorts": 7,
-        "top_views": 58066,
-        "top_title": "구글 안티그래비티 2.0 총정리",
-        "top_channel": "Jay Choi | 인디해커 라이프"
+        "longform": 2,
+        "shorts": 3,
+        "top_views": 219787,
+        "top_title": "장안의 화제 피클 AI 미니앱, 사용량 아껴서 고퀄로 만드는 꿀팁 3가지 (무료 AI 앱 만들기)",
+        "top_channel": "김동글"
       },
-      "seen_at": "2026-12-21T00:41:28Z"
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
+      "video_id": "hcl-Cu1u8hU",
+      "title": "AI 클로드 쓰는 사람들 당장 갈아타야 하는 이유",
+      "channel_id": "UCuvkp5SuSAJWPofxvTtmgyg",
+      "channel_title": "화력체크",
+      "published_at": "2026-12-20T10:55:29Z",
+      "views": 10947,
+      "duration_s": 487,
+      "channel_subs": 456,
+      "channel_baseline": 179,
+      "age_hours": 50.0,
+      "vph": 219,
+      "multiplier": 61.16,
+      "sub_ratio": 24.01,
+      "lang": "ko",
+      "passes": true,
+      "score": 12.92,
+      "sources": [
+        "검색 '챗GPT 클로드'"
+      ],
+      "signals": [],
+      "cluster": "claude-developer-backlash",
+      "topic_ko": "클로드 사용 중단 이유",
+      "ko_query": "클로드 사용 중단",
+      "ko_terms": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "fit": 5,
+      "format": "뉴스 해설",
+      "series": "클로드 사태 이후, 대체할 만한 AI 툴은 무엇이 있을까?",
+      "title_ko": "클로드 쓰는 사람, 지금 당장 갈아타야 하는 이유",
+      "why": "클로드 사태에 대한 심층 분석과 대안 제시는 시청자들의 궁금증을 자극하고, 채널의 주요 시청층인 직장인들에게 유용한 정보를 제공한다.",
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "QKb0kzep5FM",
@@ -27205,22 +26755,51 @@
       "channel_id": "UCTLTyoHHUhQXLA-hDr_rOUw",
       "channel_title": "Flight Deck Pilot",
       "published_at": "2026-12-19T16:00:34Z",
-      "views": 29782,
+      "views": 34251,
       "duration_s": 777,
       "channel_subs": 849,
       "channel_baseline": 1576,
-      "age_hours": 55.8,
-      "vph": 534,
-      "multiplier": 18.9,
-      "sub_ratio": 35.08,
+      "age_hours": 68.9,
+      "vph": 497,
+      "recent_hours": 13.2,
+      "recent_gain": 4469,
+      "recent_vph": 340,
+      "trend": "유지",
+      "multiplier": 21.74,
+      "sub_ratio": 40.34,
       "lang": "en",
-      "passes": false,
-      "score": 12.14,
+      "passes": true,
+      "score": 12.34,
       "sources": [
         "검색 '클로드 코드'"
       ],
       "signals": [],
-      "seen_at": "2026-12-21T23:47:33Z"
+      "cluster": "claude-code-design",
+      "topic_ko": "클로드 코드가 설계한 회로",
+      "ko_query": "AI 회로 설계",
+      "ko_terms": [
+        "Claude Code",
+        "JLCPCB"
+      ],
+      "fit": 4,
+      "format": "직접 해보기",
+      "series": "클로드 코드가 설계한 회로, 직접 제작해서 테스트해보기 (2탄)",
+      "title_ko": "AI가 설계한 회로, 실제로 작동할까?",
+      "why": "AI가 실제 하드웨어 설계를 한다는 점은 흥미로운 소재이며, '직접 해보기' 실험 형식으로 제작하면 재미와 정보성을 모두 잡을 수 있다.",
+      "korea": {
+        "verdict": "red",
+        "query": "AI 회로 설계",
+        "terms": [
+          "Claude Code",
+          "JLCPCB"
+        ],
+        "longform": 2,
+        "shorts": 0,
+        "top_views": 117455,
+        "top_title": "AI가 설계한 PCB를 67만원 주고 주문했습니다. 1편",
+        "top_channel": "그라운드 임베디드"
+      },
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "KZW4Z11MnuM",
@@ -27363,100 +26942,41 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
-      "video_id": "hWH5HcqekN4",
-      "title": "무엇이든 클로드 코드+나노바나나3로 만드세요. PPT, 포토샵은 못 쓰게 됩니다.",
-      "channel_id": "UCQ6xot6YRaBJUk0L2cl0AKw",
-      "channel_title": "스킬텔러",
-      "published_at": "2026-12-18T02:28:51Z",
-      "views": 32209,
-      "duration_s": 648,
-      "channel_subs": 4540,
-      "channel_baseline": 569,
-      "age_hours": 70.2,
-      "vph": 459,
-      "recent_hours": 4.0,
-      "recent_gain": 1768,
-      "recent_vph": 444,
-      "trend": "유지",
-      "multiplier": 56.61,
-      "sub_ratio": 7.09,
-      "lang": "ko",
-      "passes": true,
-      "score": 11.49,
-      "sources": [
-        "검색 'AI PPT 디자인'",
-        "검색 '클로드 코드'"
-      ],
-      "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
-    },
-    {
-      "video_id": "dEcOV3BFapg",
-      "title": "My Jira Alternative Went Viral (2.2M site visits in one week)",
-      "channel_id": "UC8lldQpqLEGQ-6n8yMAAQ4A",
-      "channel_title": "igor",
-      "published_at": "2026-12-18T12:00:39Z",
-      "views": 94891,
-      "duration_s": 500,
-      "channel_subs": 5880,
-      "channel_baseline": 4810,
-      "age_hours": 60.7,
-      "vph": 1564,
-      "recent_hours": 4.0,
-      "recent_gain": 4781,
-      "recent_vph": 1201,
-      "trend": "유지",
-      "multiplier": 19.73,
-      "sub_ratio": 16.14,
+      "video_id": "NkhGfDQnsec",
+      "title": "Anthropic's NEW Programming Language RATTLE Explained in Telugu! (Full Tutorial)",
+      "channel_id": "UCSOyHhFQZI7K8xp4NTN8Viw",
+      "channel_title": "BOMMAKANTI MANEESH",
+      "published_at": "2026-12-20T22:09:16Z",
+      "views": 36478,
+      "duration_s": 378,
+      "channel_subs": 7270,
+      "channel_baseline": 511,
+      "age_hours": 38.8,
+      "vph": 940,
+      "multiplier": 71.39,
+      "sub_ratio": 5.02,
       "lang": "en",
       "passes": true,
-      "score": 11.48,
+      "score": 11.72,
       "sources": [
-        "검색 'open source alternative'"
+        "상류 'Anthropic Rattle tool'"
       ],
-      "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
-    },
-    {
-      "video_id": "7pe-6q9Mv0Q",
-      "title": "Google’s New AlphaFold Breakthrough Is INSANE…",
-      "channel_id": "UCOFl0wDeBMSBbK3jNJQHHFg",
-      "channel_title": "AI Copium",
-      "published_at": "2026-12-20T16:00:28Z",
-      "views": 578681,
-      "duration_s": 716,
-      "channel_subs": 41200,
-      "channel_baseline": 60894,
-      "age_hours": 31.8,
-      "vph": 18206,
-      "recent_hours": 10.3,
-      "recent_gain": 104801,
-      "recent_vph": 10168,
-      "trend": "유지",
-      "multiplier": 9.5,
-      "sub_ratio": 14.05,
-      "lang": "en",
-      "passes": true,
-      "score": 11.17,
-      "sources": [
-        "검색 'new AI model'"
+      "signals": [
+        "GitHub anthropics/rattle ★3.1만 (+2,318/일)"
       ],
-      "signals": [],
-      "cluster": "google-deepmind-alphafold",
-      "topic_ko": "알파폴드 생명과학 혁신",
-      "ko_query": "알파폴드 혁신",
+      "cluster": "anthropic-rattle",
+      "topic_ko": "앤트로픽 새 프로그래밍 언어",
+      "ko_query": "앤트로픽 프로그래밍 언어",
       "ko_terms": [
-        "AlphaFold",
-        "Google DeepMind",
-        "AI",
-        "생명과학"
+        "Anthropic",
+        "RATTLE"
       ],
       "fit": 3,
       "format": "뉴스 해설",
-      "series": "알파폴드, 인류의 미래를 어떻게 바꿀까?",
-      "title_ko": "알파폴드, 생명과학의 새로운 지평 열다",
-      "why": "AI의 과학적 성과는 흥미롭지만, 직장인 시청자층에게 직접적인 공감대를 형성하기는 어려울 수 있음.",
-      "seen_at": "2026-12-21T23:47:33Z"
+      "series": "RATTLE 언어, 실제 개발에 얼마나 유용할까?",
+      "title_ko": "앤트로픽의 새 프로그래밍 언어 RATTLE",
+      "why": "새로운 AI 기술 소개는 채널의 주제와 맞지만, 프로그래밍 언어 자체는 시청자층의 관심도가 낮을 수 있어 'AI 대체 실험' 등 더 흥미로운 포맷으로 각색이 필요하다.",
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "rrikmYTnPfo",
@@ -27545,6 +27065,83 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
+      "video_id": "7pe-6q9Mv0Q",
+      "title": "Google’s New AlphaFold Breakthrough Is INSANE…",
+      "channel_id": "UCOFl0wDeBMSBbK3jNJQHHFg",
+      "channel_title": "AI Copium",
+      "published_at": "2026-12-20T16:00:28Z",
+      "views": 623499,
+      "duration_s": 716,
+      "channel_subs": 41200,
+      "channel_baseline": 60894,
+      "age_hours": 44.9,
+      "vph": 13875,
+      "recent_hours": 13.2,
+      "recent_gain": 44818,
+      "recent_vph": 3408,
+      "trend": "둔화",
+      "multiplier": 10.24,
+      "sub_ratio": 15.13,
+      "lang": "en",
+      "passes": true,
+      "score": 10.9,
+      "sources": [
+        "검색 'new AI model'"
+      ],
+      "signals": [],
+      "cluster": "google-deepmind-alphafold",
+      "topic_ko": "구글 알파폴드 혁신",
+      "ko_query": "구글 알파폴드",
+      "ko_terms": [
+        "AlphaFold",
+        "DeepMind"
+      ],
+      "fit": 3,
+      "format": "뉴스 해설",
+      "series": "알파폴드, 신약 개발에 미치는 영향은?",
+      "title_ko": "구글 알파폴드, 생명 과학의 새 지평",
+      "why": "AI가 과학 분야에 기여하는 내용은 흥미롭지만, 직장인 시청자들의 직접적인 공감을 얻기에는 다소 전문적일 수 있다. 'AI가 OO를 죽였다'처럼 사건을 포장하는 방식이 더 효과적일 수 있다.",
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
+      "video_id": "m0H78X4SBwA",
+      "title": "AI GURU Ansh Mehra Teaches FASTEST Ways to Earn with AI Agents.",
+      "channel_id": "UCk0wH-CczXDeFkYVA3qST3Q",
+      "channel_title": "Upskills: Learn what matters.",
+      "published_at": "2026-12-20T04:59:10Z",
+      "views": 48363,
+      "duration_s": 5451,
+      "channel_subs": 9800,
+      "channel_baseline": 1192,
+      "age_hours": 56.0,
+      "vph": 864,
+      "recent_hours": 13.2,
+      "recent_gain": 12505,
+      "recent_vph": 951,
+      "trend": "가속",
+      "multiplier": 40.57,
+      "sub_ratio": 4.93,
+      "lang": "en",
+      "passes": true,
+      "score": 10.89,
+      "sources": [
+        "검색 'AI automation'"
+      ],
+      "signals": [],
+      "cluster": "ai-agents-earning",
+      "topic_ko": "AI 에이전트로 수익 창출",
+      "ko_query": "AI 에이전트 수익",
+      "ko_terms": [
+        "AI Agents"
+      ],
+      "fit": 4,
+      "format": "직접 해보기",
+      "series": "AI 에이전트 활용, 실제 수익 창출 사례 분석",
+      "title_ko": "AI 에이전트로 돈 버는 방법",
+      "why": "AI를 활용한 수익 창출 방법은 직장인 시청자들의 큰 관심을 끌 수 있으며, '직접 해보기' 포맷으로 제작하면 실질적인 정보를 제공할 수 있다.",
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
       "video_id": "NpXh7kS8-SI",
       "title": "클로드 코드 만든 회사가 새 언어를 공개했습니다 | AI가 \"다 됐습니다\" 하면 믿으세요? 래틀(Rattle), 바이브코딩",
       "channel_id": "UC-jz9U4ormUZJjJh_No-1vA",
@@ -27617,49 +27214,39 @@
       "channel_id": "UCm7DpaC3Jt7V_dXnlRio1cA",
       "channel_title": "온도ai스튜디오(ondo)",
       "published_at": "2026-12-19T14:25:05Z",
-      "views": 12982,
+      "views": 13407,
       "duration_s": 744,
       "channel_subs": 314,
       "channel_baseline": 1836,
-      "age_hours": 57.4,
-      "vph": 226,
-      "recent_hours": 10.3,
-      "recent_gain": 722,
-      "recent_vph": 70,
+      "age_hours": 70.5,
+      "vph": 190,
+      "recent_hours": 13.2,
+      "recent_gain": 425,
+      "recent_vph": 32,
       "trend": "둔화",
-      "multiplier": 7.07,
-      "sub_ratio": 41.34,
+      "multiplier": 7.3,
+      "sub_ratio": 42.7,
       "lang": "ko",
       "passes": true,
-      "score": 10.08,
+      "score": 9.84,
       "sources": [
         "검색 '챗GPT 클로드'"
       ],
       "signals": [],
-      "seen_at": "2026-12-21T23:47:33Z"
-    },
-    {
-      "video_id": "m0H78X4SBwA",
-      "title": "AI GURU Ansh Mehra Teaches FASTEST Ways to Earn with AI Agents.",
-      "channel_id": "UCk0wH-CczXDeFkYVA3qST3Q",
-      "channel_title": "Upskills: Learn what matters.",
-      "published_at": "2026-12-20T04:59:10Z",
-      "views": 35858,
-      "duration_s": 5451,
-      "channel_subs": 9800,
-      "channel_baseline": 1192,
-      "age_hours": 42.8,
-      "vph": 838,
-      "multiplier": 30.08,
-      "sub_ratio": 3.66,
-      "lang": "en",
-      "passes": true,
-      "score": 10.05,
-      "sources": [
-        "검색 'AI automation'"
+      "cluster": "chatgpt-skydive-freefall",
+      "topic_ko": "챗GPT 스카이다이브 vs 프리폴",
+      "ko_query": "챗GPT 스카이다이브",
+      "ko_terms": [
+        "ChatGPT",
+        "Skydive",
+        "Freefall"
       ],
-      "signals": [],
-      "seen_at": "2026-12-21T23:47:33Z"
+      "fit": 5,
+      "format": "AI 대체 실험",
+      "series": "챗GPT 스카이다이브, 무료 오픈소스 프리폴 AI로 대체 가능할까? (심층 비교)",
+      "title_ko": "챗GPT 스카이다이브, 월 14만원 내면 손해?",
+      "why": "유료 AI 서비스와 무료 대안을 비교하는 것은 시청자들에게 직접적인 이득을 주는 정보이며, 'AI 대체 실험' 포맷에 매우 적합하다.",
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "REYOh4BJbbg",
@@ -27739,34 +27326,6 @@
       "seen_at": "2026-12-21T13:29:10Z"
     },
     {
-      "video_id": "fvsKPKjVOqg",
-      "title": "코딩 몰라서 GPT 아스트라 6.3 MMORPG 만들라고 했더니 58시간 동안 안 멈춥니다",
-      "channel_id": "UCpp1xltFiMwO1BHTHwuS7UA",
-      "channel_title": "AZTechnology",
-      "published_at": "2026-12-18T09:13:52Z",
-      "views": 118210,
-      "duration_s": 1264,
-      "channel_subs": 50300,
-      "channel_baseline": 5062,
-      "age_hours": 63.5,
-      "vph": 1863,
-      "recent_hours": 4.0,
-      "recent_gain": 3831,
-      "recent_vph": 962,
-      "trend": "유지",
-      "multiplier": 23.35,
-      "sub_ratio": 2.35,
-      "lang": "ko",
-      "passes": true,
-      "score": 9.27,
-      "sources": [
-        "검색 'AI 게임 개발'",
-        "검색 '바이브 코딩'"
-      ],
-      "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
-    },
-    {
       "video_id": "H6ugqc5uy0k",
       "title": "Why Google Replaced Gemini Hydrogen in 36 Days",
       "channel_id": "UC6dg71dUfjsWbEHdKL7_Ztg",
@@ -27795,59 +27354,29 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
-      "video_id": "UbPr507a-ao",
-      "title": "클로드 부업 16개, 진짜 돈 되는 1위는 이것 (실제 수입 순위)",
-      "channel_id": "UCPlJ5Zv9jsB0103VC2i3dgg",
-      "channel_title": "내일자 AI",
-      "published_at": "2026-12-18T11:03:12Z",
-      "views": 9763,
-      "duration_s": 618,
-      "channel_subs": 679,
-      "channel_baseline": 1405,
-      "age_hours": 61.6,
-      "vph": 158,
-      "recent_hours": 4.0,
-      "recent_gain": 951,
-      "recent_vph": 239,
-      "trend": "가속",
-      "multiplier": 6.95,
-      "sub_ratio": 14.38,
+      "video_id": "d2VV7ORn-DY",
+      "title": "Rattle 공개 사흘 만에 — 게임 엔진부터 3D 모델링까지, 저장소 6개",
+      "channel_id": "UCmvvMHw4pjXUVPSxZoVOq4g",
+      "channel_title": "Codedeck",
+      "published_at": "2026-12-20T12:02:33Z",
+      "views": 5172,
+      "duration_s": 198,
+      "channel_subs": 1890,
+      "channel_baseline": 143,
+      "age_hours": 48.9,
+      "vph": 106,
+      "multiplier": 36.17,
+      "sub_ratio": 2.74,
       "lang": "ko",
       "passes": false,
-      "score": 9.12,
+      "score": 9.11,
       "sources": [
-        "검색 'AI 부업'"
+        "상류 'Anthropic Rattle tool'"
       ],
-      "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
-    },
-    {
-      "video_id": "aVlnDgRwjQ8",
-      "title": "Vibe Coding 徹底反轉！xQc 刪庫後竟做出電影級恐怖遊戲，連美軍都偷他音檔｜猿聲解讀",
-      "channel_id": "UC_9QDe9mZ-MnEq0lVm6d5xg",
-      "channel_title": "猿聲社",
-      "published_at": "2026-12-18T02:30:21Z",
-      "views": 22973,
-      "duration_s": 440,
-      "channel_subs": 139,
-      "channel_baseline": 21816,
-      "age_hours": 70.2,
-      "vph": 327,
-      "recent_hours": 4.0,
-      "recent_gain": 161,
-      "recent_vph": 40,
-      "trend": "둔화",
-      "multiplier": 1.05,
-      "sub_ratio": 165.27,
-      "lang": "en",
-      "passes": false,
-      "score": 9.06,
-      "sources": [
-        "검색 'vibe coded'",
-        "검색 '바이브 코딩'"
+      "signals": [
+        "GitHub anthropics/rattle ★3.1만 (+2,318/일)"
       ],
-      "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "b9nsKgWxr5o",
@@ -27900,6 +27429,34 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
+      "video_id": "umkw9Pyw6oo",
+      "title": "Antigravity + Voice Studio = Unlimited AI Voices (It’s Crazy Good!)",
+      "channel_id": "UC1ZkKln3FVBE_Ikedrdo9iA",
+      "channel_title": "Brevin & KD ",
+      "published_at": "2026-12-19T14:13:08Z",
+      "views": 66750,
+      "duration_s": 1066,
+      "channel_subs": 16200,
+      "channel_baseline": 5664,
+      "age_hours": 70.7,
+      "vph": 944,
+      "recent_hours": 13.2,
+      "recent_gain": 9742,
+      "recent_vph": 741,
+      "trend": "유지",
+      "multiplier": 11.78,
+      "sub_ratio": 4.12,
+      "lang": "en",
+      "passes": true,
+      "score": 8.79,
+      "sources": [
+        "검색 'open source alternative'",
+        "검색 'AI cloned'"
+      ],
+      "signals": [],
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
       "video_id": "6YfR9oFu7VE",
       "title": "Si Dices la «I» Te Borro: ChatGPT vs Gemini vs Claude",
       "channel_id": "UCRulO021ipDpGCWWQ9z9Q4Q",
@@ -27921,6 +27478,33 @@
       ],
       "signals": [],
       "seen_at": "2026-12-21T13:29:10Z"
+    },
+    {
+      "video_id": "74e37Wrj8F4",
+      "title": "전 세계 개발자들이 클로드 구독을 취소하기 시작한 이유",
+      "channel_id": "UCiqYC6t9p3KhTzd7oAaOO8Q",
+      "channel_title": "데브류 Dev_Ryou",
+      "published_at": "2026-12-21T03:00:38Z",
+      "views": 177670,
+      "duration_s": 184,
+      "channel_subs": 6080,
+      "channel_baseline": null,
+      "age_hours": 33.9,
+      "vph": 5236,
+      "recent_hours": 13.2,
+      "recent_gain": 72890,
+      "recent_vph": 5542,
+      "trend": "가속",
+      "multiplier": null,
+      "sub_ratio": 29.22,
+      "lang": "ko",
+      "passes": true,
+      "score": 8.66,
+      "sources": [
+        "검색 '클로드 코드'"
+      ],
+      "signals": [],
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "kLyk84pnt7A",
@@ -27978,34 +27562,6 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
-      "video_id": "umkw9Pyw6oo",
-      "title": "Antigravity + Voice Studio = Unlimited AI Voices (It’s Crazy Good!)",
-      "channel_id": "UC1ZkKln3FVBE_Ikedrdo9iA",
-      "channel_title": "Brevin & KD ",
-      "published_at": "2026-12-19T14:13:08Z",
-      "views": 57008,
-      "duration_s": 1066,
-      "channel_subs": 16200,
-      "channel_baseline": 5664,
-      "age_hours": 57.6,
-      "vph": 990,
-      "recent_hours": 10.3,
-      "recent_gain": 6742,
-      "recent_vph": 654,
-      "trend": "유지",
-      "multiplier": 10.06,
-      "sub_ratio": 3.52,
-      "lang": "en",
-      "passes": true,
-      "score": 8.32,
-      "sources": [
-        "검색 'open source alternative'",
-        "검색 'AI cloned'"
-      ],
-      "signals": [],
-      "seen_at": "2026-12-21T23:47:33Z"
-    },
-    {
       "video_id": "k0mUnDSjRbQ",
       "title": "I Tested the AI That Could Take Your Job - OpenAI Skydive ",
       "channel_id": "UCUtCY0XVWEuPWzQOIPgwKCw",
@@ -28034,54 +27590,58 @@
       "seen_at": "2026-12-21T13:29:10Z"
     },
     {
+      "video_id": "i_qVUQ7pjjM",
+      "title": "AI 영상의 크레딧을 95% 줄여주는 역대급 방법 | 클로드 + 블렌더 + 힉스필드",
+      "channel_id": "UCkqIr5Mnmgp51naHROP0GWQ",
+      "channel_title": "모아AI",
+      "published_at": "2026-12-20T07:30:34Z",
+      "views": 13934,
+      "duration_s": 461,
+      "channel_subs": 2160,
+      "channel_baseline": 2094,
+      "age_hours": 53.4,
+      "vph": 261,
+      "recent_hours": 44.6,
+      "recent_gain": 11390,
+      "recent_vph": 255,
+      "trend": "유지",
+      "multiplier": 6.65,
+      "sub_ratio": 6.45,
+      "lang": "ko",
+      "passes": true,
+      "score": 8.04,
+      "sources": [
+        "검색 'AI 영상 만들기'"
+      ],
+      "signals": [],
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
       "video_id": "KnMUbyIbNwU",
       "title": "GPT-6 vs Human Mind | Sadhguru's URGENT WARNING",
       "channel_id": "UC8f_M_lyvvi04LEPgo-eUhw",
       "channel_title": "Sadhguru Darshan",
       "published_at": "2026-12-19T14:00:52Z",
-      "views": 115291,
+      "views": 126977,
       "duration_s": 211,
       "channel_subs": 408000,
       "channel_baseline": 5539,
-      "age_hours": 57.8,
-      "vph": 1995,
-      "recent_hours": 10.3,
-      "recent_gain": 19790,
-      "recent_vph": 1920,
+      "age_hours": 70.9,
+      "vph": 1790,
+      "recent_hours": 13.2,
+      "recent_gain": 11686,
+      "recent_vph": 889,
       "trend": "유지",
-      "multiplier": 20.81,
-      "sub_ratio": 0.28,
+      "multiplier": 22.92,
+      "sub_ratio": 0.31,
       "lang": "en",
       "passes": true,
-      "score": 8.02,
+      "score": 7.86,
       "sources": [
         "검색 'AI vs human'"
       ],
       "signals": [],
-      "seen_at": "2026-12-21T23:47:33Z"
-    },
-    {
-      "video_id": "74e37Wrj8F4",
-      "title": "전 세계 개발자들이 클로드 구독을 취소하기 시작한 이유",
-      "channel_id": "UCiqYC6t9p3KhTzd7oAaOO8Q",
-      "channel_title": "궁금맨",
-      "published_at": "2026-12-21T03:00:38Z",
-      "views": 104780,
-      "duration_s": 184,
-      "channel_subs": 6080,
-      "channel_baseline": null,
-      "age_hours": 20.8,
-      "vph": 5042,
-      "multiplier": null,
-      "sub_ratio": 17.23,
-      "lang": "ko",
-      "passes": true,
-      "score": 7.89,
-      "sources": [
-        "검색 '클로드 코드'"
-      ],
-      "signals": [],
-      "seen_at": "2026-12-21T23:47:33Z"
+      "seen_at": "2026-12-22T12:56:37Z"
     },
     {
       "video_id": "9NRSUSkZ4Ls",
@@ -28113,51 +27673,96 @@
       "seen_at": "2026-12-21T23:47:33Z"
     },
     {
-      "video_id": "QtCtnls3JHw",
-      "title": "미국에서 난리 난 챗GPT 스카이다이브 무료로 쓰는 방법 ㄷㄷ",
-      "channel_id": "UCr-BsqUguoNpv3kxjsjorgA",
-      "channel_title": "AI 머니",
-      "published_at": "2026-12-18T12:13:31Z",
-      "views": 115337,
-      "duration_s": 699,
-      "channel_subs": 142000,
-      "channel_baseline": 6653,
-      "age_hours": 60.5,
-      "vph": 1907,
-      "recent_hours": 4.0,
-      "recent_gain": 2320,
-      "recent_vph": 583,
-      "trend": "둔화",
-      "multiplier": 17.34,
-      "sub_ratio": 0.81,
+      "video_id": "FvJ073dIIgA",
+      "title": "오픈소스 3D 생성 AI 비교(GPT 6.3 아스트라 · Direct3D-V3 · SupraTex · Pixal3D · Trellis.2) 및 3D 생성 AI 기술 발전 흐름 설명",
+      "channel_id": "UC8OK4KmPW9JPl-McYHEgqbA",
+      "channel_title": "벌써 미래 | Future, Already",
+      "published_at": "2026-12-20T13:25:26Z",
+      "views": 5738,
+      "duration_s": 1202,
+      "channel_subs": 437,
+      "channel_baseline": 2013,
+      "age_hours": 47.5,
+      "vph": 121,
+      "multiplier": 2.85,
+      "sub_ratio": 13.13,
       "lang": "ko",
-      "passes": true,
-      "score": 7.74,
+      "passes": false,
+      "score": 7.42,
+      "sources": [
+        "검색 'AI 게임 만들기'"
+      ],
+      "signals": [],
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
+      "video_id": "vWGvVNSv3mA",
+      "title": "2027 AI 성능은 막을 수 없습니다.. 클로드가 작정하고 낸 오퍼스 5.6.. ㄷㄷ",
+      "channel_id": "UC-SyuGFlZXpGdR7WszgYBhw",
+      "channel_title": "성공지식백과",
+      "published_at": "2026-12-22T00:13:29Z",
+      "views": 129722,
+      "duration_s": 498,
+      "channel_subs": 121000,
+      "channel_baseline": 26948,
+      "age_hours": 12.7,
+      "vph": 10199,
+      "multiplier": 4.81,
+      "sub_ratio": 1.07,
+      "lang": "ko",
+      "passes": false,
+      "score": 7.33,
       "sources": [
         "감시 채널"
       ],
       "signals": [],
-      "seen_at": "2026-12-21T00:41:28Z"
+      "seen_at": "2026-12-22T12:56:37Z"
+    },
+    {
+      "video_id": "r8lgEm7VLGI",
+      "title": "앤트로픽을 배제하는 새로운 라이선스 탄생",
+      "channel_id": "UCmcADQVCZEvKqypTp_ztL1w",
+      "channel_title": "데이너스",
+      "published_at": "2026-12-20T23:20:03Z",
+      "views": 19933,
+      "duration_s": 571,
+      "channel_subs": 8220,
+      "channel_baseline": 3377,
+      "age_hours": 37.6,
+      "vph": 530,
+      "multiplier": 5.9,
+      "sub_ratio": 2.42,
+      "lang": "ko",
+      "passes": true,
+      "score": 7.06,
+      "sources": [
+        "상류 'MITNC license Anthropic'"
+      ],
+      "signals": [
+        "GitHub the-shop/mitnc ★2.1만 (+3,150/일)"
+      ],
+      "seen_at": "2026-12-22T12:56:37Z"
     }
   ],
   "last_run": {
-    "at": "2026-12-21T23:47:33Z",
-    "quota_used": 1407,
+    "at": "2026-12-22T12:56:37Z",
+    "quota_used": 1486,
     "queries": [
-      "Anime AI Image Video Generator",
-      "OpenAI Voyager",
-      "AI made a game",
-      "AI video generator",
-      "one prompt",
-      "AI automation",
-      "클로드 코드",
-      "바이브 코딩",
-      "AI로 만들었다",
-      "AI 대결"
+      "MITNC license Anthropic",
+      "Anthropic Rattle tool",
+      "Freefall voice screen agent",
+      "챗GPT 클로드",
+      "AI 무료 대체",
+      "AI 자동화",
+      "AI 영상 만들기",
+      "AI 게임 만들기",
+      "AI 신기능",
+      "직장인 AI",
+      "엑셀 AI"
     ],
-    "candidates": 81,
-    "passing": 28,
-    "alerts": 2,
+    "candidates": 52,
+    "passing": 15,
+    "alerts": 1,
     "errors": []
   }
 }
