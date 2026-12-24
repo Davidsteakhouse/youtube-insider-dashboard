@@ -1,265 +1,252 @@
 {
-  "digest_date": "2026-12-23",
-  "generated_at": "2026-12-23T03:17:00+00:00",
-  "summary": "최근 24시간 영상 23개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'OpenAI'입니다. 특히 'Claude Changed Completely: Here's What Matters (in 2027)'는 조회수 129.8K, 참여율 1.1%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'OpenAI' 주제가 8개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 34.4K회 · 지속률 27.7% / 경쟁사 평균 23.5K회 (격차 +46%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/23\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [Jeff Su] 129.8K뷰 · 참여율 1.1%\n   Claude Changed Completely: Here's What Matters (in 2027)\n   ↳ Claude 데스크탑 앱 내 Code 탭의 고급 기능 활용법과 Claude Chat 설정을 Claude Code 환경으로 이전하여 효율적인 워크플로우를 구축하는 방법을 설명한다.\n   https://youtu.be/Ck_0F6BGSP0\n\n2. AI 핵심 · [Matt Wolfe] 106.3K뷰 · 참여율 1.6%\n   I Asked Claude Opus 5.6 to Impress Me...\n   ↳ 앤트로픽이 새롭게 공개한 Claude Opus 5.6과 Sonnet 5.6 모델을 테스트하며 주요 기능과 성능을 분석하고 기존 모델 대비 개선점을 소개한다.\n   https://youtu.be/JZEhiOPv0Fs\n\n3. AI 핵심 · [AI 머니] 40.7K뷰 · 참여율 0.6%\n   너무 강력해서 일반인은 못 쓰게 한 GPT-Ada, 성능 진짜 선 넘었네 ㄷㄷ\n   ↳ OpenAI의 최신 모델 GPT-Ada를 활용한 10가지 혁신적 결과물을 소개하며 게임 개발, 로봇 제어 등 고성능 AI가 보여주는 미래 기술의 가능성을 다룬다.\n   https://youtu.be/cTzKB6oQMfw\n\n4. AI 핵심 · [tef] 33.2K뷰 · 참여율 3.1%\n   Opus 5.6 vs GPT 6.3 Astra is Insane.\n   ↳ Claude Opus 5.6과 ChatGPT 6.3 Astra를 동일한 조건에서 비교 실험하여 각 모델의 코딩 및 문제 해결 능력을 검증하고 최종 결과를 제시한다.\n   https://youtu.be/GDo0LnMaAz4\n\n5. AI 핵심 · [조코딩 JoCoding] 32.0K뷰 · 참여율 1.3%\n   상상도 못한 작업들을 다 해내는 아스트라 사례 모음 ㄷㄷ\n   ↳ OpenAI의 최신 AI 모델인 아스트라(Astra)를 활용한 다양한 실무 작업 사례들을 모아 보여주며 AI가 어떻게 복잡한 업무를 자동화하는지 설명한다.\n   https://youtu.be/MIA2rPT5OCU\n\n6. AI 핵심 · [조코딩 JoCoding] 31.8K뷰 · 참여율 0.9%\n   AI 녹음기 살 필요 없는 이유\n   ↳ 별도의 고가 AI 녹음 장비 없이 앱 하나로 효율적인 녹음과 음성 기록을 관리할 수 있는 DayHack 애플리케이션을 소개한다.\n   https://youtu.be/AbOD_KtpSIo\n\n7. AI 핵심 · [조코딩 JoCoding] 30.8K뷰 · 참여율 1.1%\n   말로 시키면 게임까지 대신 해주는 에이전트\n   ↳ 사용자의 말 한마디로 게임 플레이를 대신 수행하는 AI 에이전트 기술을 소개하며 AI가 복잡한 인터페이스를 어떻게 능동적으로 제어하는지 보여준다.\n   https://youtu.be/Aaa5dge-5Vc\n\n8. AI 핵심 · [AI Samson] 24.2K뷰 · 참여율 1.8%\n   Opus 5.6 Just Changed Videos & Games Forever (It's Over)\n   ↳ Claude Opus 5.6을 활용해 비디오 모델 없이 코딩만으로 3D 애니메이션과 게임을 생성하는 방법과 이를 영상 편집에 활용하는 사례를 소개한다.\n   https://youtu.be/dGp_UsTrqvQ\n\n9. AI 핵심 · [조코딩 JoCoding] 20.1K뷰 · 참여율 0.4%\n   이제 카메라 앞에서 입 가리고 말해야 하는 이유 ㄷㄷ\n   ↳ 영상 속 인물의 입 모양을 정교하게 조작할 수 있는 AI 기술을 소개하며, 이를 통해 발생할 수 있는 딥페이크 보안 문제와 위험성을 경고한다.\n   https://youtu.be/bsYT9FD3QsU\n\n10. AI 핵심 · [성공지식백과] 16.3K뷰 · 참여율 1.0%\n   난리난 AI 비서 무료기능.. 브라우저 대신 써주는 미친 오픈소스.. ㄷㄷ\n   ↳ 사용자가 브라우저를 이용하는 동안 백그라운드에서 리서치를 수행하는 AI 브라우저 'ego lite'를 소개하며, 이를 통해 깃허브 오픈소스 리포트를 생성하는 실무 활용법을 안내한다.\n   https://youtu.be/EO4Kjr5nNVw\n\n📈 스마트대디 어제 실적\n조회수 42.3K (↑23% vs 7일 평균) | 구독 +57\n시청 지속률 27.1% | 평균 시청 2분 54초\n경쟁사 평균 23.5K회 대비 내 7일 평균 +46%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 23,
-  "total_recent_video_count": 27,
+  "digest_date": "2026-12-24",
+  "generated_at": "2026-12-24T03:10:00+00:00",
+  "summary": "최근 24시간 영상 17개를 기준으로 보면, 오늘 가장 먼저 볼 축은 '코딩'입니다. 특히 '현대차, 테슬라 AI에 똑같이 물어봤습니다. 차이가 이 정도라고요? [글레오 VS 그록]'는 조회수 214.6K, 참여율 1.4%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'코딩' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 35.5K회 · 지속률 28.0% / 경쟁사 평균 31.2K회 (격차 +14%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/24\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 63.0K뷰 · 참여율 0.8%\n   언어 없이 눈으로만 움직이는 로봇 AI\n   ↳ 언어 없이 시각 정보만으로 로봇을 제어하는 최신 AI 모델인 JEPA의 기술적 특징과 월드 모델 관점에서의 잠재력을 분석한다.\n   https://youtu.be/6rieSUW4C30\n\n2. AI 핵심 · [조코딩 JoCoding] 55.3K뷰 · 참여율 0.6%\n   M4 Pro 맥을 통째로 주는 서비스 ㄷㄷ\n   ↳ M4 Pro 맥을 제공하는 서비스와 연계하여 테슬라의 Grok AI를 활용한 바이브 코딩 및 최신 소프트웨어 환경의 변화를 다룬다.\n   https://youtu.be/Uv7TJYqWx9M\n\n3. AI 핵심 · [조코딩 JoCoding] 40.5K뷰 · 참여율 0.9%\n   영상 생성 1등 먹어버린 메타 근황\n   ↳ 메타가 공개한 영상 생성 모델 MuseVideo의 최신 업데이트 현황과 생성 AI 기술의 시장 내 위치를 분석한다.\n   https://youtu.be/_vz12bIp2cM\n\n4. AI 핵심 · [조코딩 JoCoding] 40.5K뷰 · 참여율 0.7%\n   클로드 불매까지 터져버린 앤트로픽 근황\n   ↳ 앤트로픽의 클로드와 관련하여 최근 발생한 이슈와 사용자들의 불매 움직임 등 서비스 운영상의 근황을 점검한다.\n   https://youtu.be/5OuZGAs5Gm8\n\n5. AI 핵심 · [AI 머니] 22.5K뷰 · 참여율 0.7%\n   클로드 오퍼스 5.6 나온 지 하루 만에 사람들이 벌써 이런 걸 만들고 있네요.. ㄷㄷ\n   ↳ 클로드 오퍼스 5.6 출시 이후 사용자들이 제작한 다양한 게임과 3D 콘텐츠 결과물을 소개하고, 효율적인 AI 이용 요금제 및 활용법을 제시한다.\n   https://youtu.be/OyrCwiY07Tg\n\n6. AI 핵심 · [조코딩 JoCoding] 14.8K뷰 · 참여율 0.7%\n   액션까지 미쳐버린 Kling 4.5 발표 ㄷㄷ\n   ↳ 영상 생성 AI인 클링(Kling) 4.5 버전의 새로운 기능과 강화된 액션 구현 능력을 상세히 소개한다.\n   https://youtu.be/mhNdDdc924s\n\n7. AI 핵심 · [Adrian Twarog] 13.7K뷰 · 참여율 0.6%\n   OpenAI SkyDive - You Must Try This Extremely Fast AI Model!\n   ↳ 오픈AI의 SkyDive 모델을 사용하여 음성을 행동으로 전환하는 기능을 시연하며, 윈도우와 맥 환경에서 이를 활용한 업무 자동화 방법을 설명한다.\n   https://youtu.be/6gyrfZ_eLEo\n\n8. AI 핵심 · [Matt Wolfe] 3.7K뷰 · 참여율 2.6%\n   I Tested An \"AI Travel Agent\" On My Business Trip\n   ↳ CES 출장 기간 중 AI 여행 에이전트 도구를 직접 테스트하여 업무 효율성과 서비스의 실제 성능을 검증한다.\n   https://youtu.be/q91oImliFYw\n\n9. AI 핵심 · [AI 머니] 1.7K뷰 · 참여율 0.6%\n   제대로 이 갈고 나온 Seedance 2.6 👑 AI 영상 5대장, 진짜 1등은 누구?\n   ↳ 시댄스 2.6을 포함한 5대 주요 영상 생성 AI 모델을 한국어 대사, 액션, 만화 등 5가지 항목으로 비교 평가하여 각 모델의 장단점과 적합한 용도를 도출한다.\n   https://youtu.be/HLvn2Zn5xeM\n\n10. AI 핵심 · [빌더 조쉬 Builder Josh] 93뷰 · 참여율 5.4%\n   구글 무료 AI 플러그인 20개 — 클로드 코드가 혼자 만든 앱에서 놓친 문제 9개를 찾았습니다\n   ↳ 구글이 공개한 20개의 AI 플러그인 중 크롬 데브툴즈 MCP 등을 활용해 클로드 코드가 작성한 앱의 오류를 자동으로 진단하고 설계하는 과정을 보여준다.\n   https://youtu.be/viFKzTb2unw\n\n📈 스마트대디 어제 실적\n조회수 38.9K (↑10% vs 7일 평균) | 구독 +61\n시청 지속률 28.2% | 평균 시청 2분 57초\n경쟁사 평균 31.2K회 대비 내 7일 평균 +14%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 17,
+  "total_recent_video_count": 24,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 23476.0,
-  "average_engagement_rate": 0.021899954825053875,
-  "average_like_count": 286.0,
-  "average_comment_count": 33.0,
-  "best_video_id": "Ck_0F6BGSP0",
-  "best_topic": "OpenAI",
+  "average_view_count": 31244.0,
+  "average_engagement_rate": 0.022879813121930843,
+  "average_like_count": 368.0,
+  "average_comment_count": 58.0,
+  "best_video_id": "aG3sg7Au8ZM",
+  "best_topic": "코딩",
   "summary_points": [
-    "가장 겹친 주제는 'OpenAI'이며 8개 영상, 평균 조회수 22.5K, 평균 참여율 0.9%입니다.",
-    "최고 실적 영상은 'Claude Changed Completely: Here's What Matters (in 2027)'이며 문제 해결 훅과 비교 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 9회, ChatGPT 8회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 '코딩'이며 2개 영상, 평균 조회수 44.9K, 평균 참여율 1.9%입니다.",
+    "최고 실적 영상은 '현대차, 테슬라 AI에 똑같이 물어봤습니다. 차이가 이 정도라고요? [글레오 VS 그록]'이며 비교 훅과 비교 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 2회, ChatGPT 2회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: OpenAI",
-    "훅: 문제 해결",
+    "주제: 코딩",
+    "훅: 비교",
     "포맷: 비교",
-    "기준 채널: Jeff Su"
+    "기준 채널: 테크몽 Techmong"
   ],
   "title_suggestions": [
-    "OpenAI 직접 실험 — 이게 진짜 되나?",
-    "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
-    "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)"
+    "코딩 직접 실험 — 이게 진짜 되나?",
+    "코딩 vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+    "코딩 써봤더니... (기대 vs 현실 솔직 후기)"
   ],
   "recommendations": [
     {
-      "title": "OpenAI 직접 실험 — 이게 진짜 되나?",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
-      "thumbnail_copy": "OpenAI 핵심 3가지",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "cTzKB6oQMfw",
-      "source": "너무 강력해서 일반인은 못 쓰게 한 GPT-Ada, 성능 진짜 선 넘었네 ㄷㄷ",
-      "my_channel_context": "내 7일 평균 34.4K회 · 지속률 27.7% / 경쟁사 대비 +46%"
-    },
-    {
-      "title": "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+      "title": "코딩 직접 실험 — 이게 진짜 되나?",
       "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
       "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
-      "thumbnail_copy": "OpenAI 바로 해결",
+      "thumbnail_copy": "코딩 바로 해결",
       "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "MIA2rPT5OCU",
-      "source": "상상도 못한 작업들을 다 해내는 아스트라 사례 모음 ㄷㄷ",
-      "my_channel_context": "내 7일 평균 34.4K회 · 지속률 27.7% / 경쟁사 대비 +46%"
+      "source_video_id": "Uv7TJYqWx9M",
+      "source": "M4 Pro 맥을 통째로 주는 서비스 ㄷㄷ",
+      "my_channel_context": "내 7일 평균 35.5K회 · 지속률 28.0% / 경쟁사 대비 +14%"
     },
     {
-      "title": "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)",
+      "title": "코딩 vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
       "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
       "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
-      "thumbnail_copy": "OpenAI 바로 해결",
+      "thumbnail_copy": "코딩 바로 해결",
       "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "Aaa5dge-5Vc",
-      "source": "말로 시키면 게임까지 대신 해주는 에이전트",
-      "my_channel_context": "내 7일 평균 34.4K회 · 지속률 27.7% / 경쟁사 대비 +46%"
+      "source_video_id": "N66luPetsOA",
+      "source": "I Built a 1-Person Content Engine with AI",
+      "my_channel_context": "내 7일 평균 35.5K회 · 지속률 28.0% / 경쟁사 대비 +14%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "OpenAI",
-      "count": 8,
-      "avg_view_count": 22506,
-      "avg_engagement_rate": 0.008778307104676015,
-      "avg_like_count": 193,
-      "avg_comment_count": 20,
+      "label": "코딩",
+      "count": 2,
+      "avg_view_count": 44930,
+      "avg_engagement_rate": 0.018857090608743313,
+      "avg_like_count": 685,
+      "avg_comment_count": 32,
       "source_titles": [
-        "너무 강력해서 일반인은 못 쓰게 한 GPT-Ada, 성능 진짜 선 넘었네 ㄷㄷ",
-        "상상도 못한 작업들을 다 해내는 아스트라 사례 모음 ㄷㄷ",
-        "말로 시키면 게임까지 대신 해주는 에이전트"
+        "M4 Pro 맥을 통째로 주는 서비스 ㄷㄷ",
+        "I Built a 1-Person Content Engine with AI"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/cTzKB6oQMfw/hqdefault.jpg",
-      "representative_video_id": "cTzKB6oQMfw",
-      "representative_title": "너무 강력해서 일반인은 못 쓰게 한 GPT-Ada, 성능 진짜 선 넘었네 ㄷㄷ"
-    },
-    {
-      "label": "ChatGPT",
-      "count": 7,
-      "avg_view_count": 21799,
-      "avg_engagement_rate": 0.033795091377131166,
-      "avg_like_count": 422,
-      "avg_comment_count": 56,
-      "source_titles": [
-        "I Asked Claude Opus 5.6 to Impress Me...",
-        "Opus 5.6 vs GPT 6.3 Astra is Insane.",
-        "Green Flag vs Red Flag (AI Edition)"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
-      "representative_video_id": "JZEhiOPv0Fs",
-      "representative_title": "I Asked Claude Opus 5.6 to Impress Me..."
+      "thumbnail_url": "https://i.ytimg.com/vi/Uv7TJYqWx9M/hqdefault.jpg",
+      "representative_video_id": "Uv7TJYqWx9M",
+      "representative_title": "M4 Pro 맥을 통째로 주는 서비스 ㄷㄷ"
     },
     {
       "label": "Claude",
-      "count": 3,
-      "avg_view_count": 48748,
-      "avg_engagement_rate": 0.0398281209837938,
-      "avg_like_count": 463,
-      "avg_comment_count": 52,
-      "source_titles": [
-        "Claude Changed Completely: Here's What Matters (in 2027)",
-        "난리난 AI 비서 무료기능.. 브라우저 대신 써주는 미친 오픈소스.. ㄷㄷ",
-        "전 세계가 진짜 드라마인 줄 안 AI 영상, 만든 사람이 직접 보여드립니다 (스튜디오 칼센틱 칼센님)"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Ck_0F6BGSP0/hqdefault.jpg",
-      "representative_video_id": "Ck_0F6BGSP0",
-      "representative_title": "Claude Changed Completely: Here's What Matters (in 2027)"
-    },
-    {
-      "label": "녹음기",
-      "count": 1,
-      "avg_view_count": 31769,
-      "avg_engagement_rate": 0.00912839560577922,
-      "avg_like_count": 261,
-      "avg_comment_count": 29,
-      "source_titles": [
-        "AI 녹음기 살 필요 없는 이유"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/AbOD_KtpSIo/hqdefault.jpg",
-      "representative_video_id": "AbOD_KtpSIo",
-      "representative_title": "AI 녹음기 살 필요 없는 이유"
-    },
-    {
-      "label": "입만",
-      "count": 1,
-      "avg_view_count": 13686,
-      "avg_engagement_rate": 0.008841151541721467,
-      "avg_like_count": 113,
+      "count": 2,
+      "avg_view_count": 11286,
+      "avg_engagement_rate": 0.03055197579090475,
+      "avg_like_count": 77,
       "avg_comment_count": 8,
       "source_titles": [
-        "입만 뻥긋해도 컴퓨터가 알아서 움직인다 ㄷㄷ"
+        "클로드 오퍼스 5.6 나온 지 하루 만에 사람들이 벌써 이런 걸 만들고 있네요.. ㄷㄷ",
+        "구글 무료 AI 플러그인 20개 — 클로드 코드가 혼자 만든 앱에서 놓친 문제 9개를 찾았습니다"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/KFfk_6vsnPk/hqdefault.jpg",
-      "representative_video_id": "KFfk_6vsnPk",
-      "representative_title": "입만 뻥긋해도 컴퓨터가 알아서 움직인다 ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/OyrCwiY07Tg/hqdefault.jpg",
+      "representative_video_id": "OyrCwiY07Tg",
+      "representative_title": "클로드 오퍼스 5.6 나온 지 하루 만에 사람들이 벌써 이런 걸 만들고 있네요.. ㄷㄷ"
     },
     {
-      "label": "수익화",
-      "count": 1,
-      "avg_view_count": 6748,
-      "avg_engagement_rate": 0.034973325429756966,
-      "avg_like_count": 234,
-      "avg_comment_count": 2,
+      "label": "반도체",
+      "count": 2,
+      "avg_view_count": 4542,
+      "avg_engagement_rate": 0.04889250952661146,
+      "avg_like_count": 135,
+      "avg_comment_count": 12,
       "source_titles": [
-        "This 3D-Printed “Arm” Is Freakishly Strong"
+        "머스크, 젠슨황과 한 배 탔다..ㄷㄷ / 산타랠리 시작되나?",
+        "파운드리  2나노 시대, 옛날 방식 안먹힌다 | 파운드리 경쟁의 룰이 완전히 뒤바뀐 이유 | 패치의 칩문학 EP.07"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/SIB2b2K161o/hqdefault.jpg",
-      "representative_video_id": "SIB2b2K161o",
-      "representative_title": "This 3D-Printed “Arm” Is Freakishly Strong"
+      "thumbnail_url": "https://i.ytimg.com/vi/ojP9CAgQ5DE/hqdefault.jpg",
+      "representative_video_id": "ojP9CAgQ5DE",
+      "representative_title": "머스크, 젠슨황과 한 배 탔다..ㄷㄷ / 산타랠리 시작되나?"
     },
     {
-      "label": "GPT",
+      "label": "현대차",
       "count": 1,
-      "avg_view_count": 5124,
-      "avg_engagement_rate": 0.00975800156128025,
-      "avg_like_count": 36,
-      "avg_comment_count": 14,
+      "avg_view_count": 214594,
+      "avg_engagement_rate": 0.014217545690932644,
+      "avg_like_count": 2351,
+      "avg_comment_count": 700,
       "source_titles": [
-        "GPT 아스트라 6.3을 만나고 클로드와 이혼을 고려하고 있습니다"
+        "현대차, 테슬라 AI에 똑같이 물어봤습니다. 차이가 이 정도라고요? [글레오 VS 그록]"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/xIUdYLwX8ho/hqdefault.jpg",
-      "representative_video_id": "xIUdYLwX8ho",
-      "representative_title": "GPT 아스트라 6.3을 만나고 클로드와 이혼을 고려하고 있습니다"
+      "thumbnail_url": "https://i.ytimg.com/vi/aG3sg7Au8ZM/hqdefault.jpg",
+      "representative_video_id": "aG3sg7Au8ZM",
+      "representative_title": "현대차, 테슬라 AI에 똑같이 물어봤습니다. 차이가 이 정도라고요? [글레오 VS 그록]"
     },
     {
-      "label": "애플의",
+      "label": "언어",
       "count": 1,
-      "avg_view_count": 3736,
-      "avg_engagement_rate": 0.014721627408993576,
-      "avg_like_count": 48,
-      "avg_comment_count": 7,
+      "avg_view_count": 63038,
+      "avg_engagement_rate": 0.007931723722199309,
+      "avg_like_count": 474,
+      "avg_comment_count": 26,
       "source_titles": [
-        "애플의 AI 최적화, 애플의 AI 이제 시작이다"
+        "언어 없이 눈으로만 움직이는 로봇 AI"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/HUxboScnl-c/hqdefault.jpg",
-      "representative_video_id": "HUxboScnl-c",
-      "representative_title": "애플의 AI 최적화, 애플의 AI 이제 시작이다"
+      "thumbnail_url": "https://i.ytimg.com/vi/6rieSUW4C30/hqdefault.jpg",
+      "representative_video_id": "6rieSUW4C30",
+      "representative_title": "언어 없이 눈으로만 움직이는 로봇 AI"
+    },
+    {
+      "label": "영상",
+      "count": 1,
+      "avg_view_count": 40546,
+      "avg_engagement_rate": 0.009273417846396684,
+      "avg_like_count": 355,
+      "avg_comment_count": 21,
+      "source_titles": [
+        "영상 생성 1등 먹어버린 메타 근황"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_vz12bIp2cM/hqdefault.jpg",
+      "representative_video_id": "_vz12bIp2cM",
+      "representative_title": "영상 생성 1등 먹어버린 메타 근황"
+    },
+    {
+      "label": "클로드",
+      "count": 1,
+      "avg_view_count": 40469,
+      "avg_engagement_rate": 0.007240109713607947,
+      "avg_like_count": 228,
+      "avg_comment_count": 65,
+      "source_titles": [
+        "클로드 불매까지 터져버린 앤트로픽 근황"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5OuZGAs5Gm8/hqdefault.jpg",
+      "representative_video_id": "5OuZGAs5Gm8",
+      "representative_title": "클로드 불매까지 터져버린 앤트로픽 근황"
+    },
+    {
+      "label": "액션까지",
+      "count": 1,
+      "avg_view_count": 14799,
+      "avg_engagement_rate": 0.007027501858233664,
+      "avg_like_count": 101,
+      "avg_comment_count": 3,
+      "source_titles": [
+        "액션까지 미쳐버린 Kling 4.5 발표 ㄷㄷ"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mhNdDdc924s/hqdefault.jpg",
+      "representative_video_id": "mhNdDdc924s",
+      "representative_title": "액션까지 미쳐버린 Kling 4.5 발표 ㄷㄷ"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "Ck_0F6BGSP0",
-      "channel_name": "Jeff Su",
-      "title": "Claude Changed Completely: Here's What Matters (in 2027)",
-      "thumbnail_url": "https://i.ytimg.com/vi/Ck_0F6BGSP0/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=Ck_0F6BGSP0",
-      "published_at": "2026-12-22T13:00:32Z",
-      "view_count": 129807,
-      "like_count": 1230,
-      "comment_count": 144,
-      "engagement_rate": 0.010584945341930713,
-      "topic_cluster": "Claude",
-      "summary": "Claude 데스크탑 앱 내 Code 탭의 고급 기능 활용법과 Claude Chat 설정을 Claude Code 환경으로 이전하여 효율적인 워크플로우를 구축하는 방…",
-      "comment_signal": "Wait... I'm already doing this with Claude Cowork (having a root folder with my global preferen…",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "JZEhiOPv0Fs",
-      "channel_name": "Matt Wolfe",
-      "title": "I Asked Claude Opus 5.6 to Impress Me...",
-      "thumbnail_url": "https://i.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-      "published_at": "2026-12-22T06:20:38Z",
-      "view_count": 106258,
-      "like_count": 1589,
-      "comment_count": 154,
-      "engagement_rate": 0.016403470797492894,
-      "topic_cluster": "ChatGPT",
-      "summary": "앤트로픽이 새롭게 공개한 Claude Opus 5.6과 Sonnet 5.6 모델을 테스트하며 주요 기능과 성능을 분석하고 기존 모델 대비 개선점을 소개한다.",
-      "comment_signal": "Congrats on 1M 👍",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "cTzKB6oQMfw",
-      "channel_name": "AI 머니",
-      "title": "너무 강력해서 일반인은 못 쓰게 한 GPT-Ada, 성능 진짜 선 넘었네 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/cTzKB6oQMfw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=cTzKB6oQMfw",
-      "published_at": "2026-12-22T12:22:38Z",
-      "view_count": 40727,
-      "like_count": 182,
-      "comment_count": 50,
-      "engagement_rate": 0.005696466717411054,
-      "topic_cluster": "OpenAI",
-      "summary": "OpenAI의 최신 모델 GPT-Ada를 활용한 10가지 혁신적 결과물을 소개하며 게임 개발, 로봇 제어 등 고성능 AI가 보여주는 미래 기술의 가능성을 다룬다.",
-      "comment_signal": "앞으로 10년 후에 인간의 직업이 존재할까? 못하는게 뭐야?",
-      "hook_type": "솔직 검증"
-    },
-    {
-      "video_id": "GDo0LnMaAz4",
-      "channel_name": "tef",
-      "title": "Opus 5.6 vs GPT 6.3 Astra is Insane.",
-      "thumbnail_url": "https://i.ytimg.com/vi/GDo0LnMaAz4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=GDo0LnMaAz4",
-      "published_at": "2026-12-22T16:23:23Z",
-      "view_count": 33220,
-      "like_count": 865,
-      "comment_count": 176,
-      "engagement_rate": 0.031336544250451535,
-      "topic_cluster": "ChatGPT",
-      "summary": "Claude Opus 5.6과 ChatGPT 6.3 Astra를 동일한 조건에서 비교 실험하여 각 모델의 코딩 및 문제 해결 능력을 검증하고 최종 결과를 제시한다.",
-      "comment_signal": "bro it's obviously opus lol, you should make them make other games too cuz one is too little to…",
+      "video_id": "aG3sg7Au8ZM",
+      "channel_name": "테크몽 Techmong",
+      "title": "현대차, 테슬라 AI에 똑같이 물어봤습니다. 차이가 이 정도라고요? [글레오 VS 그록]",
+      "thumbnail_url": "https://i.ytimg.com/vi/aG3sg7Au8ZM/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=aG3sg7Au8ZM",
+      "published_at": "2026-12-23T11:00:16Z",
+      "view_count": 214594,
+      "like_count": 2351,
+      "comment_count": 700,
+      "engagement_rate": 0.014217545690932644,
+      "topic_cluster": "현대차",
+      "summary": "현대차의 Gleo와 테슬라의 Grok에 동일한 질문을 던져 답변 품질을 비교하고, 각 AI가 가진 기술적 차이와 한국 시장에서의 현주소를 분석한다.",
+      "comment_signal": "오늘 국토부인지 청와대 관계자 인터뷰 하던데.. 현기차의 발전을 위해 정의선이 오케이 할때까지 FSD 안된다고 인터뷰 했던데 ㄷㄷ",
       "hook_type": "비교"
     },
     {
-      "video_id": "MIA2rPT5OCU",
+      "video_id": "6rieSUW4C30",
       "channel_name": "조코딩 JoCoding",
-      "title": "상상도 못한 작업들을 다 해내는 아스트라 사례 모음 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/MIA2rPT5OCU/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=MIA2rPT5OCU",
-      "published_at": "2026-12-22T09:30:07Z",
-      "view_count": 31970,
-      "like_count": 384,
+      "title": "언어 없이 눈으로만 움직이는 로봇 AI",
+      "thumbnail_url": "https://i.ytimg.com/vi/6rieSUW4C30/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=6rieSUW4C30",
+      "published_at": "2026-12-23T08:00:27Z",
+      "view_count": 63038,
+      "like_count": 474,
+      "comment_count": 26,
+      "engagement_rate": 0.007931723722199309,
+      "topic_cluster": "언어",
+      "summary": "언어 없이 시각 정보만으로 로봇을 제어하는 최신 AI 모델인 JEPA의 기술적 특징과 월드 모델 관점에서의 잠재력을 분석한다.",
+      "comment_signal": "이게 도달됐다고?",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "Uv7TJYqWx9M",
+      "channel_name": "조코딩 JoCoding",
+      "title": "M4 Pro 맥을 통째로 주는 서비스 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/Uv7TJYqWx9M/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=Uv7TJYqWx9M",
+      "published_at": "2026-12-23T09:30:32Z",
+      "view_count": 55329,
+      "like_count": 327,
+      "comment_count": 26,
+      "engagement_rate": 0.006380017712230476,
+      "topic_cluster": "코딩",
+      "summary": "M4 Pro 맥을 제공하는 서비스와 연계하여 테슬라의 Grok AI를 활용한 바이브 코딩 및 최신 소프트웨어 환경의 변화를 다룬다.",
+      "comment_signal": "찾아보니 아직은 베타버전이고 M5 Pro VM을 받으신 분도 있다는거 같네요",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "_vz12bIp2cM",
+      "channel_name": "조코딩 JoCoding",
+      "title": "영상 생성 1등 먹어버린 메타 근황",
+      "thumbnail_url": "https://i.ytimg.com/vi/_vz12bIp2cM/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=_vz12bIp2cM",
+      "published_at": "2026-12-23T06:30:24Z",
+      "view_count": 40546,
+      "like_count": 355,
       "comment_count": 21,
-      "engagement_rate": 0.012668126368470442,
-      "topic_cluster": "OpenAI",
-      "summary": "OpenAI의 최신 AI 모델인 아스트라(Astra)를 활용한 다양한 실무 작업 사례들을 모아 보여주며 AI가 어떻게 복잡한 업무를 자동화하는지 설명한다.",
-      "comment_signal": "고도의 지능은 초능력에 가깝다ㄷㄷ",
+      "engagement_rate": 0.009273417846396684,
+      "topic_cluster": "영상",
+      "summary": "메타가 공개한 영상 생성 모델 MuseVideo의 최신 업데이트 현황과 생성 AI 기술의 시장 내 위치를 분석한다.",
+      "comment_signal": "에이 마지막영상은 촬영햇자나요 ㅋㅋ",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "5OuZGAs5Gm8",
+      "channel_name": "조코딩 JoCoding",
+      "title": "클로드 불매까지 터져버린 앤트로픽 근황",
+      "thumbnail_url": "https://i.ytimg.com/vi/5OuZGAs5Gm8/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=5OuZGAs5Gm8",
+      "published_at": "2026-12-23T05:00:19Z",
+      "view_count": 40469,
+      "like_count": 228,
+      "comment_count": 65,
+      "engagement_rate": 0.007240109713607947,
+      "topic_cluster": "클로드",
+      "summary": "앤트로픽의 클로드와 관련하여 최근 발생한 이슈와 사용자들의 불매 움직임 등 서비스 운영상의 근황을 점검한다.",
+      "comment_signal": "경계선 제미나이로 이동 하렵니다.",
       "hook_type": "문제 해결"
     }
   ]
