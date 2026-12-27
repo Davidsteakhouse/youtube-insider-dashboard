@@ -1,251 +1,264 @@
 {
-  "digest_date": "2026-12-26",
-  "generated_at": "2026-12-26T02:55:46+00:00",
-  "summary": "최근 24시간 영상 18개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 '요즘 가장 핫한 AI 안경 3종, 전부 써보고 내린 결론 [젠틀몬스터 vs 이븐리얼리티스 G2 vs 메모마인드 원]'는 조회수 160.5K, 참여율 0.8%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'ChatGPT' 주제가 2개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 47.4K회 · 지속률 31.3% / 경쟁사 평균 31.5K회 (격차 +51%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/26\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 112.4K뷰 · 참여율 0.5%\n   붙이는 AI 패치 등장 ㄷㄷ\n   ↳ 붙이는 형태의 웨어러블 AI 기기인 MOA를 소개하며 일상생활에서 활용 가능한 최신 AI 패치 기술의 현황을 다룹니다.\n   https://youtu.be/pjEtqrJjpZI\n\n2. AI 핵심 · [조코딩 JoCoding] 46.0K뷰 · 참여율 0.5%\n   여러분의 그래픽카드는 이제 온수기입니다\n   ↳ 고사양 그래픽카드인 RTX 4090의 엄청난 발열량을 활용해 AI 연산 환경을 비유적으로 분석하며 고성능 GPU의 에너지 소모와 발열 이슈를 다룹니다.\n   https://youtu.be/lukEvHmbDdw\n\n3. AI 핵심 · [조코딩 JoCoding] 37.7K뷰 · 참여율 0.8%\n   기어이 텔레파시를 만들어버린 뉴럴링크 근황\n   ↳ 뉴럴링크의 최신 기술 업데이트를 통해 뇌-컴퓨터 인터페이스(BCI)가 실제 인간의 텔레파시 소통을 어떻게 구현해내고 있는지 그 현재 기술력을 설명합니다.\n   https://youtu.be/kC5_ifm31R8\n\n4. AI 핵심 · [AI 머니] 23.2K뷰 · 참여율 0.9%\n   역대 최강 AI 대결, 클로드 오퍼스 5.6 vs 챗GPT 아스트라 6.3.. 결과가 의외네요 ㄷㄷ\n   ↳ 클로드 오퍼스 5.6과 챗GPT 아스트라 6.3을 활용해 영상 제작, 코드 생성 등 8가지 작업에서 성능을 비교하고, 각각의 장단점과 비용 효율성을 분석합니다.\n   https://youtu.be/hr-OwnnA3K0\n\n5. AI 핵심 · [성공지식백과] 14.8K뷰 · 참여율 0.8%\n   AI + 크리스마스로 7억 5천만원 미친매출.. 도대체 어떻게 했냐..ㄷㄷ\n   ↳ 해외 크리스마스 영화 사업이 짧은 기간 동안 거둔 매출 성공 사례를 분석하고, 클로드 오퍼스와 힉스필드 등 AI 도구를 조합해 자동화 영상 콘텐츠를 만드는 실무 과정을 다룹니다.\n   https://youtu.be/GUdN72dj9W0\n\n6. AI 핵심 · [조코딩 JoCoding] 13.6K뷰 · 참여율 0.3%\n   배드민턴 세계 챔피언을 박살내버린 로봇\n   ↳ AI 기반 로봇 공학 기술이 배드민턴 종목에 적용되어 실제 세계 챔피언과 대결을 펼친 사례를 통해 로봇의 정밀한 동작 제어와 학습 능력을 보여줍니다.\n   https://youtu.be/jet07-yV3r8\n\n7. AI 핵심 · [조코딩 JoCoding] 5.8K뷰 · 참여율 0.7%\n   라디오 한편 뚝딱이라는 제미나이의 신기능\n   ↳ 제미나이의 오디오 오버뷰 신기능을 사용하여 복잡한 텍스트를 순식간에 라디오나 팟캐스트 형태로 변환하는 실용적인 업무 자동화 방법을 다룹니다.\n   https://youtu.be/4YZTRDBdPBE\n\n8. AI 핵심 · [빌더 조쉬 Builder Josh] 2.0K뷰 · 참여율 1.3%\n   클로드 코드 와이파이 점검 — 부탁 한 줄에 4분 42초, 속도·신호·연결 기기 5대까지\n   ↳ 클로드 코드를 활용해 맥의 네트워크 환경을 점검하는 방법을 설명하며, 단 한 줄의 프롬프트로 네트워크 속도와 기기 연결 상태를 분석하고 최적화 방안을 도출하는 과정을 보여줍니다.\n   https://youtu.be/docuzclkdMU\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 1.4K뷰 · 참여율 0.6%\n   제미나이 무료 기능 10가지 — 무료 계정에서 휴가 달력 프로그램이 26초 만에\n   ↳ 제미나이 무료 계정에서 사용 가능한 10가지 핵심 기능을 소개하며, 별도 비용 없이 달력 프로그램 작성부터 업무 보조 기능까지 활용하는 구체적인 방법을 정리합니다.\n   https://youtu.be/ncmXh4RHArQ\n\n10. AI 핵심 · [AI Andy] 1.1K뷰 · 참여율 1.5%\n   Kling 4.5 vs Seedance 2.6 — Who Made the Better Cartoon?\n   ↳ Kling 4.5와 Seedance 2.6 모델에 동일한 프롬프트를 입력하여 애니메이션 생성 능력을 비교하고, 각 AI의 영상 묘사와 스타일 구현 차이를 실험합니다.\n   https://youtu.be/yK-WBfHo9mk\n\n📈 스마트대디 어제 실적\n조회수 49.2K (↑4% vs 7일 평균) | 구독 +128\n시청 지속률 34.1% | 평균 시청 2분 43초\n경쟁사 평균 31.5K회 대비 내 7일 평균 +51%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 18,
-  "total_recent_video_count": 25,
+  "digest_date": "2026-12-27",
+  "generated_at": "2026-12-27T02:28:09+00:00",
+  "summary": "최근 24시간 영상 22개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Kling'입니다. 특히 'AI 돌린 열로 샤워물을 데우는 그래픽카드 온수기'는 조회수 143.9K, 참여율 0.8%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Kling' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 46.3K회 · 지속률 32.8% / 경쟁사 평균 21.9K회 (격차 +111%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/27\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 63.0K뷰 · 참여율 0.6%\n   앤트로픽 CEO \"경쟁사 박살 낼 수 있지만 안 한다\"\n   ↳ 앤트로픽의 CEO 다리오 아모데이가 경쟁사들을 압도할 수 있는 기술적 잠재력을 가지고 있음에도 불구하고 이를 전략적으로 자제하고 있다는 입장을 전한다.\n   https://youtu.be/XvWQu_HLmVc\n\n2. AI 핵심 · [조코딩 JoCoding] 52.3K뷰 · 참여율 0.6%\n   이 영상을 본 당신이 상위 6%인 이유\n   ↳ AI 기술의 빠른 발전 속에서 단순히 도구를 사용하는 것을 넘어 얼리어답터로서 생태계를 이해하고 활용하는 그룹이 상위권에 도달할 수 있음을 강조한다.\n   https://youtu.be/UcocFEbykHA\n\n3. AI 핵심 · [조코딩 JoCoding] 31.6K뷰 · 참여율 1.2%\n   제대로 AI 쓰는 법을 배워야하는 이유\n   ↳ AI를 단순히 사용하는 수준을 넘어 실무와 비즈니스에 제대로 적용하는 기술을 익히는 것이 1인 창업과 미래 경쟁력 확보에 필수적임을 설명한다.\n   https://youtu.be/RB-3kWT9LsQ\n\n4. AI 핵심 · [알린 ALINN] 4.5K뷰 · 참여율 0.5%\n   [AI 뉴스] 너무 강력해서 일반인은 못 쓰게 막아버린 AI... (Claude Opus&Sonnet 5.6, Skydive, Quick…\n   ↳ OpenAI의 새 모델 GPT-Ada, 클로드 5.6 시리즈 등 최신 AI 모델의 출시와 한국 AI 비서 시장의 경쟁 현황을 다루며 관세청 해킹 사고 등 AI 기술과 관련된 보안 이슈를 짚어본다.\n   https://youtu.be/CW8YoZc-UIk\n\n5. AI 핵심 · [알린 ALINN] 2.7K뷰 · 참여율 0.7%\n   결국 괴물을 만들어버린 OpenAI ㄷㄷ\n   ↳ OpenAI가 끊임없이 혁신적인 모델을 내놓으며 AI 기술의 강력한 괴물을 만들어내고 있는 현재의 시장 상황과 그 영향력을 조명한다.\n   https://youtu.be/1hFxhe1potQ\n\n6. AI 핵심 · [AI Andy] 1.4K뷰 · 참여율 3.7%\n   Kling 4.5 vs Muse Video 2 — She Waved. He Planned Their Wedding.\n   ↳ Kling 4.5와 Muse Video 2 모델을 사용하여 1930년대 애니메이션 스타일의 동일한 프롬프트 영상을 생성하고, 캐릭터의 감정 묘사와 서사 흐름 구현 능력을 비교한다.\n   https://youtu.be/1nWRwjbwgQo\n\n7. AI 핵심 · [AI Andy] 1.3K뷰 · 참여율 2.4%\n   Kling 4.5 vs Muse Video 2 — We Need to Talk\n   ↳ Kling 4.5와 Muse Video 2를 활용해 남성의 뇌 속에서 벌어지는 코믹한 상황을 영상화하고, 두 모델이 '당황'이라는 감정을 얼마나 효과적으로 표현하는지 비교 분석한다.\n   https://youtu.be/vBW8-Ni9r0c\n\n8. AI 핵심 · [빌더 조쉬 Builder Josh] 1.3K뷰 · 참여율 1.1%\n   클로드 마케팅 플러그인 5개 — 광고 보고서에 숨긴 실수 7개를 7분 29초 만에 다 찾았습니다\n   ↳ 클로드 기반의 마케팅 플러그인 5가지를 활용하여 광고 보고서 CSV 내의 숨겨진 문제점들을 7분 만에 모두 찾아내는 효율적인 광고 감사 자동화 방법을 소개한다.\n   https://youtu.be/8u7Q-HNk0sc\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 1.2K뷰 · 참여율 3.5%\n   인스타그램 에이전트 스킬 13개 — 클로드 코드가 프로필 21점을 1분 33초 만에 74점으로\n   ↳ 클로드 코드를 통해 인스타그램 프로필 및 릴스 훅 등을 분석하고 점수를 개선해 주는 13가지 에이전트 스킬 활용법을 통해 계정 운영 효율화 방법을 제시한다.\n   https://youtu.be/A2UBSQxNzD4\n\n10. AI 핵심 · [AI Andy] 327뷰 · 참여율 1.5%\n   Kling 4.5 vs Muse Video 2 — Can This Knight Save the Princess?\n   ↳ Kling 4.5와 Muse Video 2를 이용해 기사가 용과 대치하는 판타지 코미디 장면을 생성하고, 두 모델의 물리적 액션과 코믹한 타이밍 연출력을 비교한다.\n   https://youtu.be/9ZL7WfgKkBc\n\n📈 스마트대디 어제 실적\n조회수 37.8K (↓18% vs 7일 평균) | 구독 +106\n시청 지속률 33.3% | 평균 시청 2분 39초\n경쟁사 평균 21.9K회 대비 내 7일 평균 +111%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 22,
+  "total_recent_video_count": 24,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 31495.0,
-  "average_engagement_rate": 0.014687847215770424,
-  "average_like_count": 260.0,
-  "average_comment_count": 42.0,
-  "best_video_id": "mdNiWtcBbNU",
-  "best_topic": "ChatGPT",
+  "average_view_count": 21896.0,
+  "average_engagement_rate": 0.024758390412501153,
+  "average_like_count": 210.0,
+  "average_comment_count": 34.0,
+  "best_video_id": "3GRNoX9yuNs",
+  "best_topic": "Kling",
   "summary_points": [
-    "가장 겹친 주제는 'ChatGPT'이며 2개 영상, 평균 조회수 13.4K, 평균 참여율 4.2%입니다.",
-    "최고 실적 영상은 '요즘 가장 핫한 AI 안경 3종, 전부 써보고 내린 결론 [젠틀몬스터 vs 이븐리얼리티스 G2 vs 메모마인드 원]'이며 비교 훅과 비교 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 3회, Notion 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Kling'이며 3개 영상, 평균 조회수 1.0K, 평균 참여율 2.5%입니다.",
+    "최고 실적 영상은 'AI 돌린 열로 샤워물을 데우는 그래픽카드 온수기'이며 문제 해결 훅과 뉴스 분석 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Notion 3회, Claude 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: ChatGPT",
-    "훅: 비교",
-    "포맷: 비교",
-    "기준 채널: 테크몽 Techmong"
+    "주제: Kling",
+    "훅: 문제 해결",
+    "포맷: 뉴스 분석",
+    "기준 채널: 월텍남 - 월스트리트 테크남"
   ],
   "title_suggestions": [
-    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
-    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
-    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
+    "Kling 직접 실험 — 이게 진짜 되나?",
+    "Kling vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+    "Kling 써봤더니... (기대 vs 현실 솔직 후기)"
   ],
   "recommendations": [
     {
-      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 뭐가 다를까?",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "hr-OwnnA3K0",
-      "source": "역대 최강 AI 대결, 클로드 오퍼스 5.6 vs 챗GPT 아스트라 6.3.. 결과가 의외네요 ㄷㄷ",
-      "my_channel_context": "내 7일 평균 47.4K회 · 지속률 31.3% / 경쟁사 대비 +51%"
+      "title": "Kling 직접 실험 — 이게 진짜 되나?",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
+      "thumbnail_copy": "Kling 뭐가 다를까?",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "1nWRwjbwgQo",
+      "source": "Kling 4.5 vs Muse Video 2 — She Waved. He Planned Their Wedding.",
+      "my_channel_context": "내 7일 평균 46.3K회 · 지속률 32.8% / 경쟁사 대비 +111%"
     },
     {
-      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
-      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "dIQdFODxKmo",
-      "source": "I asked ChatGPT how it would destroy young men",
-      "my_channel_context": "내 7일 평균 47.4K회 · 지속률 31.3% / 경쟁사 대비 +51%"
+      "title": "Kling vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
+      "thumbnail_copy": "Kling 뭐가 다를까?",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "vBW8-Ni9r0c",
+      "source": "Kling 4.5 vs Muse Video 2 — We Need to Talk",
+      "my_channel_context": "내 7일 평균 46.3K회 · 지속률 32.8% / 경쟁사 대비 +111%"
+    },
+    {
+      "title": "Kling 써봤더니... (기대 vs 현실 솔직 후기)",
+      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
+      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
+      "thumbnail_copy": "Kling 핵심 3가지",
+      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
+      "source_video_id": "9ZL7WfgKkBc",
+      "source": "Kling 4.5 vs Muse Video 2 — Can This Knight Save the Princess?",
+      "my_channel_context": "내 7일 평균 46.3K회 · 지속률 32.8% / 경쟁사 대비 +111%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "ChatGPT",
-      "count": 2,
-      "avg_view_count": 13368,
-      "avg_engagement_rate": 0.04206545261231122,
-      "avg_like_count": 221,
-      "avg_comment_count": 13,
+      "label": "Kling",
+      "count": 3,
+      "avg_view_count": 1005,
+      "avg_engagement_rate": 0.025380918944988107,
+      "avg_like_count": 28,
+      "avg_comment_count": 1,
       "source_titles": [
-        "역대 최강 AI 대결, 클로드 오퍼스 5.6 vs 챗GPT 아스트라 6.3.. 결과가 의외네요 ㄷㄷ",
-        "I asked ChatGPT how it would destroy young men"
+        "Kling 4.5 vs Muse Video 2 — She Waved. He Planned Their Wedding.",
+        "Kling 4.5 vs Muse Video 2 — We Need to Talk",
+        "Kling 4.5 vs Muse Video 2 — Can This Knight Save the Princess?"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/hr-OwnnA3K0/hqdefault.jpg",
-      "representative_video_id": "hr-OwnnA3K0",
-      "representative_title": "역대 최강 AI 대결, 클로드 오퍼스 5.6 vs 챗GPT 아스트라 6.3.. 결과가 의외네요 ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/1nWRwjbwgQo/hqdefault.jpg",
+      "representative_video_id": "1nWRwjbwgQo",
+      "representative_title": "Kling 4.5 vs Muse Video 2 — She Waved. He Planned Their Wedding."
     },
     {
       "label": "Claude",
       "count": 2,
-      "avg_view_count": 1111,
-      "avg_engagement_rate": 0.0066462167689161555,
-      "avg_like_count": 8,
-      "avg_comment_count": 4,
+      "avg_view_count": 26970,
+      "avg_engagement_rate": 0.011703623796216298,
+      "avg_like_count": 282,
+      "avg_comment_count": 50,
       "source_titles": [
-        "클로드 코드 와이파이 점검 — 부탁 한 줄에 4분 42초, 속도·신호·연결 기기 5대까지",
-        "클로드 코드 습관 10가지 — 만든 사람처럼 플랜 모드를 껐더니 요구 6개가 2분에"
+        "앤트로픽, 떼돈 버는 설계… 과학자 특허 안 뺏고도 평생 돈줄 쥐는 앤트로픽 | 엄청난 돈을 벌 계획을 몰래 심어 놨습니다 | Claude Conjectures",
+        "클로드 마케팅 플러그인 5개 — 광고 보고서에 숨긴 실수 7개를 7분 29초 만에 다 찾았습니다"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/docuzclkdMU/hqdefault.jpg",
-      "representative_video_id": "docuzclkdMU",
-      "representative_title": "클로드 코드 와이파이 점검 — 부탁 한 줄에 4분 42초, 속도·신호·연결 기기 5대까지"
+      "thumbnail_url": "https://i.ytimg.com/vi/TXIdYTBGCEc/hqdefault.jpg",
+      "representative_video_id": "TXIdYTBGCEc",
+      "representative_title": "앤트로픽, 떼돈 버는 설계… 과학자 특허 안 뺏고도 평생 돈줄 쥐는 앤트로픽 | 엄청난 돈을 벌 계획을 몰래 심어 놨습니다 | Claude Conjectures"
     },
     {
-      "label": "요즘",
-      "count": 1,
-      "avg_view_count": 160455,
-      "avg_engagement_rate": 0.008182979651615718,
-      "avg_like_count": 1099,
-      "avg_comment_count": 214,
+      "label": "ChatGPT",
+      "count": 2,
+      "avg_view_count": 5562,
+      "avg_engagement_rate": 0.04912608851207899,
+      "avg_like_count": 237,
+      "avg_comment_count": 14,
       "source_titles": [
-        "요즘 가장 핫한 AI 안경 3종, 전부 써보고 내린 결론 [젠틀몬스터 vs 이븐리얼리티스 G2 vs 메모마인드 원]"
+        "My kids' school grades",
+        "I was not expecting this at all 🥹"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/mdNiWtcBbNU/hqdefault.jpg",
-      "representative_video_id": "mdNiWtcBbNU",
-      "representative_title": "요즘 가장 핫한 AI 안경 3종, 전부 써보고 내린 결론 [젠틀몬스터 vs 이븐리얼리티스 G2 vs 메모마인드 원]"
+      "thumbnail_url": "https://i.ytimg.com/vi/n6Oqqfl7wTI/hqdefault.jpg",
+      "representative_video_id": "n6Oqqfl7wTI",
+      "representative_title": "My kids' school grades"
     },
     {
-      "label": "agents",
-      "count": 1,
-      "avg_view_count": 121346,
-      "avg_engagement_rate": 0.00819969343859707,
-      "avg_like_count": 829,
-      "avg_comment_count": 166,
+      "label": "OpenAI",
+      "count": 2,
+      "avg_view_count": 3596,
+      "avg_engagement_rate": 0.0061711790590998124,
+      "avg_like_count": 20,
+      "avg_comment_count": 1,
       "source_titles": [
-        "이건 진짜 신기하네요😱 눈앞에 글씨가 보이는 AI 안경, 인생 치트키 쓰는 느낌인데?"
+        "[AI 뉴스] 너무 강력해서 일반인은 못 쓰게 막아버린 AI... (Claude Opus&Sonnet 5.6, Skydive, Quick Write, 모두의 AI, 관세청 해킹)",
+        "결국 괴물을 만들어버린 OpenAI ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/7mo8JPEytj8/hqdefault.jpg",
-      "representative_video_id": "7mo8JPEytj8",
-      "representative_title": "이건 진짜 신기하네요😱 눈앞에 글씨가 보이는 AI 안경, 인생 치트키 쓰는 느낌인데?"
+      "thumbnail_url": "https://i.ytimg.com/vi/CW8YoZc-UIk/hqdefault.jpg",
+      "representative_video_id": "CW8YoZc-UIk",
+      "representative_title": "[AI 뉴스] 너무 강력해서 일반인은 못 쓰게 막아버린 AI... (Claude Opus&Sonnet 5.6, Skydive, Quick Write, 모두의 AI, 관세청 해킹)"
     },
     {
-      "label": "붙이는",
+      "label": "돌린",
       "count": 1,
-      "avg_view_count": 112371,
-      "avg_engagement_rate": 0.004609730268485641,
-      "avg_like_count": 462,
-      "avg_comment_count": 56,
+      "avg_view_count": 143872,
+      "avg_engagement_rate": 0.0076387344306049825,
+      "avg_like_count": 879,
+      "avg_comment_count": 220,
       "source_titles": [
-        "붙이는 AI 패치 등장 ㄷㄷ"
+        "AI 돌린 열로 샤워물을 데우는 그래픽카드 온수기"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/pjEtqrJjpZI/hqdefault.jpg",
-      "representative_video_id": "pjEtqrJjpZI",
-      "representative_title": "붙이는 AI 패치 등장 ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/3GRNoX9yuNs/hqdefault.jpg",
+      "representative_video_id": "3GRNoX9yuNs",
+      "representative_title": "AI 돌린 열로 샤워물을 데우는 그래픽카드 온수기"
     },
     {
-      "label": "여러분의",
+      "label": "이제",
       "count": 1,
-      "avg_view_count": 45976,
-      "avg_engagement_rate": 0.0054811205846528625,
-      "avg_like_count": 191,
-      "avg_comment_count": 61,
+      "avg_view_count": 88544,
+      "avg_engagement_rate": 0.007408745934224793,
+      "avg_like_count": 536,
+      "avg_comment_count": 120,
       "source_titles": [
-        "여러분의 그래픽카드는 이제 온수기입니다"
+        "\"이제 우리만 AI개발할게 \"..충격적인 현재 상황"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/lukEvHmbDdw/hqdefault.jpg",
-      "representative_video_id": "lukEvHmbDdw",
-      "representative_title": "여러분의 그래픽카드는 이제 온수기입니다"
+      "thumbnail_url": "https://i.ytimg.com/vi/PWSOeM6u5Hg/hqdefault.jpg",
+      "representative_video_id": "PWSOeM6u5Hg",
+      "representative_title": "\"이제 우리만 AI개발할게 \"..충격적인 현재 상황"
     },
     {
-      "label": "기어이",
+      "label": "앤트로픽",
       "count": 1,
-      "avg_view_count": 37660,
-      "avg_engagement_rate": 0.008311205523101434,
-      "avg_like_count": 261,
-      "avg_comment_count": 52,
+      "avg_view_count": 62976,
+      "avg_engagement_rate": 0.0058276168699186994,
+      "avg_like_count": 267,
+      "avg_comment_count": 100,
       "source_titles": [
-        "기어이 텔레파시를 만들어버린 뉴럴링크 근황"
+        "앤트로픽 CEO \"경쟁사 박살 낼 수 있지만 안 한다\""
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/kC5_ifm31R8/hqdefault.jpg",
-      "representative_video_id": "kC5_ifm31R8",
-      "representative_title": "기어이 텔레파시를 만들어버린 뉴럴링크 근황"
+      "thumbnail_url": "https://i.ytimg.com/vi/XvWQu_HLmVc/hqdefault.jpg",
+      "representative_video_id": "XvWQu_HLmVc",
+      "representative_title": "앤트로픽 CEO \"경쟁사 박살 낼 수 있지만 안 한다\""
     },
     {
-      "label": "자동화",
+      "label": "이",
       "count": 1,
-      "avg_view_count": 22940,
-      "avg_engagement_rate": 0.05762859633827376,
-      "avg_like_count": 1158,
-      "avg_comment_count": 164,
+      "avg_view_count": 52263,
+      "avg_engagement_rate": 0.00625681648585041,
+      "avg_like_count": 268,
+      "avg_comment_count": 59,
       "source_titles": [
-        "I built my AI bot off 3 books (it finds what to fix)"
+        "이 영상을 본 당신이 상위 6%인 이유"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/t2aNclK6a9Q/hqdefault.jpg",
-      "representative_video_id": "t2aNclK6a9Q",
-      "representative_title": "I built my AI bot off 3 books (it finds what to fix)"
+      "thumbnail_url": "https://i.ytimg.com/vi/UcocFEbykHA/hqdefault.jpg",
+      "representative_video_id": "UcocFEbykHA",
+      "representative_title": "이 영상을 본 당신이 상위 6%인 이유"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "mdNiWtcBbNU",
-      "channel_name": "테크몽 Techmong",
-      "title": "요즘 가장 핫한 AI 안경 3종, 전부 써보고 내린 결론 [젠틀몬스터 vs 이븐리얼리티스 G2 vs 메모마인드 원]",
-      "thumbnail_url": "https://i.ytimg.com/vi/mdNiWtcBbNU/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=mdNiWtcBbNU",
-      "published_at": "2026-12-25T11:04:41Z",
-      "view_count": 160455,
-      "like_count": 1099,
-      "comment_count": 214,
-      "engagement_rate": 0.008182979651615718,
-      "topic_cluster": "요즘",
-      "summary": "젠틀몬스터, 이븐리얼리티 G2, 메모마인드 원 등 최신 AI 안경 3종을 직접 착용해 비교하며 번역 정확도, 착용감, 디스플레이 기능을 바탕으로 최종 추천 제품을…",
-      "comment_signal": "가장 기다렸던 영상중 하나에요! 깔끔한 설명 감사합니다.😊",
-      "hook_type": "비교"
+      "video_id": "3GRNoX9yuNs",
+      "channel_name": "월텍남 - 월스트리트 테크남",
+      "title": "AI 돌린 열로 샤워물을 데우는 그래픽카드 온수기",
+      "thumbnail_url": "https://i.ytimg.com/vi/3GRNoX9yuNs/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=3GRNoX9yuNs",
+      "published_at": "2026-12-26T03:58:17Z",
+      "view_count": 143872,
+      "like_count": 879,
+      "comment_count": 220,
+      "engagement_rate": 0.0076387344306049825,
+      "topic_cluster": "돌린",
+      "summary": "데이터센터의 그래픽카드 열을 활용해 온수를 데우는 아이디어를 소개하며, 에너지 효율화 관점에서 AI 산업의 지속 가능성을 논한다.",
+      "comment_signal": "여보 어머니집에 그래픽카드 놓아 드려야겠어요. @@@@",
+      "hook_type": "문제 해결"
     },
     {
-      "video_id": "7mo8JPEytj8",
-      "channel_name": "주연 ZUYONI",
-      "title": "이건 진짜 신기하네요😱 눈앞에 글씨가 보이는 AI 안경, 인생 치트키 쓰는 느낌인데?",
-      "thumbnail_url": "https://i.ytimg.com/vi/7mo8JPEytj8/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=7mo8JPEytj8",
-      "published_at": "2026-12-25T12:13:22Z",
-      "view_count": 121346,
-      "like_count": 829,
-      "comment_count": 166,
-      "engagement_rate": 0.00819969343859707,
-      "topic_cluster": "agents",
+      "video_id": "PWSOeM6u5Hg",
+      "channel_name": "월텍남 - 월스트리트 테크남",
+      "title": "\"이제 우리만 AI개발할게 \"..충격적인 현재 상황",
+      "thumbnail_url": "https://i.ytimg.com/vi/PWSOeM6u5Hg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=PWSOeM6u5Hg",
+      "published_at": "2026-12-26T07:04:53Z",
+      "view_count": 88544,
+      "like_count": 536,
+      "comment_count": 120,
+      "engagement_rate": 0.007408745934224793,
+      "topic_cluster": "이제",
+      "summary": "최근 AI 개발 시장의 폐쇄적이고 독점적인 움직임과 그에 따른 기술 생태계의 변화된 충격적 상황을 분석한다.",
+      "comment_signal": "엔트로픽은 본인들 1위 유지하려고 지들 상장 끝난다음에 언플하고 공포심고 아주 비호감짓만 골라서함",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "XvWQu_HLmVc",
+      "channel_name": "조코딩 JoCoding",
+      "title": "앤트로픽 CEO \"경쟁사 박살 낼 수 있지만 안 한다\"",
+      "thumbnail_url": "https://i.ytimg.com/vi/XvWQu_HLmVc/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=XvWQu_HLmVc",
+      "published_at": "2026-12-26T06:00:38Z",
+      "view_count": 62976,
+      "like_count": 267,
+      "comment_count": 100,
+      "engagement_rate": 0.0058276168699186994,
+      "topic_cluster": "앤트로픽",
+      "summary": "앤트로픽의 CEO 다리오 아모데이가 경쟁사들을 압도할 수 있는 기술적 잠재력을 가지고 있음에도 불구하고 이를 전략적으로 자제하고 있다는 입장을 전한다.",
+      "comment_signal": "도둑질은 내가 먼저했으니 도둑질 기술은 내가 독점하겠다.",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "TXIdYTBGCEc",
+      "channel_name": "안될공학 - IT 테크 신기술",
+      "title": "앤트로픽, 떼돈 버는 설계… 과학자 특허 안 뺏고도 평생 돈줄 쥐는 앤트로픽 | 엄청난 돈을 벌 계획을 몰래 심어 놨습니다 | Claude Conjectures",
+      "thumbnail_url": "https://i.ytimg.com/vi/TXIdYTBGCEc/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=TXIdYTBGCEc",
+      "published_at": "2026-12-26T10:16:58Z",
+      "view_count": 52674,
+      "like_count": 557,
+      "comment_count": 93,
+      "engagement_rate": 0.012340053916543267,
+      "topic_cluster": "Claude",
       "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
-      "comment_signal": "주연님 얼굴이 얼마나 작은지 감도 안 와요. 전 매장에서 써봤을 때 안경이 작아서... 사지 않았는데... 크흠... ㅎㅎ 메리 크리스마스!🎄",
-      "hook_type": "솔직 검증"
+      "comment_signal": "요새 앤트로픽 하는 짓을 보면... AI 보다 쟤네들이 더 위험한것 같음.",
+      "hook_type": "수익"
     },
     {
-      "video_id": "pjEtqrJjpZI",
+      "video_id": "UcocFEbykHA",
       "channel_name": "조코딩 JoCoding",
-      "title": "붙이는 AI 패치 등장 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/pjEtqrJjpZI/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=pjEtqrJjpZI",
-      "published_at": "2026-12-25T08:00:10Z",
-      "view_count": 112371,
-      "like_count": 462,
-      "comment_count": 56,
-      "engagement_rate": 0.004609730268485641,
-      "topic_cluster": "붙이는",
-      "summary": "붙이는 형태의 웨어러블 AI 기기인 MOA를 소개하며 일상생활에서 활용 가능한 최신 AI 패치 기술의 현황을 다룹니다.",
-      "comment_signal": "이젠 마법이 되어가네",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "lukEvHmbDdw",
-      "channel_name": "조코딩 JoCoding",
-      "title": "여러분의 그래픽카드는 이제 온수기입니다",
-      "thumbnail_url": "https://i.ytimg.com/vi/lukEvHmbDdw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=lukEvHmbDdw",
-      "published_at": "2026-12-25T11:00:10Z",
-      "view_count": 45976,
-      "like_count": 191,
-      "comment_count": 61,
-      "engagement_rate": 0.0054811205846528625,
-      "topic_cluster": "여러분의",
-      "summary": "고사양 그래픽카드인 RTX 4090의 엄청난 발열량을 활용해 AI 연산 환경을 비유적으로 분석하며 고성능 GPU의 에너지 소모와 발열 이슈를 다룹니다.",
-      "comment_signal": "진지하게 목욕탕이랑 데이터센터 합작 ㄱㅊ은데",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "kC5_ifm31R8",
-      "channel_name": "조코딩 JoCoding",
-      "title": "기어이 텔레파시를 만들어버린 뉴럴링크 근황",
-      "thumbnail_url": "https://i.ytimg.com/vi/kC5_ifm31R8/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=kC5_ifm31R8",
-      "published_at": "2026-12-25T06:30:36Z",
-      "view_count": 37660,
-      "like_count": 261,
-      "comment_count": 52,
-      "engagement_rate": 0.008311205523101434,
-      "topic_cluster": "기어이",
-      "summary": "뉴럴링크의 최신 기술 업데이트를 통해 뇌-컴퓨터 인터페이스(BCI)가 실제 인간의 텔레파시 소통을 어떻게 구현해내고 있는지 그 현재 기술력을 설명합니다.",
-      "comment_signal": "2026 - 딸각 ㅋㅋㅋㅋㅋ 2027 - ... (딸각 ㅋㅋㅋㅋㅋ)",
+      "title": "이 영상을 본 당신이 상위 6%인 이유",
+      "thumbnail_url": "https://i.ytimg.com/vi/UcocFEbykHA/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=UcocFEbykHA",
+      "published_at": "2026-12-26T09:00:28Z",
+      "view_count": 52263,
+      "like_count": 268,
+      "comment_count": 59,
+      "engagement_rate": 0.00625681648585041,
+      "topic_cluster": "이",
+      "summary": "AI 기술의 빠른 발전 속에서 단순히 도구를 사용하는 것을 넘어 얼리어답터로서 생태계를 이해하고 활용하는 그룹이 상위권에 도달할 수 있음을 강조한다.",
+      "comment_signal": "6프로라고? ㄷㄷ 그럼 맥미니로 로컬모델 돌리는사람은 몇프로인거야....",
       "hook_type": "문제 해결"
     }
   ]
