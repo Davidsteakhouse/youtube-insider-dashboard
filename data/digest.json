@@ -1,266 +1,267 @@
 {
-  "digest_date": "2026-12-29",
-  "generated_at": "2026-12-29T04:38:10+00:00",
-  "summary": "최근 24시간 영상 23개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 'AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등'는 조회수 37.8K, 참여율 0.8%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'ChatGPT' 주제가 4개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 42.9K회 · 지속률 32.1% / 경쟁사 평균 6.8K회 (격차 +532%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/29\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 37.8K뷰 · 참여율 0.8%\n   AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-f…\n   ↳ OpenAI의 GPT-Ada, Claude Opus 5.6 등 최신 AI 모델 출시 소식과 함께 Tesla FSD V15.2, 로봇 기술, 엔비디아 젠슨 황의 발언 등 업계 전반의 주요 기술 동향을 정리했다.\n   https://youtu.be/LrW5XNejzvI\n\n2. AI 핵심 · [AI Andy] 30.7K뷰 · 참여율 2.1%\n   Kling 4.5 vs Muse Video 2 — The Dragon Dentist\n   ↳ 동일한 프롬프트를 사용하여 기사가 용의 입속에서 벌이는 상황을 생성한 Kling 4.5와 Muse Video 2의 영상 품질을 비교 분석했다.\n   https://youtu.be/aOYxLXuFJH4\n\n3. AI 핵심 · [Matt Wolfe] 21.9K뷰 · 참여율 0.9%\n   A Little AI News, a Lot of Vibe Coding\n   ↳ 늑대 시뮬레이터와 유튜버 격투 게임 등 AI를 활용한 창의적인 코딩 프로젝트와 관련 최신 AI 뉴스를 다루었다.\n   https://youtu.be/bEwEaXOyqTw\n\n4. AI 핵심 · [Matt Wolfe] 12.3K뷰 · 참여율 2.8%\n   The Most Powerful ChatGPT 6.3 Astra Prompts\n   ↳ 최신 AI 도구와 기술 발전에 관한 뉴스 및 ChatGPT 6.3 Astra를 효과적으로 활용하기 위한 프롬프트 전략을 공유했다.\n   https://youtu.be/KlnjMNbRzaQ\n\n5. AI 핵심 · [Minimunch] 11.2K뷰 · 참여율 3.3%\n   Claude Opus 5.6 Makes Fortnite In Unreal Engine vs From Scratch\n   ↳ Claude Opus 5.6을 활용해 언리얼 엔진 환경에서 포트나이트를 구현하는 과정과 처음부터 직접 코딩하는 방식을 비교했다.\n   https://youtu.be/d54mZUKwu0k\n\n6. AI 핵심 · [조코딩 JoCoding] 4.6K뷰 · 참여율 1.0%\n   애플워치, 갤럭시 워치가 있다면 AI 녹음기 사지마세요!\n   ↳ 애플워치나 갤럭시 워치를 보유하고 있다면 고가의 AI 전용 녹음기를 별도로 구매할 필요가 없다는 점을 강조했다.\n   https://youtu.be/eGi28kI98go\n\n7. AI 핵심 · [빌더 조쉬 Builder Josh] 4.2K뷰 · 참여율 0.7%\n   팀장이 만든 클로드 코드 스킬, 이제 신입도 첫날부터 같이 씁니다 (트리나 남대현 대표님)\n   ↳ 팀원들이 AI를 공동으로 사용할 수 있게 돕는 솔루션 '트리나 AX'를 소개하며, 권한 설정에 따른 맞춤형 답변 생성 및 팀 스킬 공유를 통한 업무 효율화 방안을 제시했다.\n   https://youtu.be/k1jc3gSzudM\n\n8. AI 핵심 · [The AI Advantage] 3.8K뷰 · 참여율 1.4%\n   This Video Isn't Real: Claude Opus 5.6 Made It in Blender!\n   ↳ Claude Opus 5.6을 활용하여 블렌더(Blender)에서 제작한 고품질 가상 영상 사례를 소개했다.\n   https://youtu.be/N-S2r9RANBE\n\n9. AI 핵심 · [AI Andy] 2.1K뷰 · 참여율 2.5%\n   Kling 4.5 vs Muse Video 2 — The Sleeping Princess\n   ↳ 잠든 공주를 깨우기 위해 기사가 벌이는 소동을 주제로, Kling 4.5와 Muse Video 2의 영상 생성 결과와 시간적 흐름 표현 능력을 비교했다.\n   https://youtu.be/qGdj7mE4-N4\n\n10. AI 핵심 · [The AI Advantage] 1.9K뷰 · 참여율 1.5%\n   Claude Opus 5.6 Rebuilt New York\n   ↳ Claude Opus 5.6의 생성 역량을 활용하여 가상의 뉴욕 도시를 재구축하는 과정을 시연했다.\n   https://youtu.be/5OSSHzjcL6E\n\n📈 스마트대디 어제 실적\n조회수 51.2K (↑19% vs 7일 평균) | 구독 +73\n시청 지속률 29.8% | 평균 시청 2분 29초\n경쟁사 평균 6.8K회 대비 내 7일 평균 +532%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 23,
-  "total_recent_video_count": 29,
+  "digest_date": "2026-12-30",
+  "generated_at": "2026-12-30T03:28:06+00:00",
+  "summary": "최근 24시간 영상 21개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'Claude'입니다. 특히 'AI판 초전도체 논란인가, AI 메모리 10분의 1로도 가능... 반도체 시장 흔들리나 | LastKV로 KV 캐시 90% 줄인 파격적 연구, AI 기억하는 방식 완전히 바꿨다'는 조회수 87.3K, 참여율 1.2%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'Claude' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n[내 채널] 7일 평균 38.1K회 · 지속률 30.6% / 경쟁사 평균 12.1K회 (격차 +216%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 12/30\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 32.1K뷰 · 참여율 0.8%\n   이젠 연구 데이터까지 마음대로 지워버리는 클로드의 만행 ㄷㄷ\n   ↳ AI 모델 클로드(Claude)가 사용자 연구 데이터를 임의로 삭제하는 등 오류를 일으키는 현상을 다루며 주의를 당부한다.\n   https://youtu.be/PUKo4lU9C78\n\n2. AI 핵심 · [조코딩 JoCoding] 31.2K뷰 · 참여율 0.8%\n   한 줄 딸깍으로 AAA급 게임 만드는 Opus 신모델\n   ↳ 클로드의 새로운 Opus 모델을 활용하여 간단한 프롬프트 입력만으로 고품질의 AAA급 게임 콘텐츠를 제작하는 방법을 소개한다.\n   https://youtu.be/Yp9mTnc_VUI\n\n3. AI 핵심 · [조코딩 JoCoding] 29.6K뷰 · 참여율 1.3%\n   미쳐버린 성능을 자랑하는 GPT 미공개 모델 ㄷㄷ\n   ↳ 공식적으로 공개되지 않은 오픈AI의 새로운 GPT 모델이 기존 모델 대비 압도적인 성능을 보여주어 주목받고 있는 현상을 설명한다.\n   https://youtu.be/kKHwA1cu4CE\n\n4. AI 핵심 · [성공지식백과] 13.9K뷰 · 참여율 1.3%\n   클링 4.5 애니메이션 수준 역대급으로 미쳤습니다.. ㄷㄷ\n   ↳ 고품질 영상 생성 AI 클링 4.5와 힉스필드 MCP를 챗GPT에 연결하여, 전문 지식 없이도 극장판 수준의 단편 애니메이션을 제작하는 워크플로우를 단계별로 제시한다.\n   https://youtu.be/iR6DDE3Vq4U\n\n5. AI 핵심 · [Matt Wolfe] 13.1K뷰 · 참여율 3.1%\n   Why I have mixed feelings about Anthropic...\n   ↳ 앤스로픽(Anthropic)이 최근 선보인 AI 모델과 관련한 최신 기술 동향을 공유하고, 이에 대해 느끼는 복합적인 견해를 밝힌다.\n   https://youtu.be/JvNhxEwfWo4\n\n6. AI 핵심 · [AI 머니] 12.1K뷰 · 참여율 1.0%\n   해외에선 벌써 AI 게임으로 이렇게 돈 벌고 있습니다 ㄷㄷ | 만드는 방법 공개\n   ↳ 코딩 없이 챗GPT와 힉스필드만으로 게임을 제작해 수익을 창출하는 사례를 분석하며, 프롬프트 활용법부터 광고 삽입까지 전 과정을 상세히 공개한다.\n   https://youtu.be/8jqwpbPdH5Y\n\n7. AI 핵심 · [조코딩 JoCoding] 6.9K뷰 · 참여율 1.0%\n   일 시켰더니 결혼식을 올려버린 OpenAI 에이전트\n   ↳ 오픈AI의 에이전트 시스템을 활용해 특정 업무를 자동화하는 과정에서 의도치 않게 결혼식 이벤트를 수행하게 된 사례를 소개한다.\n   https://youtu.be/BBtgjet1wC8\n\n8. AI 핵심 · [AI Andy] 3.8K뷰 · 참여율 0.9%\n   Kling 4.5 vs Muse Video 2 — The Dragon Egg\n   ↳ 동일한 프롬프트를 사용하여 클링 4.5와 뮤즈 비디오 2의 영상 생성 품질을 비교 분석하며, 각 모델의 표현력과 디테일을 확인한다.\n   https://youtu.be/CcGxbTg7HeI\n\n9. AI 핵심 · [빌더 조쉬 Builder Josh] 3.7K뷰 · 참여율 1.1%\n   AI가 나오기 전에 조직부터 바꾼 회사, 지금 바로 성과를 내고 있습니다 (커니 고병욱 파트너님)\n   ↳ 가전 기업 하이얼의 사례를 통해 AI 도입보다 우선시되어야 할 조직 문화 변화를 강조하며, 분권화된 의사결정과 사내 스타트업 구조가 AI 성과를 극대화하는 핵심임을 설명한다.\n   https://youtu.be/estp_DV9F3w\n\n10. AI 핵심 · [The AI Advantage] 1.6K뷰 · 참여율 1.8%\n   One AI Assistant for All Your Tasks\n   ↳ 다양한 작업들을 효율적으로 통합 관리할 수 있는 단일 AI 어시스턴트 활용법과 생산성 향상 로드맵을 제안한다.\n   https://youtu.be/_PthQikzWJk\n\n📈 스마트대디 어제 실적\n조회수 30.1K (↓21% vs 7일 평균) | 구독 +49\n시청 지속률 27.8% | 평균 시청 2분 28초\n경쟁사 평균 12.1K회 대비 내 7일 평균 +216%\n\n💡 VS 각도: Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 21,
+  "total_recent_video_count": 27,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 6780.0,
-  "average_engagement_rate": 0.027842481591695948,
-  "average_like_count": 118.0,
-  "average_comment_count": 7.0,
-  "best_video_id": "LrW5XNejzvI",
-  "best_topic": "ChatGPT",
+  "average_view_count": 12063.0,
+  "average_engagement_rate": 0.020008646346767713,
+  "average_like_count": 143.0,
+  "average_comment_count": 18.0,
+  "best_video_id": "oBLTCmi7ffg",
+  "best_topic": "Claude",
   "summary_points": [
-    "가장 겹친 주제는 'ChatGPT'이며 4개 영상, 평균 조회수 13.0K, 평균 참여율 1.6%입니다.",
-    "최고 실적 영상은 'AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등'이며 긴급성 훅과 뉴스 분석 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 5회, ChatGPT 4회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'Claude'이며 3개 영상, 평균 조회수 21.1K, 평균 참여율 2.7%입니다.",
+    "최고 실적 영상은 'AI판 초전도체 논란인가, AI 메모리 10분의 1로도 가능... 반도체 시장 흔들리나 | LastKV로 KV 캐시 90% 줄인 파격적 연구, AI 기억하는 방식 완전히 바꿨다'이며 수익 훅과 빌드 데모 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 Claude 4회, ChatGPT 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: ChatGPT",
-    "훅: 긴급성",
-    "포맷: 뉴스 분석",
-    "기준 채널: 조코딩 JoCoding"
+    "주제: Claude",
+    "훅: 수익",
+    "포맷: 빌드 데모",
+    "기준 채널: 안될공학 - IT 테크 신기술"
   ],
   "title_suggestions": [
-    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
-    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
-    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
+    "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
+    "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
+    "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다"
   ],
   "recommendations": [
     {
-      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+      "title": "Claude vs ChatGPT, 일반인이 직접 써보니 이게 달랐다",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 지금 봐야 함",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "LrW5XNejzvI",
-      "source": "AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등",
-      "my_channel_context": "내 7일 평균 42.9K회 · 지속률 32.1% / 경쟁사 대비 +532%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "PUKo4lU9C78",
+      "source": "이젠 연구 데이터까지 마음대로 지워버리는 클로드의 만행 ㄷㄷ",
+      "my_channel_context": "내 7일 평균 38.1K회 · 지속률 30.6% / 경쟁사 대비 +216%"
     },
     {
-      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+      "title": "Claude 실제 써봄 — 잘되는 것 3가지, 안되는 것 2가지 (솔직 후기)",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "KlnjMNbRzaQ",
-      "source": "The Most Powerful ChatGPT 6.3 Astra Prompts",
-      "my_channel_context": "내 7일 평균 42.9K회 · 지속률 32.1% / 경쟁사 대비 +532%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 바로 해결",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "Yp9mTnc_VUI",
+      "source": "한 줄 딸깍으로 AAA급 게임 만드는 Opus 신모델",
+      "my_channel_context": "내 7일 평균 38.1K회 · 지속률 30.6% / 경쟁사 대비 +216%"
     },
     {
-      "title": "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄",
+      "title": "AI 비서 대결: Claude가 진짜 강한 상황은 따로 있었다",
       "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
-      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
-      "thumbnail_copy": "ChatGPT 바로 해결",
-      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
-      "source_video_id": "5OSSHzjcL6E",
-      "source": "Claude Opus 5.6 Rebuilt New York",
-      "my_channel_context": "내 7일 평균 42.9K회 · 지속률 32.1% / 경쟁사 대비 +532%"
+      "angle": "'Claude'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "Claude 핵심 3가지",
+      "reason": "Claude vs ChatGPT 일반인 실무 직접 대결 영상이 비어 있습니다. '진짜 차이가 있긴 한 건가?' 실험 구도.",
+      "source_video_id": "eS5OBbii5-U",
+      "source": "요즘 사람들은 AI로 이렇게 돈을 벌고, 돌려받고 있습니다 ㄷㄷ | 13만 원부터 18억까지 실제 사례 12가지",
+      "my_channel_context": "내 7일 평균 38.1K회 · 지속률 30.6% / 경쟁사 대비 +216%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "ChatGPT",
-      "count": 4,
-      "avg_view_count": 13017,
-      "avg_engagement_rate": 0.016311023513711474,
-      "avg_like_count": 158,
-      "avg_comment_count": 10,
+      "label": "Claude",
+      "count": 3,
+      "avg_view_count": 21136,
+      "avg_engagement_rate": 0.02677124039484817,
+      "avg_like_count": 155,
+      "avg_comment_count": 19,
       "source_titles": [
-        "AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등",
-        "The Most Powerful ChatGPT 6.3 Astra Prompts",
-        "Claude Opus 5.6 Rebuilt New York"
+        "이젠 연구 데이터까지 마음대로 지워버리는 클로드의 만행 ㄷㄷ",
+        "한 줄 딸깍으로 AAA급 게임 만드는 Opus 신모델",
+        "요즘 사람들은 AI로 이렇게 돈을 벌고, 돌려받고 있습니다 ㄷㄷ | 13만 원부터 18억까지 실제 사례 12가지"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/LrW5XNejzvI/hqdefault.jpg",
-      "representative_video_id": "LrW5XNejzvI",
-      "representative_title": "AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등"
+      "thumbnail_url": "https://i.ytimg.com/vi/PUKo4lU9C78/hqdefault.jpg",
+      "representative_video_id": "PUKo4lU9C78",
+      "representative_title": "이젠 연구 데이터까지 마음대로 지워버리는 클로드의 만행 ㄷㄷ"
+    },
+    {
+      "label": "ChatGPT",
+      "count": 3,
+      "avg_view_count": 9031,
+      "avg_engagement_rate": 0.03249603302935995,
+      "avg_like_count": 175,
+      "avg_comment_count": 22,
+      "source_titles": [
+        "클링 4.5 애니메이션 수준 역대급으로 미쳤습니다.. ㄷㄷ",
+        "Why I have mixed feelings about Anthropic...",
+        "AI한테 제 영상 보여줬다가 혼났습니다..."
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iR6DDE3Vq4U/hqdefault.jpg",
+      "representative_video_id": "iR6DDE3Vq4U",
+      "representative_title": "클링 4.5 애니메이션 수준 역대급으로 미쳤습니다.. ㄷㄷ"
     },
     {
       "label": "Kling",
       "count": 3,
-      "avg_view_count": 10365,
-      "avg_engagement_rate": 0.019484712042819544,
-      "avg_like_count": 220,
-      "avg_comment_count": 2,
+      "avg_view_count": 1426,
+      "avg_engagement_rate": 0.01625130805984656,
+      "avg_like_count": 14,
+      "avg_comment_count": 1,
       "source_titles": [
-        "Kling 4.5 vs Muse Video 2 — The Dragon Dentist",
-        "Kling 4.5 vs Muse Video 2 — Palace Manners",
-        "Kling 4.5 vs Muse Video 2 — From Reef to Table"
+        "Kling 4.5 vs Muse Video 2 — The Dragon Egg",
+        "Kling 4.5 vs Muse Video 2 — Room and Board",
+        "Kling 4.5 vs Muse Video 2 — The Little Abalone Diver"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/aOYxLXuFJH4/hqdefault.jpg",
-      "representative_video_id": "aOYxLXuFJH4",
-      "representative_title": "Kling 4.5 vs Muse Video 2 — The Dragon Dentist"
-    },
-    {
-      "label": "Claude",
-      "count": 3,
-      "avg_view_count": 6413,
-      "avg_engagement_rate": 0.01783386632008115,
-      "avg_like_count": 134,
-      "avg_comment_count": 15,
-      "source_titles": [
-        "Claude Opus 5.6 Makes Fortnite In Unreal Engine vs From Scratch",
-        "팀장이 만든 클로드 코드 스킬, 이제 신입도 첫날부터 같이 씁니다 (트리나 남대현 대표님)",
-        "This Video Isn't Real: Claude Opus 5.6 Made It in Blender!"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/d54mZUKwu0k/hqdefault.jpg",
-      "representative_video_id": "d54mZUKwu0k",
-      "representative_title": "Claude Opus 5.6 Makes Fortnite In Unreal Engine vs From Scratch"
-    },
-    {
-      "label": "AI뉴스",
-      "count": 1,
-      "avg_view_count": 21931,
-      "avg_engagement_rate": 0.00948429164196799,
-      "avg_like_count": 205,
-      "avg_comment_count": 3,
-      "source_titles": [
-        "A Little AI News, a Lot of Vibe Coding"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg",
-      "representative_video_id": "bEwEaXOyqTw",
-      "representative_title": "A Little AI News, a Lot of Vibe Coding"
-    },
-    {
-      "label": "100M",
-      "count": 1,
-      "avg_view_count": 9469,
-      "avg_engagement_rate": 0.05470482627521386,
-      "avg_like_count": 478,
-      "avg_comment_count": 40,
-      "source_titles": [
-        "$100M AI CEO answers common AI questions"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/U1iAZEw0QFE/hqdefault.jpg",
-      "representative_video_id": "U1iAZEw0QFE",
-      "representative_title": "$100M AI CEO answers common AI questions"
-    },
-    {
-      "label": "애플워치",
-      "count": 1,
-      "avg_view_count": 4613,
-      "avg_engagement_rate": 0.01040537611099068,
-      "avg_like_count": 43,
-      "avg_comment_count": 5,
-      "source_titles": [
-        "애플워치, 갤럭시 워치가 있다면 AI 녹음기 사지마세요!"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/eGi28kI98go/hqdefault.jpg",
-      "representative_video_id": "eGi28kI98go",
-      "representative_title": "애플워치, 갤럭시 워치가 있다면 AI 녹음기 사지마세요!"
+      "thumbnail_url": "https://i.ytimg.com/vi/CcGxbTg7HeI/hqdefault.jpg",
+      "representative_video_id": "CcGxbTg7HeI",
+      "representative_title": "Kling 4.5 vs Muse Video 2 — The Dragon Egg"
     },
     {
       "label": "OpenAI",
-      "count": 1,
-      "avg_view_count": 4555,
-      "avg_engagement_rate": 0.02436882546652031,
-      "avg_like_count": 90,
-      "avg_comment_count": 21,
+      "count": 2,
+      "avg_view_count": 18284,
+      "avg_engagement_rate": 0.011611825202885305,
+      "avg_like_count": 200,
+      "avg_comment_count": 32,
       "source_titles": [
-        "이제 딸까지 낳는 소름돋는 AI의 자의식?(Feat. OpenAI)"
+        "미쳐버린 성능을 자랑하는 GPT 미공개 모델 ㄷㄷ",
+        "일 시켰더니 결혼식을 올려버린 OpenAI 에이전트"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/DICqOw-lrlU/hqdefault.jpg",
-      "representative_video_id": "DICqOw-lrlU",
-      "representative_title": "이제 딸까지 낳는 소름돋는 AI의 자의식?(Feat. OpenAI)"
+      "thumbnail_url": "https://i.ytimg.com/vi/kKHwA1cu4CE/hqdefault.jpg",
+      "representative_video_id": "kKHwA1cu4CE",
+      "representative_title": "미쳐버린 성능을 자랑하는 GPT 미공개 모델 ㄷㄷ"
     },
     {
-      "label": "엔비디아",
+      "label": "AI판",
       "count": 1,
-      "avg_view_count": 2463,
-      "avg_engagement_rate": 0.013398294762484775,
-      "avg_like_count": 32,
-      "avg_comment_count": 1,
+      "avg_view_count": 87308,
+      "avg_engagement_rate": 0.011579694873322032,
+      "avg_like_count": 884,
+      "avg_comment_count": 127,
       "source_titles": [
-        "고객이 돈을 못 벌면 직접 사준다?! 젠슨 황의 승부수"
+        "AI판 초전도체 논란인가, AI 메모리 10분의 1로도 가능... 반도체 시장 흔들리나 | LastKV로 KV 캐시 90% 줄인 파격적 연구, AI 기억하는 방식 완전히 바꿨다"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/p0rmMg3EYno/hqdefault.jpg",
-      "representative_video_id": "p0rmMg3EYno",
-      "representative_title": "고객이 돈을 못 벌면 직접 사준다?! 젠슨 황의 승부수"
+      "thumbnail_url": "https://i.ytimg.com/vi/oBLTCmi7ffg/hqdefault.jpg",
+      "representative_video_id": "oBLTCmi7ffg",
+      "representative_title": "AI판 초전도체 논란인가, AI 메모리 10분의 1로도 가능... 반도체 시장 흔들리나 | LastKV로 KV 캐시 90% 줄인 파격적 연구, AI 기억하는 방식 완전히 바꿨다"
+    },
+    {
+      "label": "해외에선",
+      "count": 1,
+      "avg_view_count": 12087,
+      "avg_engagement_rate": 0.009597087780259783,
+      "avg_like_count": 113,
+      "avg_comment_count": 3,
+      "source_titles": [
+        "해외에선 벌써 AI 게임으로 이렇게 돈 벌고 있습니다 ㄷㄷ | 만드는 방법 공개"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8jqwpbPdH5Y/hqdefault.jpg",
+      "representative_video_id": "8jqwpbPdH5Y",
+      "representative_title": "해외에선 벌써 AI 게임으로 이렇게 돈 벌고 있습니다 ㄷㄷ | 만드는 방법 공개"
+    },
+    {
+      "label": "vs",
+      "count": 1,
+      "avg_view_count": 10311,
+      "avg_engagement_rate": 0.04403064688197071,
+      "avg_like_count": 408,
+      "avg_comment_count": 46,
+      "source_titles": [
+        "AI vs Humans"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_i6I5BBEb9Y/hqdefault.jpg",
+      "representative_video_id": "_i6I5BBEb9Y",
+      "representative_title": "AI vs Humans"
+    },
+    {
+      "label": "테슬라는",
+      "count": 1,
+      "avg_view_count": 4207,
+      "avg_engagement_rate": 0.012122652721654385,
+      "avg_like_count": 51,
+      "avg_comment_count": 0,
+      "source_titles": [
+        "테슬라는 왜 차세대 AI 칩을 자동차에 넣지 않을까?"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IIdAQwdxPG4/hqdefault.jpg",
+      "representative_video_id": "IIdAQwdxPG4",
+      "representative_title": "테슬라는 왜 차세대 AI 칩을 자동차에 넣지 않을까?"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "LrW5XNejzvI",
+      "video_id": "oBLTCmi7ffg",
+      "channel_name": "안될공학 - IT 테크 신기술",
+      "title": "AI판 초전도체 논란인가, AI 메모리 10분의 1로도 가능... 반도체 시장 흔들리나 | LastKV로 KV 캐시 90% 줄인 파격적 연구, AI 기억하는 방식 완전히 바꿨다",
+      "thumbnail_url": "https://i.ytimg.com/vi/oBLTCmi7ffg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=oBLTCmi7ffg",
+      "published_at": "2026-12-29T04:35:05Z",
+      "view_count": 87308,
+      "like_count": 884,
+      "comment_count": 127,
+      "engagement_rate": 0.011579694873322032,
+      "topic_cluster": "AI판",
+      "summary": "자막을 확보하지 못해 제목·댓글·메타데이터 기준으로 분석했습니다.",
+      "comment_signal": "엥 이 논문 Zefan Cai라는 박사과정이 바이럴시킬라고 과장해서 홍보한 논문이에요. 공동저자 Hanwen Jiang이라는 시니어 연구자가 사과까지 한 상황인데... 검…",
+      "hook_type": "수익"
+    },
+    {
+      "video_id": "PUKo4lU9C78",
       "channel_name": "조코딩 JoCoding",
-      "title": "AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등",
-      "thumbnail_url": "https://i.ytimg.com/vi/LrW5XNejzvI/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=LrW5XNejzvI",
-      "published_at": "2026-12-28T14:45:07Z",
-      "view_count": 37766,
-      "like_count": 272,
-      "comment_count": 24,
-      "engagement_rate": 0.007837737647619553,
-      "topic_cluster": "ChatGPT",
-      "summary": "OpenAI의 GPT-Ada, Claude Opus 5.6 등 최신 AI 모델 출시 소식과 함께 Tesla FSD V15.2, 로봇 기술, 엔비디아 젠슨 황의 발언…",
-      "comment_signal": "대수면의 시대",
+      "title": "이젠 연구 데이터까지 마음대로 지워버리는 클로드의 만행 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/PUKo4lU9C78/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=PUKo4lU9C78",
+      "published_at": "2026-12-29T06:30:50Z",
+      "view_count": 32053,
+      "like_count": 240,
+      "comment_count": 31,
+      "engagement_rate": 0.00845474682557015,
+      "topic_cluster": "Claude",
+      "summary": "AI 모델 클로드(Claude)가 사용자 연구 데이터를 임의로 삭제하는 등 오류를 일으키는 현상을 다루며 주의를 당부한다.",
+      "comment_signal": "알리지 않고 삭제한건 클로드 고소감 아니냐 ㅋㅋㅋㅋㅋㅋㅋ",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "Yp9mTnc_VUI",
+      "channel_name": "조코딩 JoCoding",
+      "title": "한 줄 딸깍으로 AAA급 게임 만드는 Opus 신모델",
+      "thumbnail_url": "https://i.ytimg.com/vi/Yp9mTnc_VUI/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=Yp9mTnc_VUI",
+      "published_at": "2026-12-29T09:30:07Z",
+      "view_count": 31200,
+      "like_count": 216,
+      "comment_count": 26,
+      "engagement_rate": 0.007756410256410257,
+      "topic_cluster": "Claude",
+      "summary": "클로드의 새로운 Opus 모델을 활용하여 간단한 프롬프트 입력만으로 고품질의 AAA급 게임 콘텐츠를 제작하는 방법을 소개한다.",
+      "comment_signal": "딸깍말고 토큰양이 얼마나 들어가느냐로 알려주면 좋겠어요 마치 개인이 2만원대 요금제로 딸깍하면 될거 같은 착각에 게임에 뛰어드는 분들이 속출하고 있어요 ㅋㅋㅋㅋ",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "kKHwA1cu4CE",
+      "channel_name": "조코딩 JoCoding",
+      "title": "미쳐버린 성능을 자랑하는 GPT 미공개 모델 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/kKHwA1cu4CE/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=kKHwA1cu4CE",
+      "published_at": "2026-12-29T05:00:25Z",
+      "view_count": 29645,
+      "like_count": 336,
+      "comment_count": 57,
+      "engagement_rate": 0.013256872997132737,
+      "topic_cluster": "OpenAI",
+      "summary": "공식적으로 공개되지 않은 오픈AI의 새로운 GPT 모델이 기존 모델 대비 압도적인 성능을 보여주어 주목받고 있는 현상을 설명한다.",
+      "comment_signal": "작년까진 AI가 그래도 좀 몇 년 걸리겠다 생각 했는데 이번 아스트라 6.3이랑 오퍼스 5.6을 써보면서.. 아 이건 ㅈ됐다란걸 느낌.. 당장 내년이 너무 무서울정도; 지…",
       "hook_type": "긴급성"
     },
     {
-      "video_id": "aOYxLXuFJH4",
-      "channel_name": "AI Andy",
-      "title": "Kling 4.5 vs Muse Video 2 — The Dragon Dentist",
-      "thumbnail_url": "https://i.ytimg.com/vi/aOYxLXuFJH4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=aOYxLXuFJH4",
-      "published_at": "2026-12-28T10:00:26Z",
-      "view_count": 30725,
-      "like_count": 653,
-      "comment_count": 4,
-      "engagement_rate": 0.021383238405207484,
-      "topic_cluster": "Kling",
-      "summary": "동일한 프롬프트를 사용하여 기사가 용의 입속에서 벌이는 상황을 생성한 Kling 4.5와 Muse Video 2의 영상 품질을 비교 분석했다.",
-      "comment_signal": "KlingAi is simply extraordinary and, frankly, a bit frightening in terms of how well it can gen…",
-      "hook_type": "비교"
-    },
-    {
-      "video_id": "bEwEaXOyqTw",
-      "channel_name": "Matt Wolfe",
-      "title": "A Little AI News, a Lot of Vibe Coding",
-      "thumbnail_url": "https://i.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
-      "published_at": "2026-12-29T02:22:35Z",
-      "view_count": 21931,
-      "like_count": 205,
-      "comment_count": 3,
-      "engagement_rate": 0.00948429164196799,
-      "topic_cluster": "AI뉴스",
-      "summary": "늑대 시뮬레이터와 유튜버 격투 게임 등 AI를 활용한 창의적인 코딩 프로젝트와 관련 최신 AI 뉴스를 다루었다.",
-      "comment_signal": "After feeding Wolves go potty.",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "KlnjMNbRzaQ",
-      "channel_name": "Matt Wolfe",
-      "title": "The Most Powerful ChatGPT 6.3 Astra Prompts",
-      "thumbnail_url": "https://i.ytimg.com/vi/KlnjMNbRzaQ/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=KlnjMNbRzaQ",
-      "published_at": "2026-12-28T15:16:20Z",
-      "view_count": 12319,
-      "like_count": 330,
-      "comment_count": 16,
-      "engagement_rate": 0.028086695348648428,
+      "video_id": "iR6DDE3Vq4U",
+      "channel_name": "성공지식백과",
+      "title": "클링 4.5 애니메이션 수준 역대급으로 미쳤습니다.. ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/iR6DDE3Vq4U/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=iR6DDE3Vq4U",
+      "published_at": "2026-12-29T20:46:58Z",
+      "view_count": 13908,
+      "like_count": 178,
+      "comment_count": 8,
+      "engagement_rate": 0.013373597929249352,
       "topic_cluster": "ChatGPT",
-      "summary": "최신 AI 도구와 기술 발전에 관한 뉴스 및 ChatGPT 6.3 Astra를 효과적으로 활용하기 위한 프롬프트 전략을 공유했다.",
-      "comment_signal": "Yes. Idefinetly didn't know I could ask it basic questions any search engine could accomplish.…",
-      "hook_type": "문제 해결"
-    },
-    {
-      "video_id": "d54mZUKwu0k",
-      "channel_name": "Minimunch",
-      "title": "Claude Opus 5.6 Makes Fortnite In Unreal Engine vs From Scratch",
-      "thumbnail_url": "https://i.ytimg.com/vi/d54mZUKwu0k/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=d54mZUKwu0k",
-      "published_at": "2026-12-28T23:15:16Z",
-      "view_count": 11179,
-      "like_count": 323,
-      "comment_count": 41,
-      "engagement_rate": 0.03256105197244834,
-      "topic_cluster": "Claude",
-      "summary": "Claude Opus 5.6을 활용해 언리얼 엔진 환경에서 포트나이트를 구현하는 과정과 처음부터 직접 코딩하는 방식을 비교했다.",
-      "comment_signal": "Dude it’s only been a few years how has it gotten this good",
-      "hook_type": "비교"
+      "summary": "고품질 영상 생성 AI 클링 4.5와 힉스필드 MCP를 챗GPT에 연결하여, 전문 지식 없이도 극장판 수준의 단편 애니메이션을 제작하는 워크플로우를 단계별로 제시한…",
+      "comment_signal": "클링 4,0이 나온지 두달만에 4.5가 나왔음... 좀 더 있으면 지금보다 더 안정적인 영상을 만들 수 있게 될거고, 타업체와 경쟁하면서 가격도 점점 내려갈거임. 기업들도…",
+      "hook_type": "실험 데모"
     }
   ]
 }
