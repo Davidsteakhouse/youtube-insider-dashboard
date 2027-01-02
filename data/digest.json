@@ -1,265 +1,261 @@
 {
-  "digest_date": "2027-01-01",
-  "generated_at": "2027-01-01T03:45:15+00:00",
-  "summary": "최근 24시간 영상 18개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'OpenAI'입니다. 특히 'AI 디바이스를 직접 만들 수 있다??'는 조회수 111.3K, 참여율 1.0%로 가장 강하게 반응했습니다.",
-  "creator_takeaway": "'OpenAI' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. 일반인 관점 직접 실험 or VS 비교 각도로 차별화할 영역이 있습니다.\n[내 채널] 7일 평균 30.2K회 · 지속률 28.8% / 경쟁사 평균 22.6K회 (격차 +34%)",
-  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 01/01\n\n📊 총 10개 | AI 핵심 10 · 인접 AI 0 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 111.3K뷰 · 참여율 1.0%\n   AI 디바이스를 직접 만들 수 있다??\n   ↳ ESP32 보드와 음성 AI 기술을 활용하여 나만의 인공지능 기반 디바이스를 직접 제작하는 과정을 소개합니다.\n   https://youtu.be/0G4jQlSH5kk\n\n2. AI 핵심 · [조코딩 JoCoding] 72.2K뷰 · 참여율 0.5%\n   2027년엔 노트북에서 페이블 5 돌린다?\n   ↳ 로컬 AI 기술의 비약적인 발전으로 2027년에는 일반 노트북에서도 복잡한 게임을 원활하게 구동할 수 있는 환경이 올 것이라는 전망을 다룹니다.\n   https://youtu.be/yf4g0BcQ3xg\n\n3. AI 핵심 · [조코딩 JoCoding] 60.1K뷰 · 참여율 1.4%\n   구글이 공개한 사기급 연구용 스킬 ㄷㄷ\n   ↳ 구글이 공개한 고성능 AI 연구용 스킬을 분석하고, 이것이 향후 AI 기술 발전에 미칠 잠재적 영향력을 논의합니다.\n   https://youtu.be/wGcSoQtF7Zw\n\n4. AI 핵심 · [조코딩 JoCoding] 47.2K뷰 · 참여율 1.3%\n   모션그래픽까지 잡아먹은 에이전트 스킬 등장 ㄷㄷ\n   ↳ 모션그래픽 분야까지 확장된 AI 에이전트의 기술적 진보를 살펴보고, 관련 도구들이 어떻게 작업 효율을 혁신하는지 설명합니다.\n   https://youtu.be/gp4WH-esUx8\n\n5. AI 핵심 · [알린 ALINN] 20.9K뷰 · 참여율 1.4%\n   2027년 꼭 알아야 할 AI 트렌드 8가지\n   ↳ 2027년 기술 산업 전반에 큰 변화를 가져올 8가지 핵심 AI 트렌드를 선정하여 미래 기술 환경의 방향성을 제시합니다.\n   https://youtu.be/XqoTvctT8W4\n\n6. AI 핵심 · [조코딩 JoCoding] 15.9K뷰 · 참여율 0.6%\n   Figure, 로봇 400대 학습장 'The Loop' 공개\n   ↳ Figure사가 공개한 휴머노이드 로봇 학습 전용 공간인 'The Loop'을 소개하며, 로봇의 학습 능력과 실용성 확보를 위한 노력을 다룹니다.\n   https://youtu.be/-D_CRGn6VJc\n\n7. AI 핵심 · [성공지식백과] 14.7K뷰 · 참여율 0.9%\n   현존 AI 죄다 박살내는 그록 5.. 코딩 성능 실화냐.. ㄷㄷ\n   ↳ 새로 공개된 그록 5(Grok 5)의 코딩 성능과 추론 능력을 벤치마크 결과로 분석하며, 기존 모델 대비 우수한 점과 실제 적용 사례를 살펴봅니다.\n   https://youtu.be/-pgFF6UMVAw\n\n8. AI 핵심 · [The AI Advantage] 12.2K뷰 · 참여율 2.0%\n   How to Build and Install Your First iPhone App with Chat GPT\n   ↳ ChatGPT의 코덱스 기능을 활용하여 아이폰 앱을 설계하고, Xcode를 통해 실제 기기에 설치하는 단계별 방법을 안내합니다.\n   https://youtu.be/u1Bvd5oRlEw\n\n9. AI 핵심 · [Matt Wolfe] 9.7K뷰 · 참여율 1.9%\n   My Biggest 2027 AI Prediction\n   ↳ 2027년을 대비하여 인공지능 분야에서 반드시 주목해야 할 기술 뉴스 및 다가올 시장 변화에 대한 예측을 정리합니다.\n   https://youtu.be/rv4Y7M4uGGs\n\n10. AI 핵심 · [AI 머니] 7.4K뷰 · 참여율 0.4%\n   요즘 사람들은 챗GPT 아스트라 6.3한테 이런 것까지 시킵니다 ㄷㄷ | 해외에서 난리 난 실제 사례 16가지\n   ↳ 챗GPT 아스트라 6.3을 활용한 가계도 분석, 법령 검색, 앱 개발 등 해외에서 화제가 된 16가지 실무 활용 사례를 소개합니다.\n   https://youtu.be/TjwTGUvJuM8\n\n📈 스마트대디 어제 실적\n조회수 20.4K (↓33% vs 7일 평균) | 구독 +30\n시청 지속률 28.7% | 평균 시청 2분 33초\n경쟁사 평균 22.6K회 대비 내 7일 평균 +34%\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
-  "video_count": 18,
-  "total_recent_video_count": 26,
+  "digest_date": "2027-01-02",
+  "generated_at": "2027-01-02T03:19:26+00:00",
+  "summary": "최근 24시간 영상 10개를 기준으로 보면, 오늘 가장 먼저 볼 축은 'ChatGPT'입니다. 특히 'AI 디자인 잘 뽑는 진짜 비밀'는 조회수 106.6K, 참여율 2.0%로 가장 강하게 반응했습니다.",
+  "creator_takeaway": "'ChatGPT' 주제가 3개 영상으로 가장 많이 다뤄졌습니다. ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n[내 채널] 7일 평균 27.5K회 · 지속률 29.3% / 경쟁사 평균 37.1K회 (격차 -26%)",
+  "telegram_preview": "📡 스마트대디 AI 유튜버 모니터링 | 01/02\n\n📊 총 10개 | AI 핵심 8 · 인접 AI 2 · 일반 테크 보충 0\n🎯 AI 핵심 → AI 인접 → 남은 자리만 일반 테크\n\n🔥 AI 우선 콘텐츠 TOP 10 · 같은 우선순위 안에서 조회수순\n1. AI 핵심 · [조코딩 JoCoding] 106.6K뷰 · 참여율 2.0%\n   AI 디자인 잘 뽑는 진짜 비밀\n   ↳ AI를 활용한 효율적인 UI 디자인 작업 방법과 창업에 필요한 바이브 코딩 기술을 다룹니다.\n   https://youtu.be/EH2h9-f1GX8\n\n2. AI 핵심 · [Matt Wolfe] 73.7K뷰 · 참여율 2.8%\n   AI News: Anthropic Really Messed This Up\n   ↳ 앤스로픽의 클로드 데스크톱 앱에서 발견된 은밀한 기기 확인 기능과 그로 인해 발생한 프라이버시 및 환불 논란 등 최근 AI 업계의 주요 이슈를 분석합니다.\n   https://youtu.be/djqWBt0TY1A\n\n3. AI 핵심 · [조코딩 JoCoding] 49.4K뷰 · 참여율 0.9%\n   5090으로 영혼까지 끌어모아 큰 모델 돌리는 신박한 방법 등장\n   ↳ RTX 5090 그래픽카드를 활용하여 로컬 환경에서 대규모 언어 모델을 효율적으로 구동하는 새로운 방법을 소개합니다.\n   https://youtu.be/g1qrf1k7dH0\n\n4. AI 핵심 · [조코딩 JoCoding] 40.5K뷰 · 참여율 0.7%\n   표정까지 사람이 돼버린 유비테크 로봇 ㄷㄷ\n   ↳ 유비테크에서 개발한 휴머노이드 로봇이 인간과 유사한 자연스러운 표정을 구현하는 기술적 진보를 보여줍니다.\n   https://youtu.be/xlxPVNs17dI\n\n5. AI 핵심 · [조코딩 JoCoding] 14.0K뷰 · 참여율 0.6%\n   탁구까지 사람처럼 쳐버리는 로봇 ㄷㄷ\n   ↳ 인간과 대등한 수준으로 탁구를 치는 휴머노이드 로봇의 놀라운 제어 성능과 운동 능력을 살펴봅니다.\n   https://youtu.be/Pre3PqdLExY\n\n6. AI 핵심 · [AI 머니] 6.7K뷰 · 참여율 0.5%\n   피클 쓰시는 분들, 1월부터는 이렇게 쓰셔야 합니다 | 쿠팡·네이버·KTX 되는 곳, 안 되는 곳 총정리\n   ↳ 2027년 1월 기준 피클 서비스의 쿠팡, 네이버 등 주요 플랫폼 연결 차단에 따른 대안 방법과 예매 일정 등 실질적인 해결책을 정리합니다.\n   https://youtu.be/42ReF3UKJpM\n\n7. AI 핵심 · [Matt Wolfe] 5.6K뷰 · 참여율 3.2%\n   I Used Photoshop With NO HANDS\n   ↳ 오픈AI의 스카이다이브 기능을 활용해 사용자가 음성 명령만으로 마우스 조작 없이 포토샵을 제어하여 썸네일을 제작하는 실험을 진행합니다.\n   https://youtu.be/gkcx22Z7lqs\n\n8. AI 핵심 · [AI Andy] 1.2K뷰 · 참여율 0.9%\n   Kling 4.5 vs Muse Video 2 — Duck! 🥷 Zombie vs Ninja\n   ↳ 클링 4.5와 뮤즈 비디오 2 모델을 동일한 좀비와 닌자 추격 장면 프롬프트로 생성하여 영상 화질과 움직임 완성도를 비교합니다.\n   https://youtu.be/HW8P636r9y0\n\n9. AI 인접 · [Dan Martell] 44.6K뷰 · 참여율 4.7%\n   2027 AI Predictions from a $100M CEO\n   ↳ 1억 달러 규모 기업 CEO가 예측하는 2027년 AI 시장의 변화와 기술적 전망을 공유합니다.\n   https://youtu.be/sAKAdxyLWFs\n\n10. AI 인접 · [안될공학 - IT 테크 신기술] 29.2K뷰 · 참여율 0.8%\n   생각보다는 아쉽지만... 삼성x구글x퀄컴의 스냅드래곤, 그리고 젠틀몬스터의 디자인 | 쟁쟁한 기업들이 모여 만든 41g짜리 AI 안경을 직…\n   ↳ 삼성, 구글, 퀄컴 기술이 집약된 AI 안경을 직접 사용해 본 후, 시각 인식의 한계와 디스플레이 부재의 아쉬움 등 빅테크 전략에 대한 비판적 의견을 제시합니다.\n   https://youtu.be/OF_uVS_HWvQ\n\n📈 스마트대디 어제 실적\n조회수 39.8K (↑45% vs 7일 평균) | 구독 +45\n시청 지속률 31.8% | 평균 시청 2분 59초\n경쟁사 평균 37.1K회 대비 내 7일 평균 -26%\n\n💡 VS 각도: ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.\n\n🔗 https://davidsteakhouse.github.io/youtube-insider-dashboard/",
+  "video_count": 10,
+  "total_recent_video_count": 12,
   "focus_scope": "ai_priority_then_tech_fill",
-  "average_view_count": 22558.0,
-  "average_engagement_rate": 0.01973639003550015,
-  "average_like_count": 261.0,
-  "average_comment_count": 18.0,
-  "best_video_id": "0G4jQlSH5kk",
-  "best_topic": "OpenAI",
+  "average_view_count": 37136.0,
+  "average_engagement_rate": 0.0170255104556069,
+  "average_like_count": 678.0,
+  "average_comment_count": 74.0,
+  "best_video_id": "EH2h9-f1GX8",
+  "best_topic": "ChatGPT",
   "summary_points": [
-    "가장 겹친 주제는 'OpenAI'이며 3개 영상, 평균 조회수 41.7K, 평균 참여율 0.8%입니다.",
-    "최고 실적 영상은 'AI 디바이스를 직접 만들 수 있다??'이며 실험 훅과 빌드 데모 포맷 조합이 강했습니다.",
-    "반복 노출된 툴은 Claude 3회, ChatGPT 3회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
+    "가장 겹친 주제는 'ChatGPT'이며 3개 영상, 평균 조회수 31.1K, 평균 참여율 2.2%입니다.",
+    "최고 실적 영상은 'AI 디자인 잘 뽑는 진짜 비밀'이며 솔직 검증 훅과 빌드 데모 포맷 조합이 강했습니다.",
+    "반복 노출된 툴은 ChatGPT 3회, Claude 1회 순이어서, 크리에이터 관점에서는 같은 툴을 다른 사용 장면으로 분화해 다루는 편이 좋습니다."
   ],
   "action_chips": [
-    "주제: OpenAI",
-    "훅: 실험",
+    "주제: ChatGPT",
+    "훅: 솔직 검증",
     "포맷: 빌드 데모",
     "기준 채널: 조코딩 JoCoding"
   ],
   "title_suggestions": [
-    "OpenAI 직접 실험 — 이게 진짜 되나?",
-    "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
-    "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)"
+    "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+    "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+    "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄"
   ],
   "recommendations": [
     {
-      "title": "OpenAI 직접 실험 — 이게 진짜 되나?",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
-      "thumbnail_copy": "OpenAI 핵심 3가지",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "0G4jQlSH5kk",
-      "source": "AI 디바이스를 직접 만들 수 있다??",
-      "my_channel_context": "내 7일 평균 30.2K회 · 지속률 28.8% / 경쟁사 대비 +34%"
+      "title": "ChatGPT vs Claude vs Gemini, 일반인 업무 실전 대결 결과",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "djqWBt0TY1A",
+      "source": "AI News: Anthropic Really Messed This Up",
+      "my_channel_context": "내 7일 평균 27.5K회 · 지속률 29.3% / 경쟁사 대비 -26%"
     },
     {
-      "title": "OpenAI vs 다른 AI, 일반인 관점으로 직접 비교해봤다",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "큰 주제 하나를 대표 제목으로 세우고, 나머지 포인트는 보조 정보처럼 정리하는 압축형 포장이 좋습니다.",
-      "thumbnail_copy": "OpenAI 핵심 3가지",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "TjwTGUvJuM8",
-      "source": "요즘 사람들은 챗GPT 아스트라 6.3한테 이런 것까지 시킵니다 ㄷㄷ | 해외에서 난리 난 실제 사례 16가지",
-      "my_channel_context": "내 7일 평균 30.2K회 · 지속률 28.8% / 경쟁사 대비 +34%"
+      "title": "GPT 최신 버전 직접 실험 — 이전이랑 진짜 달라?",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "Pre3PqdLExY",
+      "source": "탁구까지 사람처럼 쳐버리는 로봇 ㄷㄷ",
+      "my_channel_context": "내 7일 평균 27.5K회 · 지속률 29.3% / 경쟁사 대비 -26%"
     },
     {
-      "title": "OpenAI 써봤더니... (기대 vs 현실 솔직 후기)",
-      "hook": "지금 봐야 하는 이유를 먼저 박고, 세부 설명은 뒤로 미루는 압축형 훅",
-      "angle": "제목 첫 문장에서 문제를 못 박고, 본문 초반에 바로 해결 결과를 보여주는 식으로 압축하는 편이 유리합니다.",
-      "thumbnail_copy": "OpenAI 바로 해결",
-      "reason": "기능 소개를 넘어 실제 작업 흐름에서 어디에 꽂을지, 어떤 사람이 가장 먼저 써봐야 하는지까지 좁힌 콘텐츠 영역이 비어 있습니다.",
-      "source_video_id": "9xBkRUVDyGw",
-      "source": "AI 때문에 좌절한다고 바뀌는 건 하나도 없습니다",
-      "my_channel_context": "내 7일 평균 30.2K회 · 지속률 28.8% / 경쟁사 대비 +34%"
+      "title": "GPT 써봤더니... 기대랑 다른 점 솔직하게 다 말해봄",
+      "hook": "기능 발표보다 '내 일에서 뭐가 바로 바뀌는지'를 질문형으로 던지는 훅",
+      "angle": "'ChatGPT'를 제목 첫머리에 두고, 큰 트렌드 설명보다 지금 당장 써볼 수 있는 실무 장면 1개와 후속 변화 2개만 묶어 압축하는 포장이 좋습니다.",
+      "thumbnail_copy": "ChatGPT 바로 해결",
+      "reason": "ChatGPT vs 경쟁 AI 일반인 업무 실전 대결 영상이 비어 있습니다. 스펙 비교 말고 실제 써보니 뭐가 달랐는지.",
+      "source_video_id": "gkcx22Z7lqs",
+      "source": "I Used Photoshop With NO HANDS",
+      "my_channel_context": "내 7일 평균 27.5K회 · 지속률 29.3% / 경쟁사 대비 -26%"
     }
   ],
   "topic_clusters": [
     {
-      "label": "OpenAI",
-      "count": 3,
-      "avg_view_count": 41689,
-      "avg_engagement_rate": 0.008362605786904608,
-      "avg_like_count": 372,
-      "avg_comment_count": 21,
-      "source_titles": [
-        "AI 디바이스를 직접 만들 수 있다??",
-        "요즘 사람들은 챗GPT 아스트라 6.3한테 이런 것까지 시킵니다 ㄷㄷ | 해외에서 난리 난 실제 사례 16가지",
-        "AI 때문에 좌절한다고 바뀌는 건 하나도 없습니다"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/0G4jQlSH5kk/hqdefault.jpg",
-      "representative_video_id": "0G4jQlSH5kk",
-      "representative_title": "AI 디바이스를 직접 만들 수 있다??"
-    },
-    {
       "label": "ChatGPT",
       "count": 3,
-      "avg_view_count": 9568,
-      "avg_engagement_rate": 0.03480606141348743,
-      "avg_like_count": 327,
-      "avg_comment_count": 42,
+      "avg_view_count": 31081,
+      "avg_engagement_rate": 0.021894131524492325,
+      "avg_like_count": 692,
+      "avg_comment_count": 84,
       "source_titles": [
-        "How to Build and Install Your First iPhone App with Chat GPT",
-        "What to use each AI Tool for",
-        "작년처럼 쓰다간 뒤쳐집니다... 2027년 꼭 알아야 할 AI 트렌드 총정리"
+        "AI News: Anthropic Really Messed This Up",
+        "탁구까지 사람처럼 쳐버리는 로봇 ㄷㄷ",
+        "I Used Photoshop With NO HANDS"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/u1Bvd5oRlEw/hqdefault.jpg",
-      "representative_video_id": "u1Bvd5oRlEw",
-      "representative_title": "How to Build and Install Your First iPhone App with Chat GPT"
+      "thumbnail_url": "https://i.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg",
+      "representative_video_id": "djqWBt0TY1A",
+      "representative_title": "AI News: Anthropic Really Messed This Up"
     },
     {
-      "label": "Gemini",
-      "count": 2,
-      "avg_view_count": 66148,
-      "avg_engagement_rate": 0.009512349963988968,
-      "avg_like_count": 578,
-      "avg_comment_count": 23,
-      "source_titles": [
-        "2027년엔 노트북에서 페이블 5 돌린다?",
-        "구글이 공개한 사기급 연구용 스킬 ㄷㄷ"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/yf4g0BcQ3xg/hqdefault.jpg",
-      "representative_video_id": "yf4g0BcQ3xg",
-      "representative_title": "2027년엔 노트북에서 페이블 5 돌린다?"
-    },
-    {
-      "label": "Claude",
-      "count": 2,
-      "avg_view_count": 23813,
-      "avg_engagement_rate": 0.022386663330655934,
-      "avg_like_count": 310,
-      "avg_comment_count": 7,
-      "source_titles": [
-        "모션그래픽까지 잡아먹은 에이전트 스킬 등장 ㄷㄷ",
-        "사람들이 벌써 클로드로 이런 물건까지 만들고 있습니다 ㄷㄷ | 3D 빌드 실제 사례 15가지"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/gp4WH-esUx8/hqdefault.jpg",
-      "representative_video_id": "gp4WH-esUx8",
-      "representative_title": "모션그래픽까지 잡아먹은 에이전트 스킬 등장 ㄷㄷ"
-    },
-    {
-      "label": "인공지능",
+      "label": "디자인",
       "count": 1,
-      "avg_view_count": 20856,
-      "avg_engagement_rate": 0.014240506329113924,
-      "avg_like_count": 295,
-      "avg_comment_count": 2,
+      "avg_view_count": 106561,
+      "avg_engagement_rate": 0.019603795009431216,
+      "avg_like_count": 2061,
+      "avg_comment_count": 28,
       "source_titles": [
-        "2027년 꼭 알아야 할 AI 트렌드 8가지"
+        "AI 디자인 잘 뽑는 진짜 비밀"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/XqoTvctT8W4/hqdefault.jpg",
-      "representative_video_id": "XqoTvctT8W4",
-      "representative_title": "2027년 꼭 알아야 할 AI 트렌드 8가지"
+      "thumbnail_url": "https://i.ytimg.com/vi/EH2h9-f1GX8/hqdefault.jpg",
+      "representative_video_id": "EH2h9-f1GX8",
+      "representative_title": "AI 디자인 잘 뽑는 진짜 비밀"
     },
     {
-      "label": "Figure",
+      "label": "5090으로",
       "count": 1,
-      "avg_view_count": 15917,
-      "avg_engagement_rate": 0.006156939121693786,
-      "avg_like_count": 91,
-      "avg_comment_count": 7,
+      "avg_view_count": 49383,
+      "avg_engagement_rate": 0.008930198651357754,
+      "avg_like_count": 403,
+      "avg_comment_count": 38,
       "source_titles": [
-        "Figure, 로봇 400대 학습장 'The Loop' 공개"
+        "5090으로 영혼까지 끌어모아 큰 모델 돌리는 신박한 방법 등장"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/-D_CRGn6VJc/hqdefault.jpg",
-      "representative_video_id": "-D_CRGn6VJc",
-      "representative_title": "Figure, 로봇 400대 학습장 'The Loop' 공개"
+      "thumbnail_url": "https://i.ytimg.com/vi/g1qrf1k7dH0/hqdefault.jpg",
+      "representative_video_id": "g1qrf1k7dH0",
+      "representative_title": "5090으로 영혼까지 끌어모아 큰 모델 돌리는 신박한 방법 등장"
     },
     {
-      "label": "코딩",
+      "label": "미래예측",
       "count": 1,
-      "avg_view_count": 14668,
-      "avg_engagement_rate": 0.00920370875374966,
-      "avg_like_count": 111,
-      "avg_comment_count": 24,
+      "avg_view_count": 44599,
+      "avg_engagement_rate": 0.046996569429807844,
+      "avg_like_count": 1776,
+      "avg_comment_count": 320,
       "source_titles": [
-        "현존 AI 죄다 박살내는 그록 5.. 코딩 성능 실화냐.. ㄷㄷ"
+        "2027 AI Predictions from a $100M CEO"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/-pgFF6UMVAw/hqdefault.jpg",
-      "representative_video_id": "-pgFF6UMVAw",
-      "representative_title": "현존 AI 죄다 박살내는 그록 5.. 코딩 성능 실화냐.. ㄷㄷ"
+      "thumbnail_url": "https://i.ytimg.com/vi/sAKAdxyLWFs/hqdefault.jpg",
+      "representative_video_id": "sAKAdxyLWFs",
+      "representative_title": "2027 AI Predictions from a $100M CEO"
     },
     {
-      "label": "monetization",
+      "label": "표정까지",
       "count": 1,
-      "avg_view_count": 9732,
-      "avg_engagement_rate": 0.0188039457459926,
-      "avg_like_count": 170,
-      "avg_comment_count": 13,
+      "avg_view_count": 40450,
+      "avg_engagement_rate": 0.006897404202719407,
+      "avg_like_count": 205,
+      "avg_comment_count": 74,
       "source_titles": [
-        "My Biggest 2027 AI Prediction"
+        "표정까지 사람이 돼버린 유비테크 로봇 ㄷㄷ"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/rv4Y7M4uGGs/hqdefault.jpg",
-      "representative_video_id": "rv4Y7M4uGGs",
-      "representative_title": "My Biggest 2027 AI Prediction"
+      "thumbnail_url": "https://i.ytimg.com/vi/xlxPVNs17dI/hqdefault.jpg",
+      "representative_video_id": "xlxPVNs17dI",
+      "representative_title": "표정까지 사람이 돼버린 유비테크 로봇 ㄷㄷ"
+    },
+    {
+      "label": "AI안경",
+      "count": 1,
+      "avg_view_count": 29201,
+      "avg_engagement_rate": 0.008047669600356152,
+      "avg_like_count": 213,
+      "avg_comment_count": 22,
+      "source_titles": [
+        "생각보다는 아쉽지만... 삼성x구글x퀄컴의 스냅드래곤, 그리고 젠틀몬스터의 디자인 | 쟁쟁한 기업들이 모여 만든 41g짜리 AI 안경을 직접 써봤습니다"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OF_uVS_HWvQ/hqdefault.jpg",
+      "representative_video_id": "OF_uVS_HWvQ",
+      "representative_title": "생각보다는 아쉽지만... 삼성x구글x퀄컴의 스냅드래곤, 그리고 젠틀몬스터의 디자인 | 쟁쟁한 기업들이 모여 만든 41g짜리 AI 안경을 직접 써봤습니다"
+    },
+    {
+      "label": "agents",
+      "count": 1,
+      "avg_view_count": 6688,
+      "avg_engagement_rate": 0.005233253588516747,
+      "avg_like_count": 34,
+      "avg_comment_count": 1,
+      "source_titles": [
+        "피클 쓰시는 분들, 1월부터는 이렇게 쓰셔야 합니다 | 쿠팡·네이버·KTX 되는 곳, 안 되는 곳 총정리"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/42ReF3UKJpM/hqdefault.jpg",
+      "representative_video_id": "42ReF3UKJpM",
+      "representative_title": "피클 쓰시는 분들, 1월부터는 이렇게 쓰셔야 합니다 | 쿠팡·네이버·KTX 되는 곳, 안 되는 곳 총정리"
+    },
+    {
+      "label": "Kling",
+      "count": 1,
+      "avg_view_count": 1241,
+      "avg_engagement_rate": 0.008863819500402902,
+      "avg_like_count": 10,
+      "avg_comment_count": 1,
+      "source_titles": [
+        "Kling 4.5 vs Muse Video 2 — Duck! 🥷 Zombie vs Ninja"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HW8P636r9y0/hqdefault.jpg",
+      "representative_video_id": "HW8P636r9y0",
+      "representative_title": "Kling 4.5 vs Muse Video 2 — Duck! 🥷 Zombie vs Ninja"
     }
   ],
   "video_highlights": [
     {
-      "video_id": "0G4jQlSH5kk",
+      "video_id": "EH2h9-f1GX8",
       "channel_name": "조코딩 JoCoding",
-      "title": "AI 디바이스를 직접 만들 수 있다??",
-      "thumbnail_url": "https://i.ytimg.com/vi/0G4jQlSH5kk/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=0G4jQlSH5kk",
-      "published_at": "2026-12-31T05:00:18Z",
-      "view_count": 111254,
-      "like_count": 1029,
-      "comment_count": 47,
-      "engagement_rate": 0.009671562370791163,
-      "topic_cluster": "OpenAI",
-      "summary": "ESP32 보드와 음성 AI 기술을 활용하여 나만의 인공지능 기반 디바이스를 직접 제작하는 과정을 소개합니다.",
-      "comment_signal": "오 마침 피지컬ai에 소통로봇 만들고 있었는데 감사합니다 적용해볼게요",
-      "hook_type": "실험"
+      "title": "AI 디자인 잘 뽑는 진짜 비밀",
+      "thumbnail_url": "https://i.ytimg.com/vi/EH2h9-f1GX8/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=EH2h9-f1GX8",
+      "published_at": "2027-01-01T06:30:38Z",
+      "view_count": 106561,
+      "like_count": 2061,
+      "comment_count": 28,
+      "engagement_rate": 0.019603795009431216,
+      "topic_cluster": "디자인",
+      "summary": "AI를 활용한 효율적인 UI 디자인 작업 방법과 창업에 필요한 바이브 코딩 기술을 다룹니다.",
+      "comment_signal": "현업이었던 사람으로 말씀드립니다.. 진짜 저거 참고해서 합니다. 일종에 바이블이죠 ㅋㅋ이젠 머 99.999% ai가 그래픽 디자인도 ui디자인도 더 잘하겠네요 ㅋㅋ 기획도…",
+      "hook_type": "솔직 검증"
     },
     {
-      "video_id": "yf4g0BcQ3xg",
+      "video_id": "djqWBt0TY1A",
+      "channel_name": "Matt Wolfe",
+      "title": "AI News: Anthropic Really Messed This Up",
+      "thumbnail_url": "https://i.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+      "published_at": "2027-01-01T16:00:25Z",
+      "view_count": 73674,
+      "like_count": 1863,
+      "comment_count": 208,
+      "engagement_rate": 0.02811032385916334,
+      "topic_cluster": "ChatGPT",
+      "summary": "앤스로픽의 클로드 데스크톱 앱에서 발견된 은밀한 기기 확인 기능과 그로 인해 발생한 프라이버시 및 환불 논란 등 최근 AI 업계의 주요 이슈를 분석합니다.",
+      "comment_signal": "People shocked that these companies are not on our side",
+      "hook_type": "문제 해결"
+    },
+    {
+      "video_id": "g1qrf1k7dH0",
       "channel_name": "조코딩 JoCoding",
-      "title": "2027년엔 노트북에서 페이블 5 돌린다?",
-      "thumbnail_url": "https://i.ytimg.com/vi/yf4g0BcQ3xg/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=yf4g0BcQ3xg",
-      "published_at": "2026-12-31T09:30:09Z",
-      "view_count": 72232,
-      "like_count": 308,
+      "title": "5090으로 영혼까지 끌어모아 큰 모델 돌리는 신박한 방법 등장",
+      "thumbnail_url": "https://i.ytimg.com/vi/g1qrf1k7dH0/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=g1qrf1k7dH0",
+      "published_at": "2027-01-01T05:00:18Z",
+      "view_count": 49383,
+      "like_count": 403,
       "comment_count": 38,
-      "engagement_rate": 0.004790120722117621,
-      "topic_cluster": "Gemini",
-      "summary": "로컬 AI 기술의 비약적인 발전으로 2027년에는 일반 노트북에서도 복잡한 게임을 원활하게 구동할 수 있는 환경이 올 것이라는 전망을 다룹니다.",
-      "comment_signal": "gemini 덕분에 곧 속도 오를듯 ㅋㅋㅋㅋ",
+      "engagement_rate": 0.008930198651357754,
+      "topic_cluster": "5090으로",
+      "summary": "RTX 5090 그래픽카드를 활용하여 로컬 환경에서 대규모 언어 모델을 효율적으로 구동하는 새로운 방법을 소개합니다.",
+      "comment_signal": "4000 시리즈는 Basalt-ada 추천합니당~",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "wGcSoQtF7Zw",
-      "channel_name": "조코딩 JoCoding",
-      "title": "구글이 공개한 사기급 연구용 스킬 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/wGcSoQtF7Zw/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=wGcSoQtF7Zw",
-      "published_at": "2026-12-31T08:00:38Z",
-      "view_count": 60065,
-      "like_count": 847,
-      "comment_count": 8,
-      "engagement_rate": 0.014234579205860317,
-      "topic_cluster": "Gemini",
-      "summary": "구글이 공개한 고성능 AI 연구용 스킬을 분석하고, 이것이 향후 AI 기술 발전에 미칠 잠재적 영향력을 논의합니다.",
-      "comment_signal": "공식 스킬? 마지막에 나오는게 그건가요?",
-      "hook_type": "긴급성"
-    },
-    {
-      "video_id": "gp4WH-esUx8",
-      "channel_name": "조코딩 JoCoding",
-      "title": "모션그래픽까지 잡아먹은 에이전트 스킬 등장 ㄷㄷ",
-      "thumbnail_url": "https://i.ytimg.com/vi/gp4WH-esUx8/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=gp4WH-esUx8",
-      "published_at": "2026-12-31T11:00:30Z",
-      "view_count": 47152,
-      "like_count": 606,
-      "comment_count": 13,
-      "engagement_rate": 0.013127757041058704,
-      "topic_cluster": "Claude",
-      "summary": "모션그래픽 분야까지 확장된 AI 에이전트의 기술적 진보를 살펴보고, 관련 도구들이 어떻게 작업 효율을 혁신하는지 설명합니다.",
-      "comment_signal": "하네스가 먹힐 수 있다는 말이 어떤 뜻인가용?",
+      "video_id": "sAKAdxyLWFs",
+      "channel_name": "Dan Martell",
+      "title": "2027 AI Predictions from a $100M CEO",
+      "thumbnail_url": "https://i.ytimg.com/vi/sAKAdxyLWFs/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=sAKAdxyLWFs",
+      "published_at": "2027-01-01T15:04:37Z",
+      "view_count": 44599,
+      "like_count": 1776,
+      "comment_count": 320,
+      "engagement_rate": 0.046996569429807844,
+      "topic_cluster": "미래예측",
+      "summary": "1억 달러 규모 기업 CEO가 예측하는 2027년 AI 시장의 변화와 기술적 전망을 공유합니다.",
+      "comment_signal": "This dude reminds me of my managers",
       "hook_type": "문제 해결"
     },
     {
-      "video_id": "XqoTvctT8W4",
-      "channel_name": "알린 ALINN",
-      "title": "2027년 꼭 알아야 할 AI 트렌드 8가지",
-      "thumbnail_url": "https://i.ytimg.com/vi/XqoTvctT8W4/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=XqoTvctT8W4",
-      "published_at": "2026-12-31T15:01:35Z",
-      "view_count": 20856,
-      "like_count": 295,
-      "comment_count": 2,
-      "engagement_rate": 0.014240506329113924,
-      "topic_cluster": "인공지능",
-      "summary": "2027년 기술 산업 전반에 큰 변화를 가져올 8가지 핵심 AI 트렌드를 선정하여 미래 기술 환경의 방향성을 제시합니다.",
-      "comment_signal": "감사합니다",
+      "video_id": "xlxPVNs17dI",
+      "channel_name": "조코딩 JoCoding",
+      "title": "표정까지 사람이 돼버린 유비테크 로봇 ㄷㄷ",
+      "thumbnail_url": "https://i.ytimg.com/vi/xlxPVNs17dI/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=xlxPVNs17dI",
+      "published_at": "2027-01-01T09:30:23Z",
+      "view_count": 40450,
+      "like_count": 205,
+      "comment_count": 74,
+      "engagement_rate": 0.006897404202719407,
+      "topic_cluster": "표정까지",
+      "summary": "유비테크에서 개발한 휴머노이드 로봇이 인간과 유사한 자연스러운 표정을 구현하는 기술적 진보를 보여줍니다.",
+      "comment_signal": "내 결혼도 멀지 않았다.",
       "hook_type": "문제 해결"
     }
   ]
